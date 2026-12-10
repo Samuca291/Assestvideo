@@ -1,0 +1,221 @@
+{
+  "_about": "Comparação de preços com câmera TRAVADA (movimento zero enquanto o público lê). As duas etiquetas seguem a prateleira; o quadro fica fixo na tela. Todos os valores são ILUSTRATIVOS e vêm deste arquivo.",
+  "scene": "neighborhood_grocery",
+  "camera": {
+    "mode": "locked"
+  },
+  "actor": {
+    "rig": "pico",
+    "action": "explain"
+  },
+  "surfaces": {
+    "price_label_a": [
+      {
+        "k": "text",
+        "text": "ano 1",
+        "x": 10,
+        "y": 17,
+        "size": 13,
+        "weight": 700,
+        "fill": "#17777C"
+      },
+      {
+        "k": "text",
+        "text": "R$ 20,00",
+        "x": 166,
+        "y": 49,
+        "size": 27,
+        "weight": 800,
+        "fill": "#180A59",
+        "align": "right"
+      }
+    ],
+    "price_label_b": [
+      {
+        "k": "text",
+        "text": "ano 2",
+        "x": 10,
+        "y": 17,
+        "size": 13,
+        "weight": 700,
+        "fill": "#B5443E"
+      },
+      {
+        "k": "text",
+        "text": "R$ 25,00",
+        "x": 166,
+        "y": 49,
+        "size": 27,
+        "weight": 800,
+        "fill": "#180A59",
+        "align": "right"
+      }
+    ]
+  },
+  "overlay": {
+    "start": 0.8,
+    "fade": 0.45,
+    "items": [
+      {
+        "k": "rect",
+        "x": 70,
+        "y": 64,
+        "w": 580,
+        "h": 250,
+        "r": 26,
+        "fill": "#180A59",
+        "alpha": 0.88
+      },
+      {
+        "k": "text",
+        "text": "O que R$ 100 compram?",
+        "x": 100,
+        "y": 116,
+        "size": 32,
+        "weight": 800,
+        "fill": "#FFFFFF"
+      },
+      {
+        "k": "text",
+        "text": "ano 1",
+        "x": 100,
+        "y": 168,
+        "size": 22,
+        "weight": 700,
+        "fill": "#22D7DA"
+      },
+      {
+        "k": "rect",
+        "x": 190,
+        "y": 140,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 244,
+        "y": 140,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 298,
+        "y": 140,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 352,
+        "y": 140,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 406,
+        "y": 140,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "text",
+        "text": "5 pacotes",
+        "x": 470,
+        "y": 168,
+        "size": 22,
+        "weight": 700,
+        "fill": "#FFFFFF"
+      },
+      {
+        "k": "text",
+        "text": "ano 2",
+        "x": 100,
+        "y": 232,
+        "size": 22,
+        "weight": 700,
+        "fill": "#FFD244"
+      },
+      {
+        "k": "rect",
+        "x": 190,
+        "y": 204,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 244,
+        "y": 204,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 298,
+        "y": 204,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 352,
+        "y": 204,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF"
+      },
+      {
+        "k": "rect",
+        "x": 406,
+        "y": 204,
+        "w": 44,
+        "h": 40,
+        "r": 9,
+        "fill": "#F4F8FF",
+        "alpha": 0.22
+      },
+      {
+        "k": "text",
+        "text": "4 pacotes",
+        "x": 470,
+        "y": 232,
+        "size": 22,
+        "weight": 700,
+        "fill": "#FFFFFF"
+      },
+      {
+        "k": "text",
+        "text": "valores ilustrativos",
+        "x": 100,
+        "y": 288,
+        "size": 18,
+        "weight": 600,
+        "fill": "#FFD244"
+      }
+    ]
+  },
+  "end": 4,
+  "output": {
+    "type": "clip",
+    "file": "review/invest/neighborhood_grocery.locked-prices.mp4"
+  }
+}

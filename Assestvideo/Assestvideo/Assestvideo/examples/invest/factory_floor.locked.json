@@ -1,0 +1,11 @@
+{
+  "scene": "factory_floor",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/factory_floor.locked.png"
+  }
+}

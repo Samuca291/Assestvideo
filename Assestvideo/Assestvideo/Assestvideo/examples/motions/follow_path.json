@@ -1,0 +1,82 @@
+{
+  "_about": "Um pacote e uma caixa percorrem o MESMO caminho (esteira → queda até a embalagem), com início escalonado.",
+  "scene": "factory_floor",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 4.2,
+  "paths": {
+    "esteira": [
+      {
+        "x": 905,
+        "y": 738
+      },
+      {
+        "x": 1060,
+        "y": 738
+      },
+      {
+        "x": 1180,
+        "y": 738
+      },
+      {
+        "x": 1262,
+        "y": 770
+      },
+      {
+        "x": 1300,
+        "y": 880
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "pacote",
+      "kind": "shape",
+      "shape": "package",
+      "x": 905,
+      "y": 738,
+      "scale": 0.5,
+      "slot": "action",
+      "z": 20
+    },
+    {
+      "id": "caixa",
+      "kind": "prop",
+      "prop": "storage_box",
+      "x": 905,
+      "y": 738,
+      "scale": 0.24,
+      "slot": "action",
+      "z": 21
+    },
+    {
+      "id": "pacote_vai",
+      "kind": "motion",
+      "motion": "follow_path",
+      "start": 0.4,
+      "inputs": {
+        "target": "pacote",
+        "path": "esteira",
+        "duration": 2.4,
+        "easing": "smooth"
+      }
+    },
+    {
+      "id": "caixa_vai",
+      "kind": "motion",
+      "motion": "follow_path",
+      "start": 1.4,
+      "inputs": {
+        "target": "caixa",
+        "path": "esteira",
+        "duration": 2.4,
+        "easing": "smooth"
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/follow_path.preview.mp4"
+  }
+}

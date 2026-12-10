@@ -1,0 +1,14 @@
+{
+  "ambient_breeze": {
+    "file": "review/motions/ambient_breeze.preview.mp4",
+    "frames": 480,
+    "duration": "00:00:08.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 314 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "ambient_breeze.rebind": {
+    "file": "review/motions/ambient_breeze.rebind.mp4",
+    "frames": 384,
+    "duration": "00:00:06.40",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1451 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

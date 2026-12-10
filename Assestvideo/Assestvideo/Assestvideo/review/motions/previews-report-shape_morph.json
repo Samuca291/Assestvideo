@@ -1,0 +1,14 @@
+{
+  "shape_morph": {
+    "file": "review/motions/shape_morph.preview.mp4",
+    "frames": 168,
+    "duration": "00:00:02.80",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 412 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "shape_morph.rebind": {
+    "file": "review/motions/shape_morph.rebind.mp4",
+    "frames": 168,
+    "duration": "00:00:02.80",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1010 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

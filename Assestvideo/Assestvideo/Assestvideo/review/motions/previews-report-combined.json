@@ -1,0 +1,14 @@
+{
+  "combined": {
+    "file": "review/motions/combined.preview.mp4",
+    "frames": 360,
+    "duration": "00:00:06.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1388 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "combined.rebind": {
+    "file": "review/motions/combined.rebind.mp4",
+    "frames": 360,
+    "duration": "00:00:06.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1177 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "panel": true,
+  "cards": [
+    {
+      "id": "look_at_target",
+      "text": "Olhar que acompanha um alvolook_at_targetPersonagens",
+      "previewCanvas": true
+    },
+    {
+      "id": "pick_up_and_show",
+      "text": "Pegar e mostrar um objetopick_up_and_showPersonagens",
+      "previewCanvas": true
+    },
+    {
+      "id": "detail_to_scene",
+      "text": "Um detalhe vira a próxima cenadetail_to_sceneTransições",
+      "previewCanvas": true
+    },
+    {
+      "id": "follow_path",
+      "text": "Percorrer um caminho desenhadofollow_pathMovimento",
+      "previewCanvas": true
+    },
+    {
+      "id": "shape_morph",
+      "text": "Uma forma se transforma em outrashape_morphTransformações",
+      "previewCanvas": true
+    },
+    {
+      "id": "ambient_breeze",
+      "text": "Brisa contínua no cenárioambient_breezeAmbiente",
+      "previewCanvas": true
+    }
+  ],
+  "motions": [
+    {
+      "id": "look_at_target",
+      "END": 5.2,
+      "fillsPerFrame": 292,
+      "sameOnReseek": true,
+      "EV": [
+        "look_at_target:eyes_lead@0.300",
+        "look_at_target:head_follows@0.440",
+        "look_at_target:release@1.900",
+        "look_at_target:eyes_lead@2.400",
+        "look_at_target:neutral@2.490",
+        "follow_path:depart@2.500",
+        "look_at_target:head_follows@2.540",
+        "follow_path:arrive@4.600",
+        "look_at_target:release@4.700",
+        "look_at_target:neutral@5.290"
+      ],
+      "rebind": {
+        "END": 4.6,
+        "fills": 427
+      },
+      "pass": true
+    },
+    {
+      "id": "pick_up_and_show",
+      "END": 4.4,
+      "fillsPerFrame": 274,
+      "sameOnReseek": true,
+      "EV": [
+        "look_at_target:eyes_lead@0.450",
+        "pick_up_and_show:reach_start@0.500",
+        "look_at_target:head_follows@0.590",
+        "pick_up_and_show:contact@0.933",
+        "pick_up_and_show:lift@1.033",
+        "pick_up_and_show:show@1.533",
+        "pick_up_and_show:hold_end@2.733",
+        "pick_up_and_show:release@3.233",
+        "look_at_target:release@3.350",
+        "pick_up_and_show:rest@3.633",
+        "look_at_target:neutral@3.940"
+      ],
+      "rebind": {
+        "END": 4.4,
+        "fills": 463
+      },
+      "pass": true
+    },
+    {
+      "id": "detail_to_scene",
+      "END": 5,
+      "fillsPerFrame": 948,
+      "sameOnReseek": true,
+      "EV": [
+        "detail_to_scene:handoff@1.600",
+        "detail_to_scene:settled@2.800"
+      ],
+      "rebind": {
+        "END": 4,
+        "fills": 457
+      },
+      "pass": true
+    },
+    {
+      "id": "follow_path",
+      "END": 4.2,
+      "fillsPerFrame": 666,
+      "sameOnReseek": true,
+      "EV": [
+        "follow_path:depart@0.400",
+        "follow_path:depart@1.400",
+        "follow_path:arrive@2.800",
+        "follow_path:arrive@3.800"
+      ],
+      "rebind": {
+        "END": 3.8,
+        "fills": 447
+      },
+      "pass": true
+    },
+    {
+      "id": "shape_morph",
+      "END": 2.8,
+      "fillsPerFrame": 197,
+      "sameOnReseek": true,
+      "EV": [
+        "shape_morph:morph_start@0.600",
+        "shape_morph:halfway@1.200",
+        "shape_morph:destination_reached@1.800"
+      ],
+      "rebind": {
+        "END": 2.8,
+        "fills": 380
+      },
+      "pass": true
+    },
+    {
+      "id": "ambient_breeze",
+      "END": 8,
+      "fillsPerFrame": 444,
+      "sameOnReseek": true,
+      "EV": [
+        "ambient_breeze:cycle_start@0.000",
+        "ambient_breeze:loop@4.000"
+      ],
+      "rebind": {
+        "END": 6.4,
+        "fills": 1116
+      },
+      "pass": true
+    }
+  ],
+  "filters": {
+    "Personagens": [
+      "look_at_target",
+      "pick_up_and_show"
+    ],
+    "Transições": [
+      "detail_to_scene"
+    ],
+    "Movimento": [
+      "follow_path"
+    ],
+    "Transformações": [
+      "shape_morph"
+    ],
+    "Ambiente": [
+      "ambient_breeze"
+    ],
+    "Todos": [
+      "look_at_target",
+      "pick_up_and_show",
+      "detail_to_scene",
+      "follow_path",
+      "shape_morph",
+      "ambient_breeze"
+    ]
+  },
+  "openMotion": {
+    "ok": true,
+    "rebind": true,
+    "unknown": false
+  },
+  "combined": {
+    "END": 6,
+    "EV": [
+      "pick_up_and_show:reach_start@0.400",
+      "look_at_target:eyes_lead@0.500",
+      "look_at_target:head_follows@0.640",
+      "pick_up_and_show:contact@0.833",
+      "pick_up_and_show:lift@0.933",
+      "pick_up_and_show:show@1.433",
+      "look_at_target:release@2.400",
+      "detail_to_scene:handoff@2.600",
+      "pick_up_and_show:hold_end@2.833",
+      "look_at_target:neutral@2.990",
+      "detail_to_scene:settled@3.700"
+    ],
+    "fills": 721
+  },
+  "baseKitStudioFills": 359,
+  "reopen": {
+    "existingScene": true,
+    "sceneFills": 686,
+    "motion": true,
+    "motionFills": 666,
+    "EV": [
+      "follow_path:depart",
+      "follow_path:depart",
+      "follow_path:arrive",
+      "follow_path:arrive"
+    ]
+  },
+  "errors": [],
+  "pass": true
+}

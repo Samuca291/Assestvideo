@@ -1,0 +1,682 @@
+{
+  "investor_home": {
+    "id": "investor_home",
+    "label": "Casa do investidor",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 39732
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 42479
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 11,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 2,
+        "maxChannelDiff": 14
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 110,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 33
+        },
+        {
+          "id": "room",
+          "stage": "background",
+          "shiftPx": 88
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 110
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 143
+        }
+      ],
+      "actorShiftPx": 110,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 110,
+      "pass": true
+    },
+    "labels": {
+      "tests": 6,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        150,
+        900
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 4229,
+      "changedPxForegroundRemoved": 7075,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 2.6,
+      "startX": 90,
+      "maxStepPxPerFrame": 1.709,
+      "firstStep": 0.0001,
+      "lastStepBeforeSettle": 0.0001,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 2.6,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 4,
+      "pass": true
+    },
+    "pass": true
+  },
+  "market_room": {
+    "id": "market_room",
+    "label": "Sala de mercado e tesouraria",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 44488
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 60027
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 11,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 103,
+        "maxChannelDiff": 17
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 120,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 30
+        },
+        {
+          "id": "room",
+          "stage": "background",
+          "shiftPx": 84
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 120
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 156
+        }
+      ],
+      "actorShiftPx": 120,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 120,
+      "pass": true
+    },
+    "labels": {
+      "tests": 3,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        1880,
+        890
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 700,
+      "changedPxForegroundRemoved": 6181,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 2.6,
+      "startX": -100,
+      "maxStepPxPerFrame": 1.899,
+      "firstStep": 0.0001,
+      "lastStepBeforeSettle": 0.0001,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 2.6,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 4,
+      "pass": true
+    },
+    "pass": true
+  },
+  "neighborhood_grocery": {
+    "id": "neighborhood_grocery",
+    "label": "Supermercado de bairro",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 54748
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 87465
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 9,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 33,
+        "maxChannelDiff": 26
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 150,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 75
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 150
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 202.5
+        }
+      ],
+      "actorShiftPx": 150,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 150,
+      "pass": true
+    },
+    "labels": {
+      "tests": 6,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        1640,
+        892
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 0,
+      "changedPxForegroundRemoved": 7035,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 2.4,
+      "startX": 150,
+      "maxStepPxPerFrame": 3.082,
+      "firstStep": 0.0002,
+      "lastStepBeforeSettle": 0.0002,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 2.4,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 3,
+      "pass": true
+    },
+    "pass": true
+  },
+  "property_block": {
+    "id": "property_block",
+    "label": "Quarteirão imobiliário",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 54382
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 96700
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 11,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 40,
+        "maxChannelDiff": 31
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 150,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 22.5
+        },
+        {
+          "id": "skyline",
+          "stage": "background",
+          "shiftPx": 75
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 150
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 202.5
+        }
+      ],
+      "actorShiftPx": 150,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 150,
+      "pass": true
+    },
+    "labels": {
+      "tests": 9,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        60,
+        884
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 781,
+      "changedPxForegroundRemoved": 7014,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 3.2,
+      "startX": -150,
+      "maxStepPxPerFrame": 2.319,
+      "firstStep": 0.0001,
+      "lastStepBeforeSettle": 0.0001,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 3.2,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 4,
+      "pass": true
+    },
+    "pass": true
+  },
+  "factory_floor": {
+    "id": "factory_floor",
+    "label": "Fábrica em operação",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 11020
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 55246
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 9,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 9,
+        "maxChannelDiff": 11
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 150,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 90
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 150
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 195
+        }
+      ],
+      "actorShiftPx": 150,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 150,
+      "pass": true
+    },
+    "labels": {
+      "tests": 9,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        400,
+        1010
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 6512,
+      "changedPxForegroundRemoved": 7073,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 3,
+      "startX": -150,
+      "maxStepPxPerFrame": 2.472,
+      "firstStep": 0.0001,
+      "lastStepBeforeSettle": 0.0001,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 3,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 3,
+      "pass": true
+    },
+    "pass": true
+  },
+  "cargo_port": {
+    "id": "cargo_port",
+    "label": "Porto de cargas",
+    "coverage": {
+      "cameraPosesTested": 9,
+      "fullSetMinAlpha": 255,
+      "foregroundRemovedMinAlpha": 255,
+      "backgroundStageOnlyMinAlpha": 255,
+      "basePlateOnlyMinAlpha": 255,
+      "pass": true
+    },
+    "transparency": {
+      "foreground": {
+        "transparentPx": true,
+        "opaquePx": 32092
+      },
+      "midground": {
+        "transparentPx": true,
+        "opaquePx": 63932
+      },
+      "pass": true
+    },
+    "files": {
+      "documented": 11,
+      "missing": [],
+      "pass": true
+    },
+    "stillVsLayers": {
+      "stillSize": [
+        1920,
+        1080
+      ],
+      "layerPngComposite": {
+        "pxOver8": 8,
+        "maxChannelDiff": 12
+      },
+      "engineZeroStrength": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "layeredSvgFile": {
+        "pxOver8": 0,
+        "maxChannelDiff": 0
+      },
+      "pass": true
+    },
+    "parallax": {
+      "cameraX": 150,
+      "layerShifts": [
+        {
+          "id": "background",
+          "stage": "background",
+          "shiftPx": 18
+        },
+        {
+          "id": "horizon",
+          "stage": "background",
+          "shiftPx": 60
+        },
+        {
+          "id": "midground",
+          "stage": "midground",
+          "shiftPx": 150
+        },
+        {
+          "id": "foreground",
+          "stage": "foreground",
+          "shiftPx": 202.5
+        }
+      ],
+      "actorShiftPx": 150,
+      "contactShadowShiftPx": null,
+      "floorPlaneShiftPx": 150,
+      "pass": true
+    },
+    "labels": {
+      "tests": 6,
+      "maxSurfaceErrorPx": 0,
+      "overlayFixed": true,
+      "emptyByDefault": true,
+      "pass": true
+    },
+    "occlusion": {
+      "actorAt": [
+        300,
+        890
+      ],
+      "changedPxInsideOpaqueForeground": 0,
+      "changedPxWithForeground": 3063,
+      "changedPxForegroundRemoved": 7076,
+      "pass": true
+    },
+    "camera": {
+      "lockedDefault": true,
+      "revealSettlesAt": 3.4,
+      "startX": -140,
+      "maxStepPxPerFrame": 2.039,
+      "firstStep": 0.0001,
+      "lastStepBeforeSettle": 0.0001,
+      "residualAfterSettle": 0,
+      "overlayStartsAt": 3.4,
+      "seekEqualsPlaybackAndBackwardScrub": true,
+      "pass": true
+    },
+    "catalog": {
+      "opensById": true,
+      "inRegistry": true,
+      "layers": 4,
+      "pass": true
+    },
+    "pass": true
+  },
+  "baseKit": {
+    "studio": {
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "fills": 399
+    },
+    "courtyard": {
+      "layers": [
+        "background",
+        "midground",
+        "foreground"
+      ],
+      "fills": 577
+    }
+  }
+}

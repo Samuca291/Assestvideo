@@ -1,0 +1,48 @@
+{
+  "config": "examples/invest/cargo_port.reveal.json",
+  "scene": "cargo_port",
+  "END": 6,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:reveal_start"
+    },
+    {
+      "t": 0.2,
+      "local": 0.2,
+      "name": "pico.explain:speech_start",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 0.9,
+      "local": 0.9,
+      "name": "pico.explain:emphasis",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 2.24,
+      "local": 2.24,
+      "name": "pico.explain:speech_end",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "kind": "marker",
+      "t": 3.4,
+      "name": "camera:settled"
+    },
+    {
+      "kind": "marker",
+      "t": 3.4,
+      "name": "reading_hold:start"
+    },
+    {
+      "kind": "marker",
+      "t": 3.7,
+      "name": "overlay:in"
+    }
+  ]
+}

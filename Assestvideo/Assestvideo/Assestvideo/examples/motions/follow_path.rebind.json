@@ -1,0 +1,41 @@
+{
+  "_about": "Outro objeto em outro caminho: um avião de papel cruza a sala num caminho SVG, virando-se na direção do percurso.",
+  "scene": "investor_home",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 3.8,
+  "paths": {
+    "travessia": {
+      "d": "M 200 430 C 520 170, 820 540, 1120 330 S 1620 280, 1760 470"
+    }
+  },
+  "items": [
+    {
+      "id": "aviao",
+      "kind": "shape",
+      "shape": "paper_plane",
+      "x": 200,
+      "y": 430,
+      "scale": 0.8,
+      "slot": "front"
+    },
+    {
+      "id": "aviao_vai",
+      "kind": "motion",
+      "motion": "follow_path",
+      "start": 0.3,
+      "inputs": {
+        "target": "aviao",
+        "path": "travessia",
+        "duration": 3,
+        "easing": "easeInOut",
+        "orient": true
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/follow_path.rebind.mp4"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "_about": "Pico alcança a lupa sobre a bancada, fecha a asa no cabo (contato), ergue, mostra por 1,2 s, devolve e solta no mesmo lugar.",
+  "scene": "studio",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 4.4,
+  "actor": [
+    {
+      "id": "pico",
+      "rig": "pico",
+      "action": "idle",
+      "x": 800,
+      "y": 914,
+      "facing": 12,
+      "z": 12
+    }
+  ],
+  "items": [
+    {
+      "id": "bench",
+      "kind": "prop",
+      "prop": "workbench",
+      "x": 760,
+      "y": 884,
+      "z": 10
+    },
+    {
+      "id": "lupa",
+      "kind": "prop",
+      "prop": "magnifier",
+      "x": 906,
+      "y": 750.43,
+      "rot": 74.68,
+      "z": 11
+    },
+    {
+      "id": "pegar",
+      "kind": "motion",
+      "motion": "pick_up_and_show",
+      "start": 0.5,
+      "inputs": {
+        "actor": "pico",
+        "prop": "lupa",
+        "hold": 1.2,
+        "then": "place"
+      }
+    },
+    {
+      "id": "olhar",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 0.45,
+      "inputs": {
+        "actor": "pico",
+        "target": {
+          "item": "lupa",
+          "anchor": "lens"
+        },
+        "duration": 2.9,
+        "release": "neutral"
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/pick_up_and_show.preview.mp4"
+  }
+}

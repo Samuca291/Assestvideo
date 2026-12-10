@@ -1,0 +1,38 @@
+{
+  "config": "examples/invest/neighborhood_grocery.locked-prices.json",
+  "scene": "neighborhood_grocery",
+  "END": 4,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked"
+    },
+    {
+      "t": 0.2,
+      "local": 0.2,
+      "name": "pico.explain:speech_start",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "kind": "marker",
+      "t": 0.8,
+      "name": "overlay:in"
+    },
+    {
+      "t": 0.9,
+      "local": 0.9,
+      "name": "pico.explain:emphasis",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 2.24,
+      "local": 2.24,
+      "name": "pico.explain:speech_end",
+      "item": "pico",
+      "kind": "character"
+    }
+  ]
+}

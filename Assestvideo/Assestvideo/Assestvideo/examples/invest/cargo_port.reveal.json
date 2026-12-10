@@ -1,0 +1,122 @@
+{
+  "_about": "Plano de estabelecimento em movimento: paralaxe sutil do cabeço do cais até o navio; a câmera para ANTES de qualquer número. Todos os valores abaixo são ILUSTRATIVOS e vêm deste arquivo, nunca da arte do cenário.",
+  "scene": "cargo_port",
+  "camera": {
+    "mode": "parallax",
+    "strength": 1
+  },
+  "actor": {
+    "rig": "pico",
+    "action": "explain"
+  },
+  "surfaces": {
+    "container_panel": [
+      {
+        "k": "text",
+        "text": "EXPORT",
+        "x": 75,
+        "y": 38,
+        "size": 26,
+        "weight": 800,
+        "fill": "#180A59",
+        "align": "center"
+      }
+    ],
+    "quay_sign": [
+      {
+        "k": "text",
+        "text": "CAIS 3",
+        "x": 66,
+        "y": 46,
+        "size": 26,
+        "weight": 800,
+        "fill": "#180A59",
+        "align": "center"
+      }
+    ]
+  },
+  "overlay": {
+    "start": 3.7,
+    "fade": 0.45,
+    "items": [
+      {
+        "k": "rect",
+        "x": 96,
+        "y": 70,
+        "w": 760,
+        "h": 300,
+        "r": 28,
+        "fill": "#180A59",
+        "alpha": 0.86
+      },
+      {
+        "k": "text",
+        "text": "Receita da exportadora (ilustrativo)",
+        "x": 130,
+        "y": 126,
+        "size": 32,
+        "weight": 800,
+        "fill": "#FFFFFF"
+      },
+      {
+        "k": "rect",
+        "x": 130,
+        "y": 156,
+        "w": 500,
+        "h": 46,
+        "r": 10,
+        "fill": "#22D7DA"
+      },
+      {
+        "k": "text",
+        "text": "US$ 1 mi × R$ 5,00 = R$ 5,0 mi",
+        "x": 146,
+        "y": 189,
+        "size": 23,
+        "weight": 700,
+        "fill": "#09134B"
+      },
+      {
+        "k": "rect",
+        "x": 130,
+        "y": 220,
+        "w": 530,
+        "h": 46,
+        "r": 10,
+        "fill": "#FFD244"
+      },
+      {
+        "k": "text",
+        "text": "US$ 1 mi × R$ 5,50 = R$ 5,5 mi",
+        "x": 146,
+        "y": 253,
+        "size": 23,
+        "weight": 700,
+        "fill": "#09134B"
+      },
+      {
+        "k": "text",
+        "text": "Câmbio sobe: a mesma venda em dólar rende mais reais.",
+        "x": 130,
+        "y": 308,
+        "size": 20,
+        "weight": 600,
+        "fill": "#FFFFFF"
+      },
+      {
+        "k": "text",
+        "text": "valores ilustrativos",
+        "x": 130,
+        "y": 344,
+        "size": 18,
+        "weight": 600,
+        "fill": "#FFD244"
+      }
+    ]
+  },
+  "end": 6,
+  "output": {
+    "type": "clip",
+    "file": "review/invest/cargo_port.reveal.mp4"
+  }
+}

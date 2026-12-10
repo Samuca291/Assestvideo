@@ -1,0 +1,2572 @@
+{
+  "pico": {
+    "idle-point-idle": {
+      "title": "idle → point → idle",
+      "end": 4.7333,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 1.5,
+          "inputs": {
+            "target": {
+              "x": 1460,
+              "y": 380
+            },
+            "hold": 1
+          }
+        },
+        {
+          "action": "idle",
+          "start": 3.1333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.875,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 1.5,
+          "name": "clip:point",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 1.5,
+          "name": "eyes_to_target",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.61,
+          "name": "gather",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.8,
+          "name": "full_extension",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.92,
+          "name": "tip_settled",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.85,
+          "name": "hold_end",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 3.133,
+          "name": "released",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 3.1333,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 3.1333,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 4.0083,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "listen-explain": {
+      "title": "listen → explain",
+      "end": 7,
+      "clips": [
+        {
+          "action": "listen",
+          "start": 0,
+          "inputs": {
+            "speaker": {
+              "x": 1500,
+              "y": 560
+            },
+            "acks": [
+              0.9,
+              2.1
+            ],
+            "hold": 3
+          }
+        },
+        {
+          "action": "explain",
+          "start": 3,
+          "inputs": {
+            "visemes": "fixture",
+            "emphasis": [
+              0.9
+            ],
+            "gaze": {
+              "x": 1500,
+              "y": 560
+            },
+            "duration": 3
+          }
+        },
+        {
+          "action": "idle",
+          "start": 6,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:listen",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0.35,
+          "name": "listening",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 0.9,
+          "name": "ack_1",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 1.04,
+          "name": "ack_1_lowest",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 1.36,
+          "name": "ack_1_recovered",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.1,
+          "name": "ack_2",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.24,
+          "name": "ack_2_lowest",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.56,
+          "name": "ack_2_recovered",
+          "rig": "pico",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 3,
+          "name": "clip:explain",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 3.2,
+          "name": "speech_start",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 3.9,
+          "name": "emphasis",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 5.24,
+          "name": "speech_end",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 6,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 6,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 6.875,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "walk-3-joins": {
+      "title": "walk ×4 cycles (3 joins), root advanced by stride",
+      "end": 4.9333,
+      "clips": [
+        {
+          "action": "walk",
+          "start": 0,
+          "inputs": {
+            "travel": "translate"
+          },
+          "blend": 0.2
+        },
+        {
+          "action": "idle",
+          "start": 3.7333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:walk",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "contact_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.08399999999999999,
+          "name": "down_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.24266666666666667,
+          "name": "lift_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.26133333333333336,
+          "name": "passing_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.4666666666666667,
+          "name": "contact_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.5506666666666666,
+          "name": "down_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.7093333333333334,
+          "name": "lift_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.7280000000000001,
+          "name": "passing_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.9333333333333333,
+          "name": "contact_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.0173333333333334,
+          "name": "down_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.176,
+          "name": "lift_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.1946666666666668,
+          "name": "passing_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.4,
+          "name": "contact_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.484,
+          "name": "down_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.6426666666666667,
+          "name": "lift_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.6613333333333333,
+          "name": "passing_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.8666666666666667,
+          "name": "contact_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.9506666666666668,
+          "name": "down_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.1093333333333333,
+          "name": "lift_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.128,
+          "name": "passing_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.3333333333333335,
+          "name": "contact_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.4173333333333336,
+          "name": "down_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.576,
+          "name": "lift_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.594666666666667,
+          "name": "passing_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.8,
+          "name": "contact_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.884,
+          "name": "down_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.0426666666666664,
+          "name": "lift_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.0613333333333332,
+          "name": "passing_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.2666666666666666,
+          "name": "contact_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.3506666666666662,
+          "name": "down_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.509333333333333,
+          "name": "lift_L",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.528,
+          "name": "passing_R",
+          "rig": "pico",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.7333,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 3.7333,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 4.6083,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "turn-both-ways": {
+      "title": "turn R→L via front, L→R via back",
+      "end": 3.4,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "turn",
+          "start": 0.6,
+          "inputs": {
+            "to": -75
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.1,
+          "inputs": {}
+        },
+        {
+          "action": "turn",
+          "start": 2,
+          "inputs": {
+            "to": 75,
+            "via": "back"
+          }
+        },
+        {
+          "action": "idle",
+          "start": 2.5,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:turn",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "eyes_lead",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 0.64,
+          "name": "head_follows",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 0.7,
+          "name": "body_follows",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 1.06,
+          "name": "facing_reached",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 1.1,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 1.1,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 1.975,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2,
+          "name": "clip:turn",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2,
+          "name": "eyes_lead",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.04,
+          "name": "head_follows",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.1,
+          "name": "body_follows",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.46,
+          "name": "facing_reached",
+          "rig": "pico",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.5,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2.5,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 3.375,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "point-two-targets": {
+      "title": "point: two targets, short & long hold",
+      "end": 5.1667,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 0.6,
+          "inputs": {
+            "target": {
+              "x": 1460,
+              "y": 380
+            },
+            "hold": 0.5
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.7333,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 2.2333,
+          "inputs": {
+            "target": {
+              "x": 520,
+              "y": 520
+            },
+            "hold": 1.5
+          }
+        },
+        {
+          "action": "idle",
+          "start": 4.3667,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:point",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "eyes_to_target",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 0.71,
+          "name": "gather",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 0.8999999999999999,
+          "name": "full_extension",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.02,
+          "name": "tip_settled",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.45,
+          "name": "hold_end",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.733,
+          "name": "released",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.7333,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 1.7333,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.2333,
+          "name": "clip:point",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2.2333,
+          "name": "eyes_to_target",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.3432999999999997,
+          "name": "gather",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.5332999999999997,
+          "name": "full_extension",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.6532999999999998,
+          "name": "tip_settled",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.0832999999999995,
+          "name": "hold_end",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.3663,
+          "name": "released",
+          "rig": "pico",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.3667,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 4.3667,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "think-short-long": {
+      "title": "think: short & long hold",
+      "end": 5.5333,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "think",
+          "start": 0.5,
+          "inputs": {
+            "hold": 0.4
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.4667,
+          "inputs": {}
+        },
+        {
+          "action": "think",
+          "start": 2.1667,
+          "inputs": {
+            "hold": 2
+          }
+        },
+        {
+          "action": "idle",
+          "start": 4.7333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.5,
+          "name": "clip:think",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0.5,
+          "name": "break_eye_contact",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 0.8,
+          "name": "think_hold",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 1.14,
+          "name": "eyes_return",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 1.4667,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 1.4667,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.1667,
+          "name": "clip:think",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2.1667,
+          "name": "break_eye_contact",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 2.4667,
+          "name": "think_hold",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 4.4067,
+          "name": "eyes_return",
+          "rig": "pico",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 4.7333,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 4.7333,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "surprise-mild-strong": {
+      "title": "surprise: mild 0.3 vs strong 1.0",
+      "end": 4.05,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "surprise",
+          "start": 0.6,
+          "inputs": {
+            "intensity": 0.3,
+            "source": {
+              "x": 1500,
+              "y": 600
+            }
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.3667,
+          "inputs": {}
+        },
+        {
+          "action": "surprise",
+          "start": 2.1667,
+          "inputs": {
+            "intensity": 1,
+            "source": {
+              "x": 1500,
+              "y": 600
+            }
+          }
+        },
+        {
+          "action": "idle",
+          "start": 3.05,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:surprise",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "still_beat",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 0.8133333333333332,
+          "name": "reaction_peak",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 0.8783333333333333,
+          "name": "recovery_start",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 1.3583333333333334,
+          "name": "settled",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 1.3667,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 1.3667,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.1667,
+          "name": "clip:surprise",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2.1667,
+          "name": "still_beat",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 2.3333666666666666,
+          "name": "reaction_peak",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 2.4333666666666667,
+          "name": "recovery_start",
+          "rig": "pico",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 3.05,
+          "name": "clip:idle",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 3.05,
+          "name": "breath_start",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 3.925,
+          "name": "breath_peak",
+          "rig": "pico",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "explain-silent-vs-cued": {
+      "title": "explain: no cues (beak rests) → silent fixture cues",
+      "end": 5,
+      "clips": [
+        {
+          "action": "explain",
+          "start": 0,
+          "inputs": {
+            "visemes": "none",
+            "emphasis": [],
+            "duration": 2
+          }
+        },
+        {
+          "action": "explain",
+          "start": 2,
+          "inputs": {
+            "visemes": "fixture",
+            "emphasis": [
+              0.9
+            ],
+            "duration": 3
+          }
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:explain",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2,
+          "name": "clip:explain",
+          "rig": "pico",
+          "kind": "clip"
+        },
+        {
+          "t": 2.2,
+          "name": "speech_start",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 2.9,
+          "name": "emphasis",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 4.24,
+          "name": "speech_end",
+          "rig": "pico",
+          "action": "explain",
+          "kind": "event"
+        }
+      ]
+    }
+  },
+  "plum": {
+    "idle-point-idle": {
+      "title": "idle → point → idle",
+      "end": 4.7333,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 1.5,
+          "inputs": {
+            "target": {
+              "x": 1460,
+              "y": 380
+            },
+            "hold": 1
+          }
+        },
+        {
+          "action": "idle",
+          "start": 3.1333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 1,
+          "name": "breath_peak",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 1.5,
+          "name": "clip:point",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 1.5,
+          "name": "eyes_to_target",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.61,
+          "name": "gather",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.8,
+          "name": "full_extension",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.92,
+          "name": "tip_settled",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.85,
+          "name": "hold_end",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 3.133,
+          "name": "released",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 3.1333,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 3.1333,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 4.1333,
+          "name": "breath_peak",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "listen-explain": {
+      "title": "listen → explain",
+      "end": 7,
+      "clips": [
+        {
+          "action": "listen",
+          "start": 0,
+          "inputs": {
+            "speaker": {
+              "x": 1500,
+              "y": 560
+            },
+            "acks": [
+              0.9,
+              2.1
+            ],
+            "hold": 3
+          }
+        },
+        {
+          "action": "explain",
+          "start": 3,
+          "inputs": {
+            "visemes": "fixture",
+            "emphasis": [
+              0.9
+            ],
+            "gaze": {
+              "x": 1500,
+              "y": 560
+            },
+            "duration": 3
+          }
+        },
+        {
+          "action": "idle",
+          "start": 6,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:listen",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0.35,
+          "name": "listening",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 0.9,
+          "name": "ack_1",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 1.04,
+          "name": "ack_1_lowest",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 1.36,
+          "name": "ack_1_recovered",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.1,
+          "name": "ack_2",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.24,
+          "name": "ack_2_lowest",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 2.56,
+          "name": "ack_2_recovered",
+          "rig": "plum",
+          "action": "listen",
+          "kind": "event"
+        },
+        {
+          "t": 3,
+          "name": "clip:explain",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 3.2,
+          "name": "speech_start",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 3.9,
+          "name": "emphasis",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 5.24,
+          "name": "speech_end",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 6,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 6,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 7,
+          "name": "breath_peak",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "walk-3-joins": {
+      "title": "walk ×4 cycles (3 joins), root advanced by stride",
+      "end": 4.4,
+      "clips": [
+        {
+          "action": "walk",
+          "start": 0,
+          "inputs": {
+            "travel": "translate"
+          },
+          "blend": 0.2
+        },
+        {
+          "action": "idle",
+          "start": 3.2,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:walk",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "contact_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.072,
+          "name": "down_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.20800000000000002,
+          "name": "lift_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.22400000000000003,
+          "name": "passing_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.4,
+          "name": "contact_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.472,
+          "name": "down_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.6080000000000001,
+          "name": "lift_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.6240000000000001,
+          "name": "passing_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.8,
+          "name": "contact_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 0.872,
+          "name": "down_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.008,
+          "name": "lift_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.024,
+          "name": "passing_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.2000000000000002,
+          "name": "contact_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.272,
+          "name": "down_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.4080000000000001,
+          "name": "lift_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.4240000000000002,
+          "name": "passing_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.6,
+          "name": "contact_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.6720000000000002,
+          "name": "down_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.808,
+          "name": "lift_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 1.824,
+          "name": "passing_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2,
+          "name": "contact_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.072,
+          "name": "down_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.208,
+          "name": "lift_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.224,
+          "name": "passing_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.4000000000000004,
+          "name": "contact_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.4720000000000004,
+          "name": "down_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.6080000000000005,
+          "name": "lift_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.6240000000000006,
+          "name": "passing_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.8000000000000003,
+          "name": "contact_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 2.8720000000000003,
+          "name": "down_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.0080000000000005,
+          "name": "lift_L",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.0240000000000005,
+          "name": "passing_R",
+          "rig": "plum",
+          "action": "walk",
+          "kind": "event"
+        },
+        {
+          "t": 3.2,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 3.2,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 4.2,
+          "name": "breath_peak",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "turn-both-ways": {
+      "title": "turn R→L via front, L→R via back",
+      "end": 3.5333,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "turn",
+          "start": 0.6,
+          "inputs": {
+            "to": -75
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.1667,
+          "inputs": {}
+        },
+        {
+          "action": "turn",
+          "start": 2.0667,
+          "inputs": {
+            "to": 75,
+            "via": "back"
+          }
+        },
+        {
+          "action": "idle",
+          "start": 2.6333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:turn",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "eyes_lead",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 0.6453333333333333,
+          "name": "head_follows",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 0.7133333333333334,
+          "name": "body_follows",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 1.1213333333333333,
+          "name": "facing_reached",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 1.1667,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 1.1667,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.0667,
+          "name": "clip:turn",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.0667,
+          "name": "eyes_lead",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.112033333333333,
+          "name": "head_follows",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.1800333333333333,
+          "name": "body_follows",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.588033333333333,
+          "name": "facing_reached",
+          "rig": "plum",
+          "action": "turn",
+          "kind": "event"
+        },
+        {
+          "t": 2.6333,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.6333,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "point-two-targets": {
+      "title": "point: two targets, short & long hold",
+      "end": 5.1667,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 0.6,
+          "inputs": {
+            "target": {
+              "x": 1460,
+              "y": 380
+            },
+            "hold": 0.5
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.7333,
+          "inputs": {}
+        },
+        {
+          "action": "point",
+          "start": 2.2333,
+          "inputs": {
+            "target": {
+              "x": 520,
+              "y": 520
+            },
+            "hold": 1.5
+          }
+        },
+        {
+          "action": "idle",
+          "start": 4.3667,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:point",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "eyes_to_target",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 0.71,
+          "name": "gather",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 0.8999999999999999,
+          "name": "full_extension",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.02,
+          "name": "tip_settled",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.45,
+          "name": "hold_end",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.733,
+          "name": "released",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 1.7333,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 1.7333,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.2333,
+          "name": "clip:point",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.2333,
+          "name": "eyes_to_target",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.3432999999999997,
+          "name": "gather",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.5332999999999997,
+          "name": "full_extension",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 2.6532999999999998,
+          "name": "tip_settled",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.0832999999999995,
+          "name": "hold_end",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.3663,
+          "name": "released",
+          "rig": "plum",
+          "action": "point",
+          "kind": "event"
+        },
+        {
+          "t": 4.3667,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 4.3667,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "think-short-long": {
+      "title": "think: short & long hold",
+      "end": 5.5333,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "think",
+          "start": 0.5,
+          "inputs": {
+            "hold": 0.4
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.4667,
+          "inputs": {}
+        },
+        {
+          "action": "think",
+          "start": 2.1667,
+          "inputs": {
+            "hold": 2
+          }
+        },
+        {
+          "action": "idle",
+          "start": 4.7333,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.5,
+          "name": "clip:think",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0.5,
+          "name": "break_eye_contact",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 0.8,
+          "name": "think_hold",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 1.14,
+          "name": "eyes_return",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 1.4667,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 1.4667,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.1667,
+          "name": "clip:think",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.1667,
+          "name": "break_eye_contact",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 2.4667,
+          "name": "think_hold",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 4.4067,
+          "name": "eyes_return",
+          "rig": "plum",
+          "action": "think",
+          "kind": "event"
+        },
+        {
+          "t": 4.7333,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 4.7333,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "surprise-mild-strong": {
+      "title": "surprise: mild 0.3 vs strong 1.0",
+      "end": 4.05,
+      "clips": [
+        {
+          "action": "idle",
+          "start": 0,
+          "inputs": {}
+        },
+        {
+          "action": "surprise",
+          "start": 0.6,
+          "inputs": {
+            "intensity": 0.3,
+            "source": {
+              "x": 1500,
+              "y": 600
+            }
+          }
+        },
+        {
+          "action": "idle",
+          "start": 1.3667,
+          "inputs": {}
+        },
+        {
+          "action": "surprise",
+          "start": 2.1667,
+          "inputs": {
+            "intensity": 1,
+            "source": {
+              "x": 1500,
+              "y": 600
+            }
+          }
+        },
+        {
+          "action": "idle",
+          "start": 3.05,
+          "inputs": {}
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 0.6,
+          "name": "clip:surprise",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 0.6,
+          "name": "still_beat",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 0.8133333333333332,
+          "name": "reaction_peak",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 0.8783333333333333,
+          "name": "recovery_start",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 1.3583333333333334,
+          "name": "settled",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 1.3667,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 1.3667,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 2.1667,
+          "name": "clip:surprise",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.1667,
+          "name": "still_beat",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 2.3333666666666666,
+          "name": "reaction_peak",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 2.4333666666666667,
+          "name": "recovery_start",
+          "rig": "plum",
+          "action": "surprise",
+          "kind": "event"
+        },
+        {
+          "t": 3.05,
+          "name": "clip:idle",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 3.05,
+          "name": "breath_start",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        },
+        {
+          "t": 4.05,
+          "name": "breath_peak",
+          "rig": "plum",
+          "action": "idle",
+          "kind": "event"
+        }
+      ]
+    },
+    "explain-silent-vs-cued": {
+      "title": "explain: no cues (beak rests) → silent fixture cues",
+      "end": 5,
+      "clips": [
+        {
+          "action": "explain",
+          "start": 0,
+          "inputs": {
+            "visemes": "none",
+            "emphasis": [],
+            "duration": 2
+          }
+        },
+        {
+          "action": "explain",
+          "start": 2,
+          "inputs": {
+            "visemes": "fixture",
+            "emphasis": [
+              0.9
+            ],
+            "duration": 3
+          }
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "clip:explain",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2,
+          "name": "clip:explain",
+          "rig": "plum",
+          "kind": "clip"
+        },
+        {
+          "t": 2.2,
+          "name": "speech_start",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 2.9,
+          "name": "emphasis",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        },
+        {
+          "t": 4.24,
+          "name": "speech_end",
+          "rig": "plum",
+          "action": "explain",
+          "kind": "event"
+        }
+      ]
+    }
+  },
+  "duo": {
+    "end": 6.2,
+    "pico": [
+      {
+        "t": 0,
+        "name": "clip:explain",
+        "rig": "pico",
+        "kind": "clip"
+      },
+      {
+        "t": 0.2,
+        "name": "speech_start",
+        "rig": "pico",
+        "action": "explain",
+        "kind": "event"
+      },
+      {
+        "t": 0.9,
+        "name": "emphasis",
+        "rig": "pico",
+        "action": "explain",
+        "kind": "event"
+      },
+      {
+        "t": 2.24,
+        "name": "speech_end",
+        "rig": "pico",
+        "action": "explain",
+        "kind": "event"
+      },
+      {
+        "t": 3,
+        "name": "clip:listen",
+        "rig": "pico",
+        "kind": "clip"
+      },
+      {
+        "t": 3.35,
+        "name": "listening",
+        "rig": "pico",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 4.2,
+        "name": "ack_1",
+        "rig": "pico",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 4.34,
+        "name": "ack_1_lowest",
+        "rig": "pico",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 4.66,
+        "name": "ack_1_recovered",
+        "rig": "pico",
+        "action": "listen",
+        "kind": "event"
+      }
+    ],
+    "plum": [
+      {
+        "t": 0,
+        "name": "clip:listen",
+        "rig": "plum",
+        "kind": "clip"
+      },
+      {
+        "t": 0.35,
+        "name": "listening",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 1,
+        "name": "ack_1",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 1.1400000000000001,
+        "name": "ack_1_lowest",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 1.46,
+        "name": "ack_1_recovered",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 2.2,
+        "name": "ack_2",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 2.3400000000000003,
+        "name": "ack_2_lowest",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 2.66,
+        "name": "ack_2_recovered",
+        "rig": "plum",
+        "action": "listen",
+        "kind": "event"
+      },
+      {
+        "t": 3,
+        "name": "clip:explain",
+        "rig": "plum",
+        "kind": "clip"
+      },
+      {
+        "t": 3.2,
+        "name": "speech_start",
+        "rig": "plum",
+        "action": "explain",
+        "kind": "event"
+      },
+      {
+        "t": 4.18,
+        "name": "emphasis",
+        "rig": "plum",
+        "action": "explain",
+        "kind": "event"
+      },
+      {
+        "t": 5.24,
+        "name": "speech_end",
+        "rig": "plum",
+        "action": "explain",
+        "kind": "event"
+      }
+    ]
+  }
+}

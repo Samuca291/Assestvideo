@@ -1,0 +1,11 @@
+{
+  "scene": "investor_home",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/investor_home.locked.png"
+  }
+}

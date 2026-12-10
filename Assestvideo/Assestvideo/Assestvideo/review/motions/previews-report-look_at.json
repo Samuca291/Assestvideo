@@ -1,0 +1,14 @@
+{
+  "look_at_target": {
+    "file": "review/motions/look_at_target.preview.mp4",
+    "frames": 312,
+    "duration": "00:00:05.20",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 526 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "look_at_target.rebind": {
+    "file": "review/motions/look_at_target.rebind.mp4",
+    "frames": 276,
+    "duration": "00:00:04.60",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1259 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

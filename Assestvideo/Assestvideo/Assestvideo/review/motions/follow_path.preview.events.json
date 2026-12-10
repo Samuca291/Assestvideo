@@ -1,0 +1,43 @@
+{
+  "END": 4.2,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.4,
+      "local": 0,
+      "name": "follow_path:depart",
+      "item": "pacote_vai",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.4,
+      "local": 0,
+      "name": "follow_path:depart",
+      "item": "caixa_vai",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.8,
+      "local": 2.4,
+      "name": "follow_path:arrive",
+      "item": "pacote_vai",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.8,
+      "local": 2.4,
+      "name": "follow_path:arrive",
+      "item": "caixa_vai",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "player": [
+    {
+      "rig": "Pico",
+      "action": "idle",
+      "fillsPerFrame": 41,
+      "sameOnReseek": true,
+      "END": 3.5,
+      "events": 3
+    },
+    {
+      "rig": "Pico",
+      "action": "walk",
+      "fillsPerFrame": 41,
+      "sameOnReseek": true,
+      "END": 0.933,
+      "events": 8
+    },
+    {
+      "rig": "Pico",
+      "action": "turn",
+      "fillsPerFrame": 41,
+      "sameOnReseek": true,
+      "END": 0.5,
+      "events": 4
+    },
+    {
+      "rig": "Pico",
+      "action": "point",
+      "fillsPerFrame": 40,
+      "sameOnReseek": true,
+      "END": 1.633,
+      "events": 6
+    },
+    {
+      "rig": "Pico",
+      "action": "explain",
+      "fillsPerFrame": 43,
+      "sameOnReseek": true,
+      "END": 3.2,
+      "events": 3
+    },
+    {
+      "rig": "Pico",
+      "action": "listen",
+      "fillsPerFrame": 40,
+      "sameOnReseek": true,
+      "END": 4,
+      "events": 7
+    },
+    {
+      "rig": "Pico",
+      "action": "think",
+      "fillsPerFrame": 43,
+      "sameOnReseek": true,
+      "END": 2.067,
+      "events": 4
+    },
+    {
+      "rig": "Pico",
+      "action": "surprise",
+      "fillsPerFrame": 43,
+      "sameOnReseek": true,
+      "END": 0.833,
+      "events": 4
+    },
+    {
+      "rig": "Plum",
+      "action": "idle",
+      "fillsPerFrame": 40,
+      "sameOnReseek": true,
+      "END": 4,
+      "events": 3
+    },
+    {
+      "rig": "Plum",
+      "action": "walk",
+      "fillsPerFrame": 40,
+      "sameOnReseek": true,
+      "END": 0.8,
+      "events": 8
+    },
+    {
+      "rig": "Plum",
+      "action": "turn",
+      "fillsPerFrame": 40,
+      "sameOnReseek": true,
+      "END": 0.567,
+      "events": 4
+    },
+    {
+      "rig": "Plum",
+      "action": "point",
+      "fillsPerFrame": 39,
+      "sameOnReseek": true,
+      "END": 1.633,
+      "events": 6
+    },
+    {
+      "rig": "Plum",
+      "action": "explain",
+      "fillsPerFrame": 42,
+      "sameOnReseek": true,
+      "END": 3.2,
+      "events": 3
+    },
+    {
+      "rig": "Plum",
+      "action": "listen",
+      "fillsPerFrame": 39,
+      "sameOnReseek": true,
+      "END": 4,
+      "events": 7
+    },
+    {
+      "rig": "Plum",
+      "action": "think",
+      "fillsPerFrame": 42,
+      "sameOnReseek": true,
+      "END": 2.067,
+      "events": 4
+    },
+    {
+      "rig": "Plum",
+      "action": "surprise",
+      "fillsPerFrame": 42,
+      "sameOnReseek": true,
+      "END": 0.833,
+      "events": 4
+    }
+  ],
+  "tests": [
+    {
+      "name": "idle → point → idle",
+      "END": 4.733,
+      "events": 10,
+      "fillsAt1s": 41,
+      "fillsAtEnd": 41
+    },
+    {
+      "name": "listen → explain",
+      "END": 7,
+      "events": 12,
+      "fillsAt1s": 40,
+      "fillsAtEnd": 41
+    },
+    {
+      "name": "walk ×4 cycles (3 joins), root advanced by stride",
+      "END": 4.933,
+      "events": 34,
+      "fillsAt1s": 35,
+      "fillsAtEnd": 35
+    },
+    {
+      "name": "turn R→L via front, L→R via back",
+      "END": 3.4,
+      "events": 13,
+      "fillsAt1s": 35,
+      "fillsAtEnd": 35
+    },
+    {
+      "name": "point: two targets, short & long hold",
+      "END": 5.167,
+      "events": 15,
+      "fillsAt1s": 43,
+      "fillsAtEnd": 41
+    },
+    {
+      "name": "think: short & long hold",
+      "END": 5.533,
+      "events": 9,
+      "fillsAt1s": 43,
+      "fillsAtEnd": 41
+    },
+    {
+      "name": "surprise: mild 0.3 vs strong 1.0",
+      "END": 4.05,
+      "events": 11,
+      "fillsAt1s": 43,
+      "fillsAtEnd": 41
+    },
+    {
+      "name": "explain: no cues (beak rests) → silent fixture cues",
+      "END": 5,
+      "events": 3,
+      "fillsAt1s": 43,
+      "fillsAtEnd": 43
+    },
+    {
+      "name": "Duo — Pico explains, Plum listens, then they trade",
+      "END": 6.2,
+      "events": 17,
+      "fillsAt1s": 81,
+      "fillsAtEnd": 79
+    }
+  ],
+  "sheets": [
+    {
+      "s": "Model sheet",
+      "fills": 534
+    },
+    {
+      "s": "Contact sheet",
+      "fills": 825
+    }
+  ],
+  "liveFillsIn500ms": 1271,
+  "inputs": {
+    "pointA": 39,
+    "pointB": 40,
+    "walkTranslateEND": 3.2,
+    "afterSwapActiveRig": "Pico · lead"
+  },
+  "live": {
+    "clips": "clips: idle@0.00s → point@0.23s → think@0.49s",
+    "fillsPerFrame": 41,
+    "events": 9,
+    "END": 2.067
+  },
+  "sceneKit": {
+    "combos": [
+      {
+        "env": "studio",
+        "effect": "focus_ring",
+        "fillsPerFrame": 359,
+        "sameOnReseek": true,
+        "END": 3.6,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "focus_ring:pulse_start",
+          "focus_ring:pulse_peak",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "focus_ring:loop",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "studio",
+        "effect": "motion_trail",
+        "fillsPerFrame": 359,
+        "sameOnReseek": true,
+        "END": 0.783,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "motion_trail:depart",
+          "motion_trail:arrive",
+          "motion_trail:clear",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "studio",
+        "effect": "impact_puff",
+        "fillsPerFrame": 366,
+        "sameOnReseek": true,
+        "END": 0.65,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "impact_puff:contact",
+          "impact_puff:peak",
+          "impact_puff:clear",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "studio",
+        "effect": "scene_wipe",
+        "fillsPerFrame": 344,
+        "sameOnReseek": true,
+        "END": 0.95,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "scene_wipe:start",
+          "scene_wipe:covered",
+          "scene_wipe:uncover",
+          "scene_wipe:end",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "courtyard",
+        "effect": "focus_ring",
+        "fillsPerFrame": 533,
+        "sameOnReseek": true,
+        "END": 3.6,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "focus_ring:pulse_start",
+          "focus_ring:pulse_peak",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "focus_ring:loop",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "courtyard",
+        "effect": "motion_trail",
+        "fillsPerFrame": 543,
+        "sameOnReseek": true,
+        "END": 0.783,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "motion_trail:depart",
+          "motion_trail:arrive",
+          "motion_trail:clear",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "courtyard",
+        "effect": "impact_puff",
+        "fillsPerFrame": 550,
+        "sameOnReseek": true,
+        "END": 0.65,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "impact_puff:contact",
+          "impact_puff:peak",
+          "impact_puff:clear",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      },
+      {
+        "env": "courtyard",
+        "effect": "scene_wipe",
+        "fillsPerFrame": 528,
+        "sameOnReseek": true,
+        "END": 0.95,
+        "events": [
+          "pico.idle:breath_start",
+          "plum.idle:breath_start",
+          "scene_wipe:start",
+          "scene_wipe:covered",
+          "scene_wipe:uncover",
+          "scene_wipe:end",
+          "pico.idle:breath_peak",
+          "plum.idle:breath_peak",
+          "pico.idle:breath_trough",
+          "plum.idle:breath_trough"
+        ]
+      }
+    ],
+    "fillsAfterControls": 539
+  },
+  "textsDrawn": 844,
+  "clipsUsed": 3887,
+  "errors": []
+}

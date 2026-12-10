@@ -1,0 +1,212 @@
+{
+  "_about": "Sequência combinada: a ave pega um objeto existente, olha para ele e um detalhe visível vira a próxima cena. Trocar ator / objeto / cenário = trocar só os valores desta configuração.",
+  "scene": "studio",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 3.2,
+  "actor": [
+    {
+      "id": "ator",
+      "rig": "pico",
+      "action": "idle",
+      "x": 800,
+      "y": 914,
+      "facing": 12,
+      "z": 12
+    }
+  ],
+  "items": [
+    {
+      "id": "bench",
+      "kind": "prop",
+      "prop": "workbench",
+      "x": 760,
+      "y": 884,
+      "z": 10
+    },
+    {
+      "id": "objeto",
+      "kind": "prop",
+      "prop": "magnifier",
+      "x": 906,
+      "y": 750.43,
+      "rot": 74.68,
+      "z": 11
+    },
+    {
+      "id": "pegar",
+      "kind": "motion",
+      "motion": "pick_up_and_show",
+      "start": 0.4,
+      "inputs": {
+        "actor": "ator",
+        "prop": "objeto",
+        "hold": 1.4,
+        "then": "keep"
+      }
+    },
+    {
+      "id": "olhar",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 0.5,
+      "inputs": {
+        "actor": "ator",
+        "target": {
+          "item": "objeto",
+          "anchor": "lens"
+        },
+        "duration": 1.9,
+        "release": "neutral"
+      }
+    },
+    {
+      "id": "virar",
+      "kind": "motion",
+      "motion": "detail_to_scene",
+      "start": 2.6,
+      "inputs": {
+        "source": {
+          "item": "objeto",
+          "anchor": "lens"
+        },
+        "destination": {
+          "item": "board",
+          "anchor": "content"
+        },
+        "duration": 1.1,
+        "radius": 40
+      }
+    }
+  ],
+  "next": {
+    "scene": "courtyard",
+    "camera": {
+      "mode": "locked"
+    },
+    "end": 2.3,
+    "actor": [
+      {
+        "id": "ator",
+        "rig": "pico",
+        "action": "explain",
+        "x": 760,
+        "y": 880,
+        "facing": 32,
+        "start": 0.3,
+        "inputs": {
+          "visemes": "none",
+          "emphasis": [
+            0.8
+          ],
+          "duration": 2
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "board",
+        "kind": "prop",
+        "prop": "display_board",
+        "x": 1290,
+        "y": 864,
+        "scale": 1.2,
+        "content": [
+          {
+            "k": "rect",
+            "x": 0,
+            "y": 0,
+            "w": 384,
+            "h": 234,
+            "r": 0,
+            "fill": "#EEF3FF"
+          },
+          {
+            "k": "rect",
+            "x": 40,
+            "y": 150,
+            "w": 44,
+            "h": 56,
+            "r": 6,
+            "fill": "#8CAAF7"
+          },
+          {
+            "k": "rect",
+            "x": 104,
+            "y": 122,
+            "w": 44,
+            "h": 84,
+            "r": 6,
+            "fill": "#33B9D7"
+          },
+          {
+            "k": "rect",
+            "x": 168,
+            "y": 96,
+            "w": 44,
+            "h": 110,
+            "r": 6,
+            "fill": "#243CDB"
+          },
+          {
+            "k": "rect",
+            "x": 232,
+            "y": 64,
+            "w": 44,
+            "h": 142,
+            "r": 6,
+            "fill": "#FF851D"
+          },
+          {
+            "k": "rect",
+            "x": 296,
+            "y": 34,
+            "w": 44,
+            "h": 172,
+            "r": 6,
+            "fill": "#ED4BA4"
+          },
+          {
+            "k": "line",
+            "x1": 30,
+            "y1": 210,
+            "x2": 354,
+            "y2": 210,
+            "w": 5,
+            "fill": "#180A59"
+          },
+          {
+            "k": "line",
+            "x1": 50,
+            "y1": 128,
+            "x2": 190,
+            "y2": 72,
+            "w": 5,
+            "fill": "#FFD244"
+          },
+          {
+            "k": "line",
+            "x1": 190,
+            "y1": 72,
+            "x2": 318,
+            "y2": 20,
+            "w": 5,
+            "fill": "#FFD244"
+          },
+          {
+            "k": "circle",
+            "x": 318,
+            "y": 20,
+            "r": 9,
+            "fill": "#FFD244"
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "type": "clip",
+    "file": "review/motions/combined.preview.mp4"
+  }
+}

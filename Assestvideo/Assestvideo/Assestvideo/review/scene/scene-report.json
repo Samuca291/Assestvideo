@@ -1,0 +1,477 @@
+{
+  "environments": {
+    "studio": {
+      "groundY": 880,
+      "cameraPosesTested": 18,
+      "backgroundMinAlphaAtLimits": 255,
+      "fullSetMinAlphaAtLimits": 255,
+      "foregroundCutout": {
+        "transparentPx": true,
+        "opaquePx": 26966
+      },
+      "foregroundRunsOffFrameAtAllPoses": true,
+      "seekEqualsPlayAndBackwardScrub": true,
+      "drawsInThisSet": {
+        "focus_ring": 8,
+        "motion_trail": 8,
+        "impact_puff": 25,
+        "scene_wipe": 3,
+        "workbench": 29,
+        "display_board": 33,
+        "storage_box": 21,
+        "magnifier": 12
+      },
+      "occlusion": {
+        "pico_behind": {
+          "changedPx": 4842,
+          "changedPxInsideFrontPanel": 0,
+          "pass": true
+        },
+        "pico_front": {
+          "changedPx": 7054,
+          "changedPxInsideFrontPanel": 2102,
+          "pass": true
+        },
+        "plum_behind": {
+          "changedPx": 3234,
+          "changedPxInsideFrontPanel": 0,
+          "pass": true
+        },
+        "plum_front": {
+          "changedPx": 6533,
+          "changedPxInsideFrontPanel": 2964,
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "courtyard": {
+      "groundY": 880,
+      "cameraPosesTested": 18,
+      "backgroundMinAlphaAtLimits": 255,
+      "fullSetMinAlphaAtLimits": 255,
+      "foregroundCutout": {
+        "transparentPx": true,
+        "opaquePx": 4919
+      },
+      "foregroundRunsOffFrameAtAllPoses": true,
+      "seekEqualsPlayAndBackwardScrub": true,
+      "drawsInThisSet": {
+        "focus_ring": 8,
+        "motion_trail": 8,
+        "impact_puff": 25,
+        "scene_wipe": 3,
+        "workbench": 29,
+        "display_board": 33,
+        "storage_box": 21,
+        "magnifier": 12
+      },
+      "occlusion": {
+        "pico_behind": {
+          "changedPx": 4846,
+          "changedPxInsideFrontPanel": 0,
+          "pass": true
+        },
+        "pico_front": {
+          "changedPx": 7063,
+          "changedPxInsideFrontPanel": 2102,
+          "pass": true
+        },
+        "plum_behind": {
+          "changedPx": 3232,
+          "changedPxInsideFrontPanel": 0,
+          "pass": true
+        },
+        "plum_front": {
+          "changedPx": 6534,
+          "changedPxInsideFrontPanel": 2964,
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "props": {
+    "workbench": {
+      "alphaMin": 0,
+      "opaquePx": 32844,
+      "transparentBackground": true,
+      "pass": true
+    },
+    "display_board": {
+      "alphaMin": 0,
+      "opaquePx": 88389,
+      "transparentBackground": true,
+      "contentAlignment": [
+        {
+          "scale": 0.7,
+          "content": "corners",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 18,
+          "emptyWithoutContent": true
+        },
+        {
+          "scale": 0.7,
+          "content": "lens",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 39.5,
+          "emptyWithoutContent": true
+        },
+        {
+          "scale": 1,
+          "content": "corners",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 18,
+          "emptyWithoutContent": true
+        },
+        {
+          "scale": 1,
+          "content": "lens",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 39.5,
+          "emptyWithoutContent": true
+        },
+        {
+          "scale": 1.4,
+          "content": "corners",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 18,
+          "emptyWithoutContent": true
+        },
+        {
+          "scale": 1.4,
+          "content": "lens",
+          "cornerErrorPx": 0,
+          "insideSurface": true,
+          "insetPerScale": 39.5,
+          "emptyWithoutContent": true
+        }
+      ],
+      "pass": true
+    },
+    "storage_box": {
+      "alphaMin": 0,
+      "opaquePx": 18307,
+      "transparentBackground": true,
+      "lidScrub": [
+        {
+          "open": 0,
+          "magnifierPxVisible": 0,
+          "lowestVisibleY": null
+        },
+        {
+          "open": 0.25,
+          "magnifierPxVisible": 5910,
+          "lowestVisibleY": 540
+        },
+        {
+          "open": 0.5,
+          "magnifierPxVisible": 5910,
+          "lowestVisibleY": 540
+        },
+        {
+          "open": 0.75,
+          "magnifierPxVisible": 5910,
+          "lowestVisibleY": 540
+        },
+        {
+          "open": 1,
+          "magnifierPxVisible": 5910,
+          "lowestVisibleY": 540
+        }
+      ],
+      "rimTopY": 542,
+      "pass": true
+    },
+    "magnifier": {
+      "alphaMin": 0,
+      "opaquePx": 2085,
+      "transparentBackground": true,
+      "onBench": {
+        "lowestMagnifierPixelRow": 651,
+        "surfaceY": 651.8,
+        "gapPx": 0.8
+      },
+      "lens": {
+        "alphaAtLensCentreAlone": 0,
+        "benchPixelThroughLens": [
+          28,
+          36,
+          37,
+          38
+        ],
+        "benchPixelNoLens": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "lensAlpha": 0.149
+      },
+      "pass": true
+    }
+  },
+  "effects": {
+    "focus_ring": {
+      "frames": 72,
+      "mode": "loop",
+      "joinError3Joins": 0,
+      "meanPixelStepAcrossJoin": 0.0908,
+      "maxMeanPixelStepInside": 0.1137,
+      "centreMaxAlphaWithin0_62R": 0,
+      "radiusInput": {
+        "r60Width": 160.8,
+        "r200Width": 536
+      },
+      "colorInput": "#ED4BA4",
+      "pass": true,
+      "transparentLayer": true,
+      "events": [
+        "pulse_start@0.000",
+        "pulse_peak@0.300",
+        "loop@1.200"
+      ]
+    },
+    "motion_trail": {
+      "frames": 32,
+      "mode": "one-shot",
+      "scrubForwardEqualsBackward": true,
+      "emptyAtStart": true,
+      "emptyAfterArrival": true,
+      "tailAlphaPerFrame": [
+        0,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.3,
+        0.297,
+        0.289,
+        0.274,
+        0.249,
+        0.211,
+        0.159,
+        0.089,
+        0
+      ],
+      "pointAtArrive": [
+        1340,
+        600
+      ],
+      "ownTransparentLayer": true,
+      "pass": true,
+      "transparentLayer": true,
+      "events": [
+        "depart@0.000",
+        "arrive@0.383",
+        "clear@0.533"
+      ]
+    },
+    "impact_puff": {
+      "light_0_15": {
+        "frames": 20,
+        "maxBlobs": 6,
+        "maxSpreadPx": 95.4,
+        "lastFrameMaxAlpha": 0.016,
+        "emptyAtEnd": true
+      },
+      "heavy_1_0": {
+        "frames": 30,
+        "maxBlobs": 11,
+        "maxSpreadPx": 247.7,
+        "lastFrameMaxAlpha": 0.007,
+        "emptyAtEnd": true
+      },
+      "pass": true,
+      "transparentLayer": true,
+      "events": [
+        "contact@0.000",
+        "peak@0.120",
+        "clear@0.400"
+      ]
+    },
+    "scene_wipe": {
+      "frames": 42,
+      "mode": "one-shot",
+      "coveredMarker": {
+        "t": 0.31666666666666665,
+        "name": "covered"
+      },
+      "coveredWindowFrames": [
+        19,
+        23
+      ],
+      "variants": {
+        "ltr_chevron": {
+          "startMaxAlpha": 0,
+          "endMaxAlpha": 0,
+          "fullyOpaqueFrames": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "f1LeadingSide": "left-first",
+          "swapAtCoveredFrameDiffPx": 0
+        },
+        "ltr_slant": {
+          "startMaxAlpha": 0,
+          "endMaxAlpha": 0,
+          "fullyOpaqueFrames": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "f1LeadingSide": "left-first",
+          "swapAtCoveredFrameDiffPx": 0
+        },
+        "rtl_chevron": {
+          "startMaxAlpha": 0,
+          "endMaxAlpha": 0,
+          "fullyOpaqueFrames": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "f1LeadingSide": "right-first",
+          "swapAtCoveredFrameDiffPx": 0
+        },
+        "rtl_slant": {
+          "startMaxAlpha": 0,
+          "endMaxAlpha": 0,
+          "fullyOpaqueFrames": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "f1LeadingSide": "right-first",
+          "swapAtCoveredFrameDiffPx": 0
+        }
+      },
+      "pass": true,
+      "transparentLayer": true,
+      "events": [
+        "start@0.000",
+        "covered@0.317",
+        "uncover@0.383",
+        "end@0.700"
+      ]
+    }
+  },
+  "rigs": {
+    "pico": {
+      "action": "explain",
+      "frames": 192,
+      "fillsPerFrame": 41,
+      "poseChangedSamples": 32,
+      "pass": true
+    },
+    "plum": {
+      "action": "walk",
+      "frames": 48,
+      "fillsPerFrame": 40,
+      "poseChangedSamples": 8,
+      "pass": true
+    }
+  },
+  "engine": {
+    "publicEntry": true,
+    "ids": {
+      "environments": [
+        "studio",
+        "courtyard"
+      ],
+      "props": [
+        "workbench",
+        "display_board",
+        "storage_box",
+        "magnifier"
+      ],
+      "effects": [
+        "focus_ring",
+        "motion_trail",
+        "impact_puff",
+        "scene_wipe"
+      ]
+    }
+  }
+}

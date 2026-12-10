@@ -1,0 +1,42 @@
+[
+  {
+    "file": "public/kit/effects/focus_ring.webm",
+    "frames": 72,
+    "bytes": 328072,
+    "decodedFrame10": {
+      "transparentPx": 2035371,
+      "visiblePx": 38229,
+      "realAlpha": true
+    }
+  },
+  {
+    "file": "public/kit/effects/motion_trail.webm",
+    "frames": 33,
+    "bytes": 63642,
+    "decodedFrame10": {
+      "transparentPx": 2067031,
+      "visiblePx": 6569,
+      "realAlpha": true
+    }
+  },
+  {
+    "file": "public/kit/effects/impact_puff.webm",
+    "frames": 25,
+    "bytes": 49790,
+    "decodedFrame10": {
+      "transparentPx": 2066399,
+      "visiblePx": 7201,
+      "realAlpha": true
+    }
+  },
+  {
+    "file": "public/kit/effects/scene_wipe.webm",
+    "frames": 43,
+    "bytes": 378262,
+    "decodedFrame10": {
+      "transparentPx": 660760,
+      "visiblePx": 1412840,
+      "realAlpha": true
+    }
+  }
+]

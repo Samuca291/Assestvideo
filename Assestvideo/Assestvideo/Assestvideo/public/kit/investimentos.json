@@ -1,0 +1,1256 @@
+{
+  "category": "Cenários › Investimentos",
+  "fps": 60,
+  "space": "scene px, 1920×1080, origin top-left, x → right, y ↓ (same as the rigs)",
+  "layerTransform": "screen = (world − camera·parallax − (960,540))·zoom + (960,540)",
+  "stack": "stage background layers · slot back · stage midground · slot action (actors, feet + contact shadow on the floor plane) · stage foreground · slot front · slot overlay · screen overlay",
+  "cameraModes": {
+    "locked": "default for every scene: camera at the reference pose (0, 0, zoom 1), zero movement",
+    "parallax": "optional per shot: revealCamera(id, t, strength) — one eased path that ends at the reference pose; strength 0 = locked"
+  },
+  "render": "node tools/invest-tools.mjs render examples/invest/<config>.json",
+  "scenes": [
+    {
+      "id": "investor_home",
+      "label": "Casa do investidor",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "aportes",
+        "orçamento",
+        "reserva de emergência"
+      ],
+      "light": "warm morning",
+      "dominant": "#FBA75C",
+      "cameraUse": "Travada para a mesa e os documentos",
+      "source": "src/kit/invest_environments.js#investor_home",
+      "still": "public/kit/environments/investor_home.still.png",
+      "thumbnail": "public/kit/environments/investor_home.thumb.png",
+      "layeredSvg": "public/kit/environments/investor_home.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.3,
+          "removable": false,
+          "desc": "morning sky, sun and distant rooftops seen through the window (opaque base)",
+          "depth": 0.3,
+          "file": "public/kit/environments/investor_home.background.layered.svg",
+          "png": "public/kit/environments/investor_home.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "room",
+          "stage": "background",
+          "parallax": 0.8,
+          "removable": false,
+          "desc": "back wall with the window cut-out, curtain, tiled kitchenette, calendar, shelf",
+          "depth": 0.8,
+          "file": "public/kit/environments/investor_home.room.layered.svg",
+          "png": "public/kit/environments/investor_home.room.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor, rug and the table with notebook + bookmark, bill envelope, laptop (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/investor_home.midground.layered.svg",
+          "png": "public/kit/environments/investor_home.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "chair back and the lip of the near wooden table with a mug (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/investor_home.foreground.layered.svg",
+          "png": "public/kit/environments/investor_home.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 880,
+      "floorBand": [
+        840,
+        950
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1480,
+        "y": 880,
+        "facing": -22
+      },
+      "overlaySafe": {
+        "x": 1390,
+        "y": 96,
+        "w": 470,
+        "h": 370
+      },
+      "surfaces": {
+        "laptop_screen": {
+          "layer": "midground",
+          "x": 586,
+          "y": 534,
+          "w": 268,
+          "h": 176,
+          "desc": "tela do notebook (limpa)"
+        },
+        "wall_calendar": {
+          "layer": "room",
+          "x": 1242,
+          "y": 270,
+          "w": 100,
+          "h": 96,
+          "desc": "folha do calendário de parede (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -110,
+            110
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": 90
+            },
+            {
+              "t": 2.6,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.6,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 1280,
+          "x1": 1680,
+          "y": 880
+        },
+        "boardWall": {
+          "x": 1390,
+          "y": 96,
+          "w": 470,
+          "h": 370
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1480,
+          "y": 880
+        },
+        "support": {
+          "x": 1230,
+          "y": 880
+        },
+        "workbench": {
+          "x": 1220,
+          "y": 884
+        },
+        "display_board": {
+          "x": 1625,
+          "y": 866
+        },
+        "storage_box": {
+          "x": 1720,
+          "y": 920
+        }
+      }
+    },
+    {
+      "id": "market_room",
+      "label": "Sala de mercado e tesouraria",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "renda fixa",
+        "juros",
+        "títulos",
+        "ações"
+      ],
+      "light": "cool blue + warm desk lamp",
+      "dominant": "#141F73",
+      "cameraUse": "Travada para telas e comparações de taxas",
+      "source": "src/kit/invest_environments.js#market_room",
+      "still": "public/kit/environments/market_room.still.png",
+      "thumbnail": "public/kit/environments/market_room.thumb.png",
+      "layeredSvg": "public/kit/environments/market_room.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.25,
+          "removable": false,
+          "desc": "dusk sky and distant city seen through the glass (opaque base)",
+          "depth": 0.25,
+          "file": "public/kit/environments/market_room.background.layered.svg",
+          "png": "public/kit/environments/market_room.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "room",
+          "stage": "background",
+          "parallax": 0.7,
+          "removable": false,
+          "desc": "glass partition with mullions, ceiling baffles, sill, far workstations",
+          "depth": 0.7,
+          "file": "public/kit/environments/market_room.room.layered.svg",
+          "png": "public/kit/environments/market_room.room.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor, diagonal analyst desk with warm lamp, the unobstructed display on its stand (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/market_room.midground.layered.svg",
+          "png": "public/kit/environments/market_room.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "near desk edge with cropped keyboard and a monitor edge (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/market_room.foreground.layered.svg",
+          "png": "public/kit/environments/market_room.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 890,
+      "floorBand": [
+        850,
+        960
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1035,
+        "y": 890,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 90,
+        "y": 150,
+        "w": 700,
+        "h": 300
+      },
+      "surfaces": {
+        "main_display": {
+          "layer": "midground",
+          "x": 1174,
+          "y": 262,
+          "w": 492,
+          "h": 292,
+          "desc": "tela principal (limpa): comparação de títulos / preço da ação"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -120,
+            120
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -100
+            },
+            {
+              "t": 2.6,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.6,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 835,
+          "x1": 1235,
+          "y": 890
+        },
+        "boardWall": {
+          "x": 90,
+          "y": 150,
+          "w": 700,
+          "h": 300
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1035,
+          "y": 890
+        },
+        "support": {
+          "x": 1290,
+          "y": 890
+        },
+        "workbench": {
+          "x": 775,
+          "y": 894
+        },
+        "display_board": {
+          "x": 440,
+          "y": 876
+        },
+        "storage_box": {
+          "x": 1275,
+          "y": 930
+        }
+      }
+    },
+    {
+      "id": "neighborhood_grocery",
+      "label": "Supermercado de bairro",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "inflação",
+        "preços",
+        "poder de compra",
+        "retorno real"
+      ],
+      "light": "fresh daylight",
+      "dominant": "#1FA892",
+      "cameraUse": "Revelação curta do corredor, depois travar na prateleira",
+      "source": "src/kit/invest_environments.js#neighborhood_grocery",
+      "still": "public/kit/environments/neighborhood_grocery.still.png",
+      "thumbnail": "public/kit/environments/neighborhood_grocery.thumb.png",
+      "layeredSvg": "public/kit/environments/neighborhood_grocery.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.5,
+          "removable": false,
+          "desc": "back of the store beyond the aisle: storefront window, far checkout, pendant lamps (opaque base)",
+          "depth": 0.5,
+          "file": "public/kit/environments/neighborhood_grocery.background.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "tiled floor in perspective and the shelf with unbranded staples, rails, brackets and 2 price-label holders (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/neighborhood_grocery.midground.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "near produce crate with a visible rim (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/neighborhood_grocery.foreground.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 892,
+      "floorBand": [
+        852,
+        962
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 500,
+        "y": 892,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 70,
+        "y": 70,
+        "w": 560,
+        "h": 250
+      },
+      "surfaces": {
+        "price_label_a": {
+          "layer": "midground",
+          "x": 824,
+          "y": 478,
+          "w": 176,
+          "h": 58,
+          "desc": "porta-etiqueta de preço A (arroz) — em branco"
+        },
+        "price_label_b": {
+          "layer": "midground",
+          "x": 1204,
+          "y": 478,
+          "w": 176,
+          "h": 58,
+          "desc": "porta-etiqueta de preço B (feijão) — em branco"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": 150
+            },
+            {
+              "t": 2.4,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.4,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 300,
+          "x1": 700,
+          "y": 892
+        },
+        "boardWall": {
+          "x": 70,
+          "y": 70,
+          "w": 560,
+          "h": 250
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 500,
+          "y": 892
+        },
+        "support": {
+          "x": 750,
+          "y": 892
+        },
+        "workbench": {
+          "x": 760,
+          "y": 896
+        },
+        "display_board": {
+          "x": 350,
+          "y": 878
+        },
+        "storage_box": {
+          "x": 260,
+          "y": 932
+        }
+      }
+    },
+    {
+      "id": "property_block",
+      "label": "Quarteirão imobiliário",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "aluguéis",
+        "vacância",
+        "fundos imobiliários"
+      ],
+      "light": "clear day",
+      "dominant": "#7FB8F7",
+      "cameraUse": "Revelação lateral suave ao longo das fachadas",
+      "source": "src/kit/invest_environments.js#property_block",
+      "still": "public/kit/environments/property_block.still.png",
+      "thumbnail": "public/kit/environments/property_block.thumb.png",
+      "layeredSvg": "public/kit/environments/property_block.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.15,
+          "removable": false,
+          "desc": "clear sky, sun, clouds, hazy distant blocks (opaque base)",
+          "depth": 0.15,
+          "file": "public/kit/environments/property_block.background.layered.svg",
+          "png": "public/kit/environments/property_block.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "skyline",
+          "stage": "background",
+          "parallax": 0.5,
+          "removable": false,
+          "desc": "roof terraces, water tanks and a more distant apartment block",
+          "depth": 0.5,
+          "file": "public/kit/environments/property_block.skyline.layered.svg",
+          "png": "public/kit/environments/property_block.skyline.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "façades: open shop with awning, shuttered unit with blank sign, two apartment entrances, flats; sidewalk and street (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/property_block.midground.layered.svg",
+          "png": "public/kit/environments/property_block.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "tree trunk with leaves and the edge of a bus shelter on the near sidewalk (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/property_block.foreground.layered.svg",
+          "png": "public/kit/environments/property_block.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 884,
+      "floorBand": [
+        844,
+        954
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 735,
+        "y": 884,
+        "facing": 0
+      },
+      "overlaySafe": {
+        "x": 240,
+        "y": 50,
+        "w": 1000,
+        "h": 250
+      },
+      "surfaces": {
+        "shop_sign": {
+          "layer": "midground",
+          "x": 226,
+          "y": 512,
+          "w": 400,
+          "h": 48,
+          "desc": "letreiro da loja aberta (em branco)"
+        },
+        "vacant_sign": {
+          "layer": "midground",
+          "x": 850,
+          "y": 508,
+          "w": 420,
+          "h": 52,
+          "desc": "área de letreiro editável da unidade fechada (em branco)"
+        },
+        "shutter_notice": {
+          "layer": "midground",
+          "x": 990,
+          "y": 640,
+          "w": 140,
+          "h": 90,
+          "desc": "placa na porta de enrolar (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -150
+            },
+            {
+              "t": 3.2,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3.2,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 535,
+          "x1": 935,
+          "y": 884
+        },
+        "boardWall": {
+          "x": 240,
+          "y": 50,
+          "w": 1000,
+          "h": 250
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 735,
+          "y": 884
+        },
+        "support": {
+          "x": 985,
+          "y": 884
+        },
+        "workbench": {
+          "x": 995,
+          "y": 888
+        },
+        "display_board": {
+          "x": 740,
+          "y": 870
+        },
+        "storage_box": {
+          "x": 495,
+          "y": 924
+        }
+      }
+    },
+    {
+      "id": "factory_floor",
+      "label": "Fábrica em operação",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "ações",
+        "custos",
+        "lucros",
+        "dividendos",
+        "reinvestimento"
+      ],
+      "light": "cool metal + warm task lights",
+      "dominant": "#3A2C8C",
+      "cameraUse": "Revelação lateral breve ao longo da produção, depois manter",
+      "source": "src/kit/invest_environments.js#factory_floor",
+      "still": "public/kit/environments/factory_floor.still.png",
+      "thumbnail": "public/kit/environments/factory_floor.thumb.png",
+      "layeredSvg": "public/kit/environments/factory_floor.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.6,
+          "removable": false,
+          "desc": "back wall, steel trusses, high windows, receiving door, open loading door at dispatch (opaque base)",
+          "depth": 0.6,
+          "file": "public/kit/environments/factory_floor.background.layered.svg",
+          "png": "public/kit/environments/factory_floor.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor with route markings: receiving pallets → press station → conveyor → packing robot → packaged goods at dispatch (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/factory_floor.midground.layered.svg",
+          "png": "public/kit/environments/factory_floor.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "visitor walkway deck and a short safety rail on the near edge (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/factory_floor.foreground.layered.svg",
+          "png": "public/kit/environments/factory_floor.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 934,
+      "floorBand": [
+        894,
+        1004
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1010,
+        "y": 934,
+        "facing": 0
+      },
+      "overlaySafe": {
+        "x": 880,
+        "y": 340,
+        "w": 300,
+        "h": 190
+      },
+      "surfaces": {
+        "station_panel_1": {
+          "layer": "midground",
+          "x": 498,
+          "y": 474,
+          "w": 84,
+          "h": 60,
+          "desc": "painel da estação 1 (em branco)"
+        },
+        "station_panel_2": {
+          "layer": "midground",
+          "x": 1396,
+          "y": 566,
+          "w": 96,
+          "h": 64,
+          "desc": "painel da estação 2 (em branco)"
+        },
+        "production_board": {
+          "layer": "background",
+          "x": 910,
+          "y": 366,
+          "w": 240,
+          "h": 140,
+          "desc": "quadro de produção na parede (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -150
+            },
+            {
+              "t": 3,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 810,
+          "x1": 1210,
+          "y": 934
+        },
+        "boardWall": {
+          "x": 880,
+          "y": 340,
+          "w": 300,
+          "h": 190
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1010,
+          "y": 934
+        },
+        "support": {
+          "x": 760,
+          "y": 934
+        },
+        "workbench": {
+          "x": 750,
+          "y": 938
+        },
+        "display_board": {
+          "x": 1030,
+          "y": 920
+        },
+        "storage_box": {
+          "x": 1250,
+          "y": 974
+        }
+      }
+    },
+    {
+      "id": "cargo_port",
+      "label": "Porto de cargas",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "câmbio",
+        "exportadoras",
+        "comércio exterior"
+      ],
+      "light": "hazy golden hour",
+      "dominant": "#FF8A45",
+      "cameraUse": "Revelação suave do cais em direção ao navio",
+      "source": "src/kit/invest_environments.js#cargo_port",
+      "still": "public/kit/environments/cargo_port.still.png",
+      "thumbnail": "public/kit/environments/cargo_port.thumb.png",
+      "layeredSvg": "public/kit/environments/cargo_port.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.12,
+          "removable": false,
+          "desc": "sky, low sun, cloud bands, far hills (opaque base)",
+          "depth": 0.12,
+          "file": "public/kit/environments/cargo_port.background.layered.svg",
+          "png": "public/kit/environments/cargo_port.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "horizon",
+          "stage": "background",
+          "parallax": 0.4,
+          "removable": false,
+          "desc": "hazy horizon water, sun reflection, distant cranes, far ship, breakwater light",
+          "depth": 0.4,
+          "file": "public/kit/environments/cargo_port.horizon.layered.svg",
+          "png": "public/kit/environments/cargo_port.horizon.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "moored ship with containers, waterline, gantry crane, container stacks, working quay (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/cargo_port.midground.layered.svg",
+          "png": "public/kit/environments/cargo_port.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "quay bollard with mooring rope and a coil of rope (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/cargo_port.foreground.layered.svg",
+          "png": "public/kit/environments/cargo_port.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 890,
+      "floorBand": [
+        850,
+        960
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 520,
+        "y": 890,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 80,
+        "y": 60,
+        "w": 780,
+        "h": 330
+      },
+      "surfaces": {
+        "container_panel": {
+          "layer": "midground",
+          "x": 1652,
+          "y": 716,
+          "w": 150,
+          "h": 56,
+          "desc": "lateral de contêiner claro no cais (em branco)"
+        },
+        "quay_sign": {
+          "layer": "midground",
+          "x": 1014,
+          "y": 706,
+          "w": 132,
+          "h": 72,
+          "desc": "placa do cais (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -140
+            },
+            {
+              "t": 3.4,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3.4,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 320,
+          "x1": 720,
+          "y": 890
+        },
+        "boardWall": {
+          "x": 80,
+          "y": 60,
+          "w": 780,
+          "h": 330
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 520,
+          "y": 890
+        },
+        "support": {
+          "x": 770,
+          "y": 890
+        },
+        "workbench": {
+          "x": 780,
+          "y": 894
+        },
+        "display_board": {
+          "x": 470,
+          "y": 876
+        },
+        "storage_box": {
+          "x": 280,
+          "y": 930
+        }
+      }
+    }
+  ]
+}

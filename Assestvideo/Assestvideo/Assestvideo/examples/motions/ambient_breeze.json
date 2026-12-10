@@ -1,0 +1,45 @@
+{
+  "_about": "Brisa contínua com câmera travada: cortinas presas no varão e plantas presas no vaso; a ponta livre se move mais. Dois ciclos de 4 s (emenda em 4 s). envTime fixo congela o balanço não periódico do cenário para o loop fechar.",
+  "scene": "investor_home",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 8,
+  "envTime": 0,
+  "items": [
+    {
+      "id": "brisa",
+      "kind": "motion",
+      "motion": "ambient_breeze",
+      "start": 0,
+      "inputs": {
+        "strength": 13,
+        "cycle": 4,
+        "layers": [
+          {
+            "part": "curtain",
+            "anchor": "top"
+          },
+          {
+            "part": "window.plant",
+            "anchor": "bottom",
+            "rigid": 0.36,
+            "phase": 0.3,
+            "strength": 0.8
+          },
+          {
+            "part": "shelf.plant",
+            "anchor": "bottom",
+            "rigid": 0.36,
+            "phase": 0.55,
+            "strength": 0.6
+          }
+        ]
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/ambient_breeze.preview.mp4"
+  }
+}

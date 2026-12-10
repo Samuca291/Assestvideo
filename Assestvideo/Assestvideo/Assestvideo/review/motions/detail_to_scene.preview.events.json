@@ -1,0 +1,89 @@
+{
+  "END": 5,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.3,
+      "local": 0,
+      "name": "pico.point:eyes_to_target",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.41,
+      "local": 0.11,
+      "name": "pico.point:gather",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.6,
+      "local": 0.3,
+      "name": "pico.point:full_extension",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.72,
+      "local": 0.42,
+      "name": "pico.point:tip_settled",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 1.6,
+      "local": 0,
+      "name": "detail_to_scene:handoff",
+      "item": "virar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.95,
+      "local": 1.65,
+      "name": "pico.point:hold_end",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 2.2329999999999997,
+      "local": 1.9329999999999998,
+      "name": "pico.point:released",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 2.8,
+      "local": 1.2,
+      "name": "detail_to_scene:settled",
+      "item": "virar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 2.8,
+      "name": "camera:locked",
+      "shot": 1
+    },
+    {
+      "t": 3.6999999999999997,
+      "local": 0.7,
+      "name": "plum.explain:emphasis",
+      "item": "plum",
+      "kind": "character",
+      "shot": 1
+    }
+  ]
+}

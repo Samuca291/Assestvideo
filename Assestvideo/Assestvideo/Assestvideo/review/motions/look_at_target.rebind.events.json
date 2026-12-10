@@ -1,0 +1,91 @@
+{
+  "END": 4.6,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "plum.idle:breath_start",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.3,
+      "local": 0,
+      "name": "look_at_target:eyes_lead",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.44,
+      "local": 0.14,
+      "name": "look_at_target:head_follows",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.6,
+      "local": 0,
+      "name": "follow_path:depart",
+      "item": "lupa_voa",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1,
+      "local": 1,
+      "name": "plum.idle:breath_peak",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 3,
+      "local": 3,
+      "name": "plum.idle:breath_trough",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 3,
+      "local": 2.4,
+      "name": "follow_path:arrive",
+      "item": "lupa_voa",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3,
+      "local": 2.7,
+      "name": "look_at_target:turn_away",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 4,
+      "local": 3.7,
+      "name": "look_at_target:release",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 4.59,
+      "local": 4.29,
+      "name": "look_at_target:neutral",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

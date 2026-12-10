@@ -1,0 +1,173 @@
+{
+  "_about": "O painel da estação 1 da fábrica vira o diagrama do quadro na cena seguinte (conteúdo, posição, recorte e escala coincidem na passagem).",
+  "scene": "factory_floor",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 2.6,
+  "actor": [
+    {
+      "id": "pico",
+      "rig": "pico",
+      "action": "point",
+      "x": 790,
+      "y": 934,
+      "facing": -20,
+      "start": 0.3,
+      "inputs": {
+        "target": {
+          "x": 540,
+          "y": 504
+        },
+        "hold": 1.3
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "virar",
+      "kind": "motion",
+      "motion": "detail_to_scene",
+      "start": 1.6,
+      "inputs": {
+        "source": {
+          "surface": "station_panel_1"
+        },
+        "destination": {
+          "item": "board",
+          "anchor": "content"
+        },
+        "duration": 1.2
+      }
+    }
+  ],
+  "next": {
+    "scene": "studio",
+    "camera": {
+      "mode": "locked"
+    },
+    "end": 2.2,
+    "actor": [
+      {
+        "id": "plum",
+        "rig": "plum",
+        "action": "explain",
+        "x": 800,
+        "y": 880,
+        "facing": 30,
+        "start": 0.2,
+        "inputs": {
+          "visemes": "none",
+          "emphasis": [
+            0.7
+          ],
+          "duration": 2
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "board",
+        "kind": "prop",
+        "prop": "display_board",
+        "x": 1320,
+        "y": 862,
+        "scale": 1.25,
+        "content": [
+          {
+            "k": "rect",
+            "x": 0,
+            "y": 0,
+            "w": 384,
+            "h": 234,
+            "r": 0,
+            "fill": "#EEF3FF"
+          },
+          {
+            "k": "rect",
+            "x": 40,
+            "y": 150,
+            "w": 44,
+            "h": 56,
+            "r": 6,
+            "fill": "#8CAAF7"
+          },
+          {
+            "k": "rect",
+            "x": 104,
+            "y": 122,
+            "w": 44,
+            "h": 84,
+            "r": 6,
+            "fill": "#33B9D7"
+          },
+          {
+            "k": "rect",
+            "x": 168,
+            "y": 96,
+            "w": 44,
+            "h": 110,
+            "r": 6,
+            "fill": "#243CDB"
+          },
+          {
+            "k": "rect",
+            "x": 232,
+            "y": 64,
+            "w": 44,
+            "h": 142,
+            "r": 6,
+            "fill": "#FF851D"
+          },
+          {
+            "k": "rect",
+            "x": 296,
+            "y": 34,
+            "w": 44,
+            "h": 172,
+            "r": 6,
+            "fill": "#ED4BA4"
+          },
+          {
+            "k": "line",
+            "x1": 30,
+            "y1": 210,
+            "x2": 354,
+            "y2": 210,
+            "w": 5,
+            "fill": "#180A59"
+          },
+          {
+            "k": "line",
+            "x1": 50,
+            "y1": 128,
+            "x2": 190,
+            "y2": 72,
+            "w": 5,
+            "fill": "#FFD244"
+          },
+          {
+            "k": "line",
+            "x1": 190,
+            "y1": 72,
+            "x2": 318,
+            "y2": 20,
+            "w": 5,
+            "fill": "#FFD244"
+          },
+          {
+            "k": "circle",
+            "x": 318,
+            "y": 20,
+            "r": 9,
+            "fill": "#FFD244"
+          }
+        ]
+      }
+    ]
+  },
+  "output": {
+    "type": "clip",
+    "file": "review/motions/detail_to_scene.preview.mp4"
+  }
+}

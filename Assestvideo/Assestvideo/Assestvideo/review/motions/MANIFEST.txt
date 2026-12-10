@@ -1,0 +1,22 @@
+AnimationKit — Animações reutilizáveis: review renders (1920×1080, 60 FPS, H.264 libx264 CRF 17, yuv420p, no audio)
+
+review/motions/look_at_target.preview.mp4  00:00:05.20  (312 frames expected)  339 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 526 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/look_at_target.rebind.mp4  00:00:04.60  (276 frames expected)  711 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1259 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/pick_up_and_show.preview.mp4  00:00:04.40  (264 frames expected)  317 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 582 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/pick_up_and_show.rebind.mp4  00:00:04.40  (264 frames expected)  619 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1145 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/detail_to_scene.preview.mp4  00:00:05.00  (300 frames expected)  704 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1145 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/detail_to_scene.rebind.mp4  00:00:04.00  (240 frames expected)  546 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1110 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/follow_path.preview.mp4  00:00:04.20  (252 frames expected)  321 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 619 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/follow_path.rebind.mp4  00:00:03.80  (228 frames expected)  182 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 383 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/shape_morph.preview.mp4  00:00:02.80  (168 frames expected)  144 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 412 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/shape_morph.rebind.mp4  00:00:02.80  (168 frames expected)  348 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1010 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/ambient_breeze.preview.mp4  00:00:08.00  (480 frames expected)  314 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 314 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/ambient_breeze.rebind.mp4  00:00:06.40  (384 frames expected)  1139 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1451 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/combined.preview.mp4  00:00:06.00  (360 frames expected)  1022 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1388 kb/s, 60 fps, 60 tbr, 15360 tbn
+review/motions/combined.rebind.mp4  00:00:06.00  (360 frames expected)  867 kB  h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1177 kb/s, 60 fps, 60 tbr, 15360 tbn
+
+review/motions/contact-sheet.png   84 frames decoded from the clips above (6 per clip)
+review/motions/probe-1.png, probe-2.png, probe-closeups.png   direct seek(t) renders
+review/motions/motion-report.json   numeric acceptance checks
+review/motions/clips-report.json    decoded frames vs seek(t), single-frame pops
+review/motions/app-smoke.json       headless click-through of the catalog panel

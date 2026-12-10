@@ -1,0 +1,176 @@
+{
+  "investor_home": {
+    "file": "review/invest/investor_home.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 3002 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -110,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 110,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 0.994,
+    "meanStepReadingHold": 0.003,
+    "maxStepReadingHold": 0.009,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "market_room": {
+    "file": "review/invest/market_room.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 3127 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -120,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 120,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 1.046,
+    "meanStepReadingHold": 0.012,
+    "maxStepReadingHold": 0.062,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "neighborhood_grocery": {
+    "file": "review/invest/neighborhood_grocery.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 5455 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -150,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 150,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 3.129,
+    "meanStepReadingHold": 0.006,
+    "maxStepReadingHold": 0.014,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "property_block": {
+    "file": "review/invest/property_block.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4510 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -150,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 150,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 2.808,
+    "meanStepReadingHold": 0.005,
+    "maxStepReadingHold": 0.009,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "factory_floor": {
+    "file": "review/invest/factory_floor.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 4893 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -150,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 150,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 2.314,
+    "meanStepReadingHold": 0.026,
+    "maxStepReadingHold": 0.041,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "cargo_port": {
+    "file": "review/invest/cargo_port.limits.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 3551 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "cameraKeys": [
+      {
+        "t": 0,
+        "x": -150,
+        "y": -20
+      },
+      {
+        "t": 1.7,
+        "x": 150,
+        "y": 20
+      },
+      {
+        "t": 2.9,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "framesDecoded": 240,
+    "meanStepMoving": 1.351,
+    "meanStepReadingHold": 0.002,
+    "maxStepReadingHold": 0.005,
+    "singleFramePops": [],
+    "pass": true
+  }
+}

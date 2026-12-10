@@ -1,0 +1,38 @@
+{
+  "browser": "chromium-headless-shell (playwright-core)",
+  "page": "dist/index.html (single-file build)",
+  "cards": [
+    "investor_home",
+    "market_room",
+    "neighborhood_grocery",
+    "property_block",
+    "factory_floor",
+    "cargo_port"
+  ],
+  "locked": {
+    "END": 5.4,
+    "EV": [
+      "pico.idle:breath_start",
+      "pico.idle:breath_peak",
+      "pico.idle:breath_trough",
+      "camera:locked"
+    ]
+  },
+  "openScene": true,
+  "seekSameFrameAfterScrubbing": true,
+  "par": {
+    "END": 4.4,
+    "EV": [
+      "pico.idle:breath_start@0",
+      "pico.idle:breath_peak@0.875",
+      "pico.idle:breath_trough@2.625",
+      "camera:reveal_start@0",
+      "camera:settled@2.4",
+      "reading_hold:start@2.4"
+    ]
+  },
+  "searchCambio": [
+    "cargo_port"
+  ],
+  "pageErrors": []
+}

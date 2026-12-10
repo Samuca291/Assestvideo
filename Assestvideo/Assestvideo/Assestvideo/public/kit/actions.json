@@ -1,0 +1,990 @@
+{
+  "fps": 60,
+  "sceneSpace": {
+    "w": 1920,
+    "h": 1080,
+    "fps": 60,
+    "doc": "Scene px: origin top-left, x → right, y ↓, 1920×1080 reference composition. Root (x, y) is the ground point between the feet; scale multiplies character units."
+  },
+  "visemes": {
+    "rest": {
+      "open": 0,
+      "wide": 0
+    },
+    "MBP": {
+      "open": 0,
+      "wide": -0.15
+    },
+    "AI": {
+      "open": 0.9,
+      "wide": 0.15
+    },
+    "E": {
+      "open": 0.45,
+      "wide": 0.55
+    },
+    "O": {
+      "open": 0.62,
+      "wide": -0.4
+    },
+    "U": {
+      "open": 0.3,
+      "wide": -0.55
+    },
+    "FV": {
+      "open": 0.16,
+      "wide": 0.1
+    },
+    "L": {
+      "open": 0.42,
+      "wide": 0.1
+    },
+    "WQ": {
+      "open": 0.24,
+      "wide": -0.5
+    },
+    "etc": {
+      "open": 0.32,
+      "wide": 0
+    }
+  },
+  "silentFixture": {
+    "text": "Look — this part turns around!  (silent fixture, no recorded dialogue)",
+    "visemes": [
+      {
+        "t": 0.2,
+        "v": "L"
+      },
+      {
+        "t": 0.28,
+        "v": "U"
+      },
+      {
+        "t": 0.4,
+        "v": "etc"
+      },
+      {
+        "t": 0.5,
+        "v": "rest"
+      },
+      {
+        "t": 0.8,
+        "v": "etc"
+      },
+      {
+        "t": 0.88,
+        "v": "E"
+      },
+      {
+        "t": 0.99,
+        "v": "etc"
+      },
+      {
+        "t": 1.1,
+        "v": "MBP"
+      },
+      {
+        "t": 1.18,
+        "v": "AI"
+      },
+      {
+        "t": 1.32,
+        "v": "etc"
+      },
+      {
+        "t": 1.44,
+        "v": "etc"
+      },
+      {
+        "t": 1.52,
+        "v": "E"
+      },
+      {
+        "t": 1.62,
+        "v": "etc"
+      },
+      {
+        "t": 1.74,
+        "v": "AI"
+      },
+      {
+        "t": 1.86,
+        "v": "WQ"
+      },
+      {
+        "t": 1.98,
+        "v": "O"
+      },
+      {
+        "t": 2.12,
+        "v": "etc"
+      },
+      {
+        "t": 2.24,
+        "v": "rest"
+      }
+    ],
+    "emphasis": [
+      {
+        "t": 0.9,
+        "s": 1
+      }
+    ]
+  },
+  "actions": {
+    "idle": {
+      "pico": {
+        "id": "idle",
+        "label": "idle — attentive rest",
+        "mode": "loop",
+        "frames": 210,
+        "duration": 3.5,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [],
+        "events": [
+          {
+            "t": 0,
+            "name": "breath_start"
+          },
+          {
+            "t": 0.875,
+            "name": "breath_peak"
+          },
+          {
+            "t": 2.625,
+            "name": "breath_trough"
+          }
+        ]
+      },
+      "plum": {
+        "id": "idle",
+        "label": "idle — attentive rest",
+        "mode": "loop",
+        "frames": 240,
+        "duration": 4,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [],
+        "events": [
+          {
+            "t": 0,
+            "name": "breath_start"
+          },
+          {
+            "t": 1,
+            "name": "breath_peak"
+          },
+          {
+            "t": 3,
+            "name": "breath_trough"
+          }
+        ]
+      }
+    },
+    "walk": {
+      "pico": {
+        "id": "walk",
+        "label": "walk — two-step cycle",
+        "mode": "loop",
+        "frames": 56,
+        "duration": 0.9333333333333333,
+        "entry": "contact_L",
+        "exit": "contact_L or contact_R",
+        "inputs": [
+          {
+            "key": "travel",
+            "type": "select",
+            "options": [
+              "in-place",
+              "translate"
+            ],
+            "default": "in-place",
+            "label": "Root travel"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "contact_L"
+          },
+          {
+            "t": 0.08399999999999999,
+            "name": "down_L"
+          },
+          {
+            "t": 0.24266666666666667,
+            "name": "lift_R"
+          },
+          {
+            "t": 0.26133333333333336,
+            "name": "passing_L"
+          },
+          {
+            "t": 0.4666666666666667,
+            "name": "contact_R"
+          },
+          {
+            "t": 0.5506666666666666,
+            "name": "down_R"
+          },
+          {
+            "t": 0.7093333333333334,
+            "name": "lift_L"
+          },
+          {
+            "t": 0.7280000000000001,
+            "name": "passing_R"
+          }
+        ],
+        "stride": 103.57142857142856,
+        "speed": 110.96938775510202
+      },
+      "plum": {
+        "id": "walk",
+        "label": "walk — two-step cycle",
+        "mode": "loop",
+        "frames": 48,
+        "duration": 0.8,
+        "entry": "contact_L",
+        "exit": "contact_L or contact_R",
+        "inputs": [
+          {
+            "key": "travel",
+            "type": "select",
+            "options": [
+              "in-place",
+              "translate"
+            ],
+            "default": "in-place",
+            "label": "Root travel"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "contact_L"
+          },
+          {
+            "t": 0.072,
+            "name": "down_L"
+          },
+          {
+            "t": 0.20800000000000002,
+            "name": "lift_R"
+          },
+          {
+            "t": 0.22400000000000003,
+            "name": "passing_L"
+          },
+          {
+            "t": 0.4,
+            "name": "contact_R"
+          },
+          {
+            "t": 0.472,
+            "name": "down_R"
+          },
+          {
+            "t": 0.6080000000000001,
+            "name": "lift_L"
+          },
+          {
+            "t": 0.6240000000000001,
+            "name": "passing_R"
+          }
+        ],
+        "stride": 71.42857142857142,
+        "speed": 89.28571428571426
+      }
+    },
+    "turn": {
+      "pico": {
+        "id": "turn",
+        "label": "turn — notice and turn",
+        "mode": "oneshot",
+        "frames": 30,
+        "duration": 0.5,
+        "entry": "facing (start)",
+        "exit": "facing (to)",
+        "inputs": [
+          {
+            "key": "to",
+            "type": "number",
+            "min": -180,
+            "max": 180,
+            "step": 5,
+            "default": null,
+            "label": "Facing to (deg; empty = mirror)"
+          },
+          {
+            "key": "target",
+            "type": "point",
+            "default": null,
+            "label": "or face a target (scene px)"
+          },
+          {
+            "key": "via",
+            "type": "select",
+            "options": [
+              "front",
+              "back"
+            ],
+            "default": "front",
+            "label": "Rotate via"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_lead"
+          },
+          {
+            "t": 0.04,
+            "name": "head_follows"
+          },
+          {
+            "t": 0.1,
+            "name": "body_follows"
+          },
+          {
+            "t": 0.46,
+            "name": "facing_reached"
+          }
+        ]
+      },
+      "plum": {
+        "id": "turn",
+        "label": "turn — notice and turn",
+        "mode": "oneshot",
+        "frames": 34,
+        "duration": 0.5666666666666667,
+        "entry": "facing (start)",
+        "exit": "facing (to)",
+        "inputs": [
+          {
+            "key": "to",
+            "type": "number",
+            "min": -180,
+            "max": 180,
+            "step": 5,
+            "default": null,
+            "label": "Facing to (deg; empty = mirror)"
+          },
+          {
+            "key": "target",
+            "type": "point",
+            "default": null,
+            "label": "or face a target (scene px)"
+          },
+          {
+            "key": "via",
+            "type": "select",
+            "options": [
+              "front",
+              "back"
+            ],
+            "default": "front",
+            "label": "Rotate via"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_lead"
+          },
+          {
+            "t": 0.04533333333333333,
+            "name": "head_follows"
+          },
+          {
+            "t": 0.11333333333333334,
+            "name": "body_follows"
+          },
+          {
+            "t": 0.5213333333333333,
+            "name": "facing_reached"
+          }
+        ]
+      }
+    },
+    "point": {
+      "pico": {
+        "id": "point",
+        "label": "point — present a target",
+        "mode": "hold",
+        "frames": 98,
+        "duration": 1.6333333333333333,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [
+          {
+            "key": "target",
+            "type": "point",
+            "default": null,
+            "label": "Target (scene px; empty = upper front)"
+          },
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0,
+            "max": 8,
+            "step": 0.05,
+            "default": 1,
+            "label": "Hold (s)"
+          },
+          {
+            "key": "wing",
+            "type": "select",
+            "options": [
+              "auto",
+              "L",
+              "R"
+            ],
+            "default": "auto",
+            "label": "Wing"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_to_target"
+          },
+          {
+            "t": 0.11,
+            "name": "gather"
+          },
+          {
+            "t": 0.3,
+            "name": "full_extension"
+          },
+          {
+            "t": 0.42,
+            "name": "tip_settled"
+          },
+          {
+            "t": 1.35,
+            "name": "hold_end"
+          },
+          {
+            "t": 1.633,
+            "name": "released"
+          }
+        ]
+      },
+      "plum": {
+        "id": "point",
+        "label": "point — present a target",
+        "mode": "hold",
+        "frames": 98,
+        "duration": 1.6333333333333333,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [
+          {
+            "key": "target",
+            "type": "point",
+            "default": null,
+            "label": "Target (scene px; empty = upper front)"
+          },
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0,
+            "max": 8,
+            "step": 0.05,
+            "default": 1,
+            "label": "Hold (s)"
+          },
+          {
+            "key": "wing",
+            "type": "select",
+            "options": [
+              "auto",
+              "L",
+              "R"
+            ],
+            "default": "auto",
+            "label": "Wing"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_to_target"
+          },
+          {
+            "t": 0.11,
+            "name": "gather"
+          },
+          {
+            "t": 0.3,
+            "name": "full_extension"
+          },
+          {
+            "t": 0.42,
+            "name": "tip_settled"
+          },
+          {
+            "t": 1.35,
+            "name": "hold_end"
+          },
+          {
+            "t": 1.633,
+            "name": "released"
+          }
+        ]
+      }
+    },
+    "explain": {
+      "pico": {
+        "id": "explain",
+        "label": "explain — speak with emphasis",
+        "mode": "cue",
+        "frames": 192,
+        "duration": 3.2,
+        "entry": "rest",
+        "exit": "rest (beak closed)",
+        "inputs": [
+          {
+            "key": "visemes",
+            "type": "cues",
+            "default": "fixture",
+            "label": "Viseme cues (s from clip start)"
+          },
+          {
+            "key": "emphasis",
+            "type": "times",
+            "default": [
+              0.9
+            ],
+            "label": "Emphasis cues (s)"
+          },
+          {
+            "key": "gaze",
+            "type": "point",
+            "default": null,
+            "label": "Gaze target (empty = viewer)"
+          },
+          {
+            "key": "gesture",
+            "type": "number",
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Gesture amount"
+          },
+          {
+            "key": "duration",
+            "type": "number",
+            "min": 0.5,
+            "max": 12,
+            "step": 0.1,
+            "default": 3.2,
+            "label": "Duration (s)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0.2,
+            "name": "speech_start"
+          },
+          {
+            "t": 0.9,
+            "name": "emphasis"
+          },
+          {
+            "t": 2.24,
+            "name": "speech_end"
+          }
+        ]
+      },
+      "plum": {
+        "id": "explain",
+        "label": "explain — speak with emphasis",
+        "mode": "cue",
+        "frames": 192,
+        "duration": 3.2,
+        "entry": "rest",
+        "exit": "rest (beak closed)",
+        "inputs": [
+          {
+            "key": "visemes",
+            "type": "cues",
+            "default": "fixture",
+            "label": "Viseme cues (s from clip start)"
+          },
+          {
+            "key": "emphasis",
+            "type": "times",
+            "default": [
+              0.9
+            ],
+            "label": "Emphasis cues (s)"
+          },
+          {
+            "key": "gaze",
+            "type": "point",
+            "default": null,
+            "label": "Gaze target (empty = viewer)"
+          },
+          {
+            "key": "gesture",
+            "type": "number",
+            "min": 0,
+            "max": 1.5,
+            "step": 0.05,
+            "default": 1,
+            "label": "Gesture amount"
+          },
+          {
+            "key": "duration",
+            "type": "number",
+            "min": 0.5,
+            "max": 12,
+            "step": 0.1,
+            "default": 3.2,
+            "label": "Duration (s)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0.2,
+            "name": "speech_start"
+          },
+          {
+            "t": 0.9,
+            "name": "emphasis"
+          },
+          {
+            "t": 2.24,
+            "name": "speech_end"
+          }
+        ]
+      }
+    },
+    "listen": {
+      "pico": {
+        "id": "listen",
+        "label": "listen — acknowledge on cue",
+        "mode": "hold",
+        "frames": 240,
+        "duration": 4,
+        "entry": "rest",
+        "exit": "listening pose",
+        "inputs": [
+          {
+            "key": "speaker",
+            "type": "point",
+            "default": null,
+            "label": "Speaker (scene px; empty = in front)"
+          },
+          {
+            "key": "acks",
+            "type": "times",
+            "default": [
+              1.2,
+              2.8
+            ],
+            "label": "Acknowledgment cues (s)"
+          },
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0.5,
+            "max": 30,
+            "step": 0.1,
+            "default": 4,
+            "label": "Hold (s)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0.35,
+            "name": "listening"
+          },
+          {
+            "t": 1.2,
+            "name": "ack_1"
+          },
+          {
+            "t": 1.3399999999999999,
+            "name": "ack_1_lowest"
+          },
+          {
+            "t": 1.66,
+            "name": "ack_1_recovered"
+          },
+          {
+            "t": 2.8,
+            "name": "ack_2"
+          },
+          {
+            "t": 2.94,
+            "name": "ack_2_lowest"
+          },
+          {
+            "t": 3.26,
+            "name": "ack_2_recovered"
+          }
+        ]
+      },
+      "plum": {
+        "id": "listen",
+        "label": "listen — acknowledge on cue",
+        "mode": "hold",
+        "frames": 240,
+        "duration": 4,
+        "entry": "rest",
+        "exit": "listening pose",
+        "inputs": [
+          {
+            "key": "speaker",
+            "type": "point",
+            "default": null,
+            "label": "Speaker (scene px; empty = in front)"
+          },
+          {
+            "key": "acks",
+            "type": "times",
+            "default": [
+              1.2,
+              2.8
+            ],
+            "label": "Acknowledgment cues (s)"
+          },
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0.5,
+            "max": 30,
+            "step": 0.1,
+            "default": 4,
+            "label": "Hold (s)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0.35,
+            "name": "listening"
+          },
+          {
+            "t": 1.2,
+            "name": "ack_1"
+          },
+          {
+            "t": 1.3399999999999999,
+            "name": "ack_1_lowest"
+          },
+          {
+            "t": 1.66,
+            "name": "ack_1_recovered"
+          },
+          {
+            "t": 2.8,
+            "name": "ack_2"
+          },
+          {
+            "t": 2.94,
+            "name": "ack_2_lowest"
+          },
+          {
+            "t": 3.26,
+            "name": "ack_2_recovered"
+          }
+        ]
+      }
+    },
+    "think": {
+      "pico": {
+        "id": "think",
+        "label": "think — hesitate",
+        "mode": "hold",
+        "frames": 124,
+        "duration": 2.066666666666667,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0,
+            "max": 8,
+            "step": 0.05,
+            "default": 1.5,
+            "label": "Hold (s)"
+          },
+          {
+            "key": "look",
+            "type": "select",
+            "options": [
+              "up-away",
+              "up-toward",
+              "down"
+            ],
+            "default": "up-away",
+            "label": "Look"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "break_eye_contact"
+          },
+          {
+            "t": 0.3,
+            "name": "think_hold"
+          },
+          {
+            "t": 1.74,
+            "name": "eyes_return"
+          },
+          {
+            "t": 2.0700000000000003,
+            "name": "released"
+          }
+        ]
+      },
+      "plum": {
+        "id": "think",
+        "label": "think — hesitate",
+        "mode": "hold",
+        "frames": 124,
+        "duration": 2.066666666666667,
+        "entry": "rest",
+        "exit": "rest",
+        "inputs": [
+          {
+            "key": "hold",
+            "type": "number",
+            "min": 0,
+            "max": 8,
+            "step": 0.05,
+            "default": 1.5,
+            "label": "Hold (s)"
+          },
+          {
+            "key": "look",
+            "type": "select",
+            "options": [
+              "up-away",
+              "up-toward",
+              "down"
+            ],
+            "default": "up-away",
+            "label": "Look"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "break_eye_contact"
+          },
+          {
+            "t": 0.3,
+            "name": "think_hold"
+          },
+          {
+            "t": 1.74,
+            "name": "eyes_return"
+          },
+          {
+            "t": 2.0700000000000003,
+            "name": "released"
+          }
+        ]
+      }
+    },
+    "surprise": {
+      "pico": {
+        "id": "surprise",
+        "label": "surprise — react to a discovery",
+        "mode": "oneshot",
+        "frames": 50,
+        "duration": 0.8333333333333334,
+        "entry": "rest",
+        "exit": "alert rest",
+        "inputs": [
+          {
+            "key": "intensity",
+            "type": "number",
+            "min": 0,
+            "max": 1,
+            "step": 0.05,
+            "default": 0.75,
+            "label": "Intensity"
+          },
+          {
+            "key": "source",
+            "type": "point",
+            "default": null,
+            "label": "Point of attention (scene px)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "still_beat"
+          },
+          {
+            "t": 0.18333333333333335,
+            "name": "reaction_peak"
+          },
+          {
+            "t": 0.27083333333333337,
+            "name": "recovery_start"
+          },
+          {
+            "t": 0.8408333333333334,
+            "name": "settled"
+          }
+        ]
+      },
+      "plum": {
+        "id": "surprise",
+        "label": "surprise — react to a discovery",
+        "mode": "oneshot",
+        "frames": 50,
+        "duration": 0.8333333333333334,
+        "entry": "rest",
+        "exit": "alert rest",
+        "inputs": [
+          {
+            "key": "intensity",
+            "type": "number",
+            "min": 0,
+            "max": 1,
+            "step": 0.05,
+            "default": 0.75,
+            "label": "Intensity"
+          },
+          {
+            "key": "source",
+            "type": "point",
+            "default": null,
+            "label": "Point of attention (scene px)"
+          }
+        ],
+        "events": [
+          {
+            "t": 0,
+            "name": "still_beat"
+          },
+          {
+            "t": 0.18333333333333335,
+            "name": "reaction_peak"
+          },
+          {
+            "t": 0.27083333333333337,
+            "name": "recovery_start"
+          },
+          {
+            "t": 0.8408333333333334,
+            "name": "settled"
+          }
+        ]
+      }
+    }
+  }
+}

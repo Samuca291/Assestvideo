@@ -1,0 +1,422 @@
+{
+  "look_at_target": {
+    "file": "review/motions/look_at_target.preview.mp4",
+    "framesExpected": 312,
+    "framesDecoded": 312,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.951
+      },
+      {
+        "frame": 115,
+        "t": 1.917,
+        "meanAbsLumaDiff": 0.955
+      },
+      {
+        "frame": 193,
+        "t": 3.217,
+        "meanAbsLumaDiff": 0.962
+      },
+      {
+        "frame": 304,
+        "t": 5.067,
+        "meanAbsLumaDiff": 0.95
+      }
+    ],
+    "maxFrameStep": 0.274,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "look_at_target.rebind": {
+    "file": "review/motions/look_at_target.rebind.mp4",
+    "framesExpected": 276,
+    "framesDecoded": 276,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.883
+      },
+      {
+        "frame": 102,
+        "t": 1.7,
+        "meanAbsLumaDiff": 0.88
+      },
+      {
+        "frame": 171,
+        "t": 2.85,
+        "meanAbsLumaDiff": 0.893
+      },
+      {
+        "frame": 268,
+        "t": 4.467,
+        "meanAbsLumaDiff": 0.884
+      }
+    ],
+    "maxFrameStep": 0.322,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "pick_up_and_show": {
+    "file": "review/motions/pick_up_and_show.preview.mp4",
+    "framesExpected": 264,
+    "framesDecoded": 264,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.978
+      },
+      {
+        "frame": 98,
+        "t": 1.633,
+        "meanAbsLumaDiff": 0.982
+      },
+      {
+        "frame": 164,
+        "t": 2.733,
+        "meanAbsLumaDiff": 0.983
+      },
+      {
+        "frame": 256,
+        "t": 4.267,
+        "meanAbsLumaDiff": 0.98
+      }
+    ],
+    "maxFrameStep": 0.324,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "pick_up_and_show.rebind": {
+    "file": "review/motions/pick_up_and_show.rebind.mp4",
+    "framesExpected": 264,
+    "framesDecoded": 264,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.945
+      },
+      {
+        "frame": 98,
+        "t": 1.633,
+        "meanAbsLumaDiff": 0.95
+      },
+      {
+        "frame": 164,
+        "t": 2.733,
+        "meanAbsLumaDiff": 0.948
+      },
+      {
+        "frame": 256,
+        "t": 4.267,
+        "meanAbsLumaDiff": 0.939
+      }
+    ],
+    "maxFrameStep": 0.242,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "detail_to_scene": {
+    "file": "review/motions/detail_to_scene.preview.mp4",
+    "framesExpected": 300,
+    "framesDecoded": 300,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 1.832
+      },
+      {
+        "frame": 111,
+        "t": 1.85,
+        "meanAbsLumaDiff": 1.844
+      },
+      {
+        "frame": 186,
+        "t": 3.1,
+        "meanAbsLumaDiff": 1.095
+      },
+      {
+        "frame": 292,
+        "t": 4.867,
+        "meanAbsLumaDiff": 1.095
+      }
+    ],
+    "maxFrameStep": 11.102,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "detail_to_scene.rebind": {
+    "file": "review/motions/detail_to_scene.rebind.mp4",
+    "framesExpected": 240,
+    "framesDecoded": 240,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.959
+      },
+      {
+        "frame": 89,
+        "t": 1.483,
+        "meanAbsLumaDiff": 0.997
+      },
+      {
+        "frame": 149,
+        "t": 2.483,
+        "meanAbsLumaDiff": 0.703
+      },
+      {
+        "frame": 232,
+        "t": 3.867,
+        "meanAbsLumaDiff": 0.703
+      }
+    ],
+    "maxFrameStep": 10.395,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "follow_path": {
+    "file": "review/motions/follow_path.preview.mp4",
+    "framesExpected": 252,
+    "framesDecoded": 252,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 1.8
+      },
+      {
+        "frame": 93,
+        "t": 1.55,
+        "meanAbsLumaDiff": 1.806
+      },
+      {
+        "frame": 156,
+        "t": 2.6,
+        "meanAbsLumaDiff": 1.811
+      },
+      {
+        "frame": 244,
+        "t": 4.067,
+        "meanAbsLumaDiff": 1.804
+      }
+    ],
+    "maxFrameStep": 0.339,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "follow_path.rebind": {
+    "file": "review/motions/follow_path.rebind.mp4",
+    "framesExpected": 228,
+    "framesDecoded": 228,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.947
+      },
+      {
+        "frame": 84,
+        "t": 1.4,
+        "meanAbsLumaDiff": 0.942
+      },
+      {
+        "frame": 141,
+        "t": 2.35,
+        "meanAbsLumaDiff": 0.94
+      },
+      {
+        "frame": 220,
+        "t": 3.667,
+        "meanAbsLumaDiff": 0.941
+      }
+    ],
+    "maxFrameStep": 0.096,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "shape_morph": {
+    "file": "review/motions/shape_morph.preview.mp4",
+    "framesExpected": 168,
+    "framesDecoded": 168,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.973
+      },
+      {
+        "frame": 62,
+        "t": 1.033,
+        "meanAbsLumaDiff": 0.977
+      },
+      {
+        "frame": 104,
+        "t": 1.733,
+        "meanAbsLumaDiff": 0.984
+      },
+      {
+        "frame": 160,
+        "t": 2.667,
+        "meanAbsLumaDiff": 0.977
+      }
+    ],
+    "maxFrameStep": 0.427,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "shape_morph.rebind": {
+    "file": "review/motions/shape_morph.rebind.mp4",
+    "framesExpected": 168,
+    "framesDecoded": 168,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.854
+      },
+      {
+        "frame": 62,
+        "t": 1.033,
+        "meanAbsLumaDiff": 0.85
+      },
+      {
+        "frame": 104,
+        "t": 1.733,
+        "meanAbsLumaDiff": 0.85
+      },
+      {
+        "frame": 160,
+        "t": 2.667,
+        "meanAbsLumaDiff": 0.858
+      }
+    ],
+    "maxFrameStep": 0.134,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "ambient_breeze": {
+    "file": "review/motions/ambient_breeze.preview.mp4",
+    "framesExpected": 480,
+    "framesDecoded": 480,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.937
+      },
+      {
+        "frame": 178,
+        "t": 2.967,
+        "meanAbsLumaDiff": 0.938
+      },
+      {
+        "frame": 298,
+        "t": 4.967,
+        "meanAbsLumaDiff": 0.936
+      },
+      {
+        "frame": 472,
+        "t": 7.867,
+        "meanAbsLumaDiff": 0.929
+      }
+    ],
+    "maxFrameStep": 0.158,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "ambient_breeze.rebind": {
+    "file": "review/motions/ambient_breeze.rebind.mp4",
+    "framesExpected": 384,
+    "framesDecoded": 384,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 1.814
+      },
+      {
+        "frame": 142,
+        "t": 2.367,
+        "meanAbsLumaDiff": 1.987
+      },
+      {
+        "frame": 238,
+        "t": 3.967,
+        "meanAbsLumaDiff": 1.916
+      },
+      {
+        "frame": 376,
+        "t": 6.267,
+        "meanAbsLumaDiff": 1.901
+      }
+    ],
+    "maxFrameStep": 3.195,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "combined": {
+    "file": "review/motions/combined.preview.mp4",
+    "framesExpected": 360,
+    "framesDecoded": 360,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.981
+      },
+      {
+        "frame": 133,
+        "t": 2.217,
+        "meanAbsLumaDiff": 0.989
+      },
+      {
+        "frame": 223,
+        "t": 3.717,
+        "meanAbsLumaDiff": 1.084
+      },
+      {
+        "frame": 352,
+        "t": 5.867,
+        "meanAbsLumaDiff": 1.079
+      }
+    ],
+    "maxFrameStep": 10.349,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "combined.rebind": {
+    "file": "review/motions/combined.rebind.mp4",
+    "framesExpected": 360,
+    "framesDecoded": 360,
+    "seekVsPlayback": [
+      {
+        "frame": 12,
+        "t": 0.2,
+        "meanAbsLumaDiff": 0.949
+      },
+      {
+        "frame": 133,
+        "t": 2.217,
+        "meanAbsLumaDiff": 0.951
+      },
+      {
+        "frame": 223,
+        "t": 3.717,
+        "meanAbsLumaDiff": 1.088
+      },
+      {
+        "frame": 352,
+        "t": 5.867,
+        "meanAbsLumaDiff": 1.094
+      }
+    ],
+    "maxFrameStep": 12.548,
+    "singleFramePops": [],
+    "pass": true
+  }
+}

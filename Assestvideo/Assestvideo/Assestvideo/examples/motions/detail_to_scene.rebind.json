@@ -1,0 +1,60 @@
+{
+  "_about": "Outro par de entradas, sem personagem: uma folha sobre a mesa da casa do investidor vira um documento em tela cheia.",
+  "scene": "investor_home",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 2.2,
+  "items": [
+    {
+      "id": "folha",
+      "kind": "shape",
+      "shape": "paper_sheet",
+      "x": 1010,
+      "y": 668,
+      "scale": 0.42,
+      "rot": -9,
+      "slot": "front"
+    },
+    {
+      "id": "virar",
+      "kind": "motion",
+      "motion": "detail_to_scene",
+      "start": 1,
+      "inputs": {
+        "source": {
+          "item": "folha"
+        },
+        "destination": {
+          "item": "documento"
+        },
+        "duration": 1.2,
+        "radius": 4
+      }
+    }
+  ],
+  "next": {
+    "end": 1.8,
+    "items": [
+      {
+        "id": "fundo",
+        "kind": "shape",
+        "d": "M0 0 L1920 0 L1920 1080 L0 1080 Z",
+        "fill": "#180A59",
+        "slot": "back"
+      },
+      {
+        "id": "documento",
+        "kind": "shape",
+        "shape": "paper_sheet",
+        "x": 960,
+        "y": 540,
+        "scale": 5.2
+      }
+    ]
+  },
+  "output": {
+    "type": "clip",
+    "file": "review/motions/detail_to_scene.rebind.mp4"
+  }
+}

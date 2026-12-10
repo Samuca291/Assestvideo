@@ -1,0 +1,403 @@
+{
+  "pico": {
+    "determinism": {
+      "maxDiff": 0,
+      "pass": true
+    },
+    "loop_idle": {
+      "frames": 210,
+      "joinErr": 0,
+      "joinStep": 0.0316,
+      "maxStepInside": 0.0844,
+      "pass": true
+    },
+    "loop_walk": {
+      "frames": 56,
+      "joinErr": 0,
+      "joinStep": 1.8495,
+      "maxStepInside": 3.5282,
+      "pass": true
+    },
+    "walk": {
+      "cycleFrames": 56,
+      "stridePerCycle": 103.57,
+      "speedUnitsPerSec": 110.97,
+      "advanceAfter4Cycles": 414.29,
+      "maxPlantedFootSlidePx": 0,
+      "pass": true
+    },
+    "turn": {
+      "frames": 30,
+      "scrubDiff": 0,
+      "monotonicYaw": true,
+      "maxYawStepDeg": 9.49,
+      "maxHeadYawStepDeg": 9.99,
+      "maxNeckTwistDeg": 37.8,
+      "viaBack": {
+        "maxHeadYawStepDeg": 13.82,
+        "maxNeckTwistDeg": 50
+      },
+      "wingOverlapExchanges": [
+        {
+          "frame": 17,
+          "from": "wing.R",
+          "to": "wing.L"
+        }
+      ],
+      "pass": true
+    },
+    "seq_idle-point-idle": {
+      "frames": 284,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 1.711,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 22.631,
+      "pass": true
+    },
+    "seq_listen-explain": {
+      "frames": 420,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 0,
+      "maxBeakStep": 0.364,
+      "maxWingStepDeg": 17.434,
+      "pass": true
+    },
+    "seq_walk-3-joins": {
+      "frames": 296,
+      "maxRootStepPx": 1.821,
+      "maxYawStepDeg": 0,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 0.822,
+      "pass": true
+    },
+    "seq_turn-both-ways": {
+      "frames": 204,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 14.394,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 1.373,
+      "pass": true
+    },
+    "holds": {
+      "point_0_3s": 56,
+      "point_2_5s": 188,
+      "think_0_4s": 58,
+      "think_3s": 214,
+      "listen_short": 90,
+      "listen_long": 720
+    },
+    "pointTargets": {
+      "A": {
+        "wing": "L",
+        "aimErrorDeg": 0.4
+      },
+      "B": {
+        "wing": "R",
+        "aimErrorDeg": 0.7
+      },
+      "pass": true
+    },
+    "mouth": {
+      "silentMaxOpen": 0,
+      "cuedMaxOpen": 0.9,
+      "openAtPause_0_65s": 0,
+      "openAfterSpeech_2_6s": 0,
+      "pass": true
+    },
+    "surprise": {
+      "mild": {
+        "peakFrame": 13,
+        "totalFrames": 46,
+        "eye": 1.09,
+        "wingElev": 24.6,
+        "lean": -2.7
+      },
+      "strong": {
+        "peakFrame": 10,
+        "totalFrames": 53,
+        "eye": 1.3,
+        "wingElev": 89,
+        "lean": -9
+      },
+      "pass": true
+    },
+    "blinks": {
+      "first30s": [
+        1.45,
+        5.16,
+        7.89,
+        8.21,
+        11.88,
+        14.68,
+        17.64,
+        20.75,
+        23.53,
+        26.26
+      ],
+      "phaseInBreath": [
+        0.41,
+        0.48,
+        0.26,
+        0.35,
+        0.39,
+        0.19,
+        0.04,
+        0.93,
+        0.72,
+        0.5
+      ],
+      "intervals": [
+        3.71,
+        2.73,
+        0.32,
+        3.67,
+        2.79,
+        2.96,
+        3.11,
+        2.77,
+        2.73
+      ],
+      "pass": true
+    },
+    "explainIndependence": {
+      "gestureWithoutSpeech": {
+        "maxOpen": 0,
+        "maxWingElev": 72
+      },
+      "speechWithoutGesture": {
+        "maxOpen": 0.9,
+        "maxWingElev": 10.4,
+        "restElev": 9
+      },
+      "gazeLeftVsRight": {
+        "gxLeft": -0.98,
+        "gxRight": 0.97,
+        "openEqual": true
+      },
+      "pass": true
+    },
+    "listenNoContinuousNod": {
+      "holdSec": 12,
+      "ackPeakNod": 13,
+      "maxNodBetween4and11_5s": 0,
+      "pass": true
+    },
+    "thinkQuietBeak": {
+      "maxOpen": 0,
+      "pass": true
+    },
+    "pointTipSettle": {
+      "shoulderStopsAt": 0.33,
+      "maxTipBendJustAfterDeg": 7.02,
+      "tipBendAt0_9sDeg": 0.163,
+      "pass": true
+    },
+    "jointCoverage": {
+      "neckOverlapMinUnits": 22.2,
+      "hipInsideBodyUnits": 8,
+      "pass": true
+    }
+  },
+  "plum": {
+    "determinism": {
+      "maxDiff": 0,
+      "pass": true
+    },
+    "loop_idle": {
+      "frames": 240,
+      "joinErr": 0,
+      "joinStep": 0.0277,
+      "maxStepInside": 0.0769,
+      "pass": true
+    },
+    "loop_walk": {
+      "frames": 48,
+      "joinErr": 0,
+      "joinStep": 1.4881,
+      "maxStepInside": 2.8387,
+      "pass": true
+    },
+    "walk": {
+      "cycleFrames": 48,
+      "stridePerCycle": 71.43,
+      "speedUnitsPerSec": 89.29,
+      "advanceAfter4Cycles": 285.71,
+      "maxPlantedFootSlidePx": 0,
+      "pass": true
+    },
+    "turn": {
+      "frames": 34,
+      "scrubDiff": 0,
+      "monotonicYaw": true,
+      "maxYawStepDeg": 8.37,
+      "maxHeadYawStepDeg": 8.82,
+      "maxNeckTwistDeg": 37.8,
+      "viaBack": {
+        "maxHeadYawStepDeg": 12.28,
+        "maxNeckTwistDeg": 50
+      },
+      "wingOverlapExchanges": [
+        {
+          "frame": 19,
+          "from": "wing.R",
+          "to": "wing.L"
+        }
+      ],
+      "pass": true
+    },
+    "seq_idle-point-idle": {
+      "frames": 284,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 1.711,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 22.194,
+      "pass": true
+    },
+    "seq_listen-explain": {
+      "frames": 420,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 0,
+      "maxBeakStep": 0.364,
+      "maxWingStepDeg": 13.953,
+      "pass": true
+    },
+    "seq_walk-3-joins": {
+      "frames": 264,
+      "maxRootStepPx": 1.465,
+      "maxYawStepDeg": 0,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 0.909,
+      "pass": true
+    },
+    "seq_turn-both-ways": {
+      "frames": 212,
+      "maxRootStepPx": 0,
+      "maxYawStepDeg": 11.717,
+      "maxBeakStep": 0,
+      "maxWingStepDeg": 1.228,
+      "pass": true
+    },
+    "holds": {
+      "point_0_3s": 56,
+      "point_2_5s": 188,
+      "think_0_4s": 58,
+      "think_3s": 214,
+      "listen_short": 90,
+      "listen_long": 720
+    },
+    "pointTargets": {
+      "A": {
+        "wing": "L",
+        "aimErrorDeg": 0.9
+      },
+      "B": {
+        "wing": "R",
+        "aimErrorDeg": 1.1
+      },
+      "pass": true
+    },
+    "mouth": {
+      "silentMaxOpen": 0,
+      "cuedMaxOpen": 0.9,
+      "openAtPause_0_65s": 0,
+      "openAfterSpeech_2_6s": 0,
+      "pass": true
+    },
+    "surprise": {
+      "mild": {
+        "peakFrame": 13,
+        "totalFrames": 46,
+        "eye": 1.09,
+        "wingElev": 30.6,
+        "lean": -2.7
+      },
+      "strong": {
+        "peakFrame": 10,
+        "totalFrames": 53,
+        "eye": 1.3,
+        "wingElev": 95,
+        "lean": -9
+      },
+      "pass": true
+    },
+    "blinks": {
+      "first30s": [
+        1.65,
+        4.17,
+        4.49,
+        8.11,
+        11.34,
+        14.24,
+        17.95,
+        21.34,
+        21.66,
+        25.11,
+        28.19
+      ],
+      "phaseInBreath": [
+        0.41,
+        0.04,
+        0.12,
+        0.03,
+        0.83,
+        0.56,
+        0.49,
+        0.33,
+        0.41,
+        0.28,
+        0.05
+      ],
+      "intervals": [
+        2.52,
+        0.32,
+        3.61,
+        3.23,
+        2.9,
+        3.71,
+        3.39,
+        0.32,
+        3.45,
+        3.08
+      ],
+      "pass": true
+    },
+    "explainIndependence": {
+      "gestureWithoutSpeech": {
+        "maxOpen": 0,
+        "maxWingElev": 69.8
+      },
+      "speechWithoutGesture": {
+        "maxOpen": 0.9,
+        "maxWingElev": 16.4,
+        "restElev": 15
+      },
+      "gazeLeftVsRight": {
+        "gxLeft": -0.96,
+        "gxRight": 0.96,
+        "openEqual": true
+      },
+      "pass": true
+    },
+    "listenNoContinuousNod": {
+      "holdSec": 12,
+      "ackPeakNod": 13,
+      "maxNodBetween4and11_5s": 0,
+      "pass": true
+    },
+    "thinkQuietBeak": {
+      "maxOpen": 0,
+      "pass": true
+    },
+    "pointTipSettle": {
+      "shoulderStopsAt": 0.33,
+      "maxTipBendJustAfterDeg": 6.17,
+      "tipBendAt0_9sDeg": 0.114,
+      "pass": true
+    },
+    "jointCoverage": {
+      "neckOverlapMinUnits": 32.2,
+      "hipInsideBodyUnits": 6,
+      "pass": true
+    }
+  }
+}

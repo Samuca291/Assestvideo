@@ -1,0 +1,137 @@
+{
+  "END": 6,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "plum.idle:breath_start",
+      "item": "ator",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.4,
+      "local": 0,
+      "name": "pick_up_and_show:reach_start",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.5,
+      "local": 0,
+      "name": "look_at_target:eyes_lead",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.64,
+      "local": 0.14,
+      "name": "look_at_target:head_follows",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.8333333333333334,
+      "local": 0.43333333333333335,
+      "name": "pick_up_and_show:contact",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.9333333333333333,
+      "local": 0.5333333333333333,
+      "name": "pick_up_and_show:lift",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1,
+      "local": 1,
+      "name": "plum.idle:breath_peak",
+      "item": "ator",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 1.4333333333333331,
+      "local": 1.0333333333333332,
+      "name": "pick_up_and_show:show",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.4,
+      "local": 1.9,
+      "name": "look_at_target:release",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.6,
+      "local": 0,
+      "name": "detail_to_scene:handoff",
+      "item": "virar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.833333333333333,
+      "local": 2.433333333333333,
+      "name": "pick_up_and_show:hold_end",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.99,
+      "local": 2.49,
+      "name": "look_at_target:neutral",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3,
+      "local": 3,
+      "name": "plum.idle:breath_trough",
+      "item": "ator",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 3.7,
+      "local": 1.1,
+      "name": "detail_to_scene:settled",
+      "item": "virar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 3.7,
+      "name": "camera:locked",
+      "shot": 1
+    },
+    {
+      "t": 4.800000000000001,
+      "local": 0.8,
+      "name": "plum.explain:emphasis",
+      "item": "ator",
+      "kind": "character",
+      "shot": 1
+    }
+  ]
+}

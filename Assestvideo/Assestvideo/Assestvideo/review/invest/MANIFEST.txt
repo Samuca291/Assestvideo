@@ -1,0 +1,26 @@
+Cenários › Investimentos — review renders (all produced by tools/invest-tools.mjs from src/kit/invest_environments.js)
+
+contact-sheet.png                 6 columns (one per scene) × 5 rows: locked still · camera limit − · camera limit + · actors + actor behind the foreground + sample surfaces · 100 % crop at the first surface
+presenter-sheet.png               both existing rigs (Pico explain, Plum listen) at each set's presenter / support spot
+<id>-depth-sheet.png              locked · foreground removed · every layer alone over chroma green #00B140 · 4 frames of the eased reveal
+detail/<id>.100pct.png            960×540 crops of the clean stills at 100 %
+<id>.limits.mp4                   4 s, 1920×1080, 60 FPS, H.264 CRF 17 yuv420p: camera limit − → limit + → eased stop at rest (2.9 s) → locked reading hold with a screen overlay (3.0 s)
+<id>.limits-strip.png             frames 0 / 102 / 150 / 235 of two of those clips (grocery, factory)
+cargo_port.reveal.mp4             example: moving establishing shot (examples/invest/cargo_port.reveal.json), 6 s; figures appear at 3.7 s, after the camera settles at 3.4 s
+cargo_port.reveal-strip.png       frames 0 / 70 / 140 / 204 of that clip · cargo_port.reveal-f330.png = frame 330 (reading hold)
+cargo_port.reveal-t1.5.png        direct seek render of the same config at t = 1.5 s (--type still --t 1.5)
+cargo_port.locked-3840.png        locked still rendered at 3840×2160 (--width 3840)
+neighborhood_grocery.locked-prices.mp4   example: locked price comparison (examples/invest/neighborhood_grocery.locked-prices.json), 4 s · -f200.png = frame 200
+investor_home.locked.png          still rendered from the minimal config examples/invest/investor_home.locked.json
+*.events.json                     END + EV (camera markers, overlay, character events) of the rendered configs
+invest-report.json                acceptance checks per scene (node tools/invest-tools.mjs checks)
+clips-report.json                 encoded example clips: frame count, direct seek vs decoded playback frame, single-frame pop detector
+limits-report.json                the six limit clips: frame count, mean step while moving / in the reading hold, single-frame pop detector
+app-smoke.json                    headless (jsdom) run of the catalog panel: 6 cards, locked / parallax / sample data, seek, END, EV, openScene, tag search
+
+All figures and words drawn on surfaces or overlays in these renders are ILLUSTRATIVE test data supplied by examples/invest/*.json or by the tool; the scene art contains no text.
+Text in these renders uses DejaVu Sans (Montserrat / Poppins are not installed in the render sandbox; the font stack falls back).
+app-browser.json                  real Chromium (headless) on the built single-file app: 6 cards, EV / END, openScene, seek repeatability, tag search, page errors
+app-catalog-locked.png / app-catalog-parallax.png   screenshots of the app from that run (catalog panel "Cenários › Investimentos")
+layer-files-report.json           the exported files themselves, read from the paths in public/kit/investimentos.json: base plate opaque, middle / foreground PNGs keep alpha, sizes, thumbnail = downscaled still (node tools/invest-layer-files.mjs)
+<id>.locked.png                   each minimal config examples/invest/<id>.locked.json rendered by ID; byte-identical to public/kit/environments/<id>.still.png

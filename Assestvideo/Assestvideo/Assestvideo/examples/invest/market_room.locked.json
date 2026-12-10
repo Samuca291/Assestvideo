@@ -1,0 +1,11 @@
+{
+  "scene": "market_room",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/market_room.locked.png"
+  }
+}

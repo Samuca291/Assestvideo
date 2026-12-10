@@ -1,0 +1,27 @@
+{
+  "END": 8,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "ambient_breeze:cycle_start",
+      "item": "brisa",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 4,
+      "local": 4,
+      "name": "ambient_breeze:loop",
+      "item": "brisa",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

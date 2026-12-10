@@ -1,0 +1,70 @@
+{
+  "_about": "Outras camadas flexíveis, junto com a paralaxe opcional: toldos, copas e uma bandeira (item) no quarteirão; a câmera termina travada.",
+  "scene": "property_block",
+  "camera": {
+    "mode": "parallax"
+  },
+  "end": 6.4,
+  "envTime": 0,
+  "items": [
+    {
+      "id": "mastro",
+      "kind": "shape",
+      "shape": "pole",
+      "x": 1500,
+      "y": 884,
+      "slot": "action",
+      "z": 5
+    },
+    {
+      "id": "bandeira",
+      "kind": "shape",
+      "shape": "flag",
+      "x": 1506,
+      "y": 560,
+      "slot": "action",
+      "z": 6
+    },
+    {
+      "id": "brisa",
+      "kind": "motion",
+      "motion": "ambient_breeze",
+      "start": 0,
+      "inputs": {
+        "strength": 11,
+        "cycle": 3.2,
+        "layers": [
+          {
+            "part": "shop.awning",
+            "anchor": "top",
+            "strength": 0.5
+          },
+          {
+            "part": "canopy*",
+            "anchor": "bottom",
+            "strength": 0.9,
+            "phase": 0.4
+          },
+          {
+            "part": "terrace.plant",
+            "anchor": "bottom",
+            "rigid": 0.3,
+            "phase": 0.65,
+            "strength": 0.6
+          },
+          {
+            "item": "bandeira",
+            "anchor": "left",
+            "strength": 1.5,
+            "lag": 3.4,
+            "cycles": 2
+          }
+        ]
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/ambient_breeze.rebind.mp4"
+  }
+}

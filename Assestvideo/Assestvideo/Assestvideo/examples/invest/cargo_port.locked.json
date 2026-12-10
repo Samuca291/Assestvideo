@@ -1,0 +1,11 @@
+{
+  "scene": "cargo_port",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/cargo_port.locked.png"
+  }
+}

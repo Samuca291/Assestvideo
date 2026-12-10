@@ -1,0 +1,34 @@
+{
+  "pico": {
+    "size": [
+      600,
+      460
+    ],
+    "cornersAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 29103,
+    "partialEdge": 966,
+    "chromaGreenPixels": 0,
+    "pass": true
+  },
+  "plum": {
+    "size": [
+      600,
+      460
+    ],
+    "cornersAlpha": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "opaque": 26040,
+    "partialEdge": 839,
+    "chromaGreenPixels": 0,
+    "pass": true
+  }
+}

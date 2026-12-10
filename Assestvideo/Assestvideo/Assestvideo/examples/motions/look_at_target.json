@@ -1,0 +1,100 @@
+{
+  "_about": "Pico olha para quem fala (Plum) e, com a MESMA animação, acompanha uma caixa que cruza o quadro. Compõe com a ação idle; o piscar continua.",
+  "scene": "studio",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 5.2,
+  "actor": [
+    {
+      "id": "pico",
+      "rig": "pico",
+      "action": "idle",
+      "x": 700,
+      "y": 880,
+      "facing": 10
+    },
+    {
+      "id": "plum",
+      "rig": "plum",
+      "action": "explain",
+      "x": 1180,
+      "y": 880,
+      "facing": -35,
+      "inputs": {
+        "visemes": "fixture",
+        "duration": 2.4
+      }
+    }
+  ],
+  "paths": {
+    "arco_da_caixa": [
+      {
+        "x": 1640,
+        "y": 560
+      },
+      {
+        "x": 1250,
+        "y": 330
+      },
+      {
+        "x": 800,
+        "y": 300
+      },
+      {
+        "x": 300,
+        "y": 520
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "box",
+      "kind": "prop",
+      "prop": "storage_box",
+      "x": 1640,
+      "y": 560,
+      "scale": 0.4,
+      "slot": "front"
+    },
+    {
+      "id": "box_travel",
+      "kind": "motion",
+      "motion": "follow_path",
+      "start": 2.5,
+      "inputs": {
+        "target": "box",
+        "path": "arco_da_caixa",
+        "duration": 2.1
+      }
+    },
+    {
+      "id": "gaze_speaker",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 0.3,
+      "inputs": {
+        "actor": "pico",
+        "target": "plum",
+        "duration": 1.6,
+        "release": "neutral"
+      }
+    },
+    {
+      "id": "gaze_box",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 2.4,
+      "inputs": {
+        "actor": "pico",
+        "target": "box",
+        "duration": 2.3,
+        "release": "neutral"
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/look_at_target.preview.mp4"
+  }
+}

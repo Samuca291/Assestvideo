@@ -1,0 +1,90 @@
+{
+  "files": [
+    {
+      "file": "review/alpha/pico-idle.webm",
+      "frames": 210,
+      "bytes": 407942
+    },
+    {
+      "file": "review/alpha/pico-walk.webm",
+      "frames": 56,
+      "bytes": 282274
+    },
+    {
+      "file": "review/alpha/pico-turn.webm",
+      "frames": 42,
+      "bytes": 163530
+    },
+    {
+      "file": "review/alpha/pico-point.webm",
+      "frames": 110,
+      "bytes": 258380
+    },
+    {
+      "file": "review/alpha/pico-explain.webm",
+      "frames": 204,
+      "bytes": 483704
+    },
+    {
+      "file": "review/alpha/pico-listen.webm",
+      "frames": 252,
+      "bytes": 565823
+    },
+    {
+      "file": "review/alpha/pico-think.webm",
+      "frames": 136,
+      "bytes": 269730
+    },
+    {
+      "file": "review/alpha/pico-surprise.webm",
+      "frames": 62,
+      "bytes": 218078
+    },
+    {
+      "file": "review/alpha/plum-idle.webm",
+      "frames": 240,
+      "bytes": 420451
+    },
+    {
+      "file": "review/alpha/plum-walk.webm",
+      "frames": 48,
+      "bytes": 192605
+    },
+    {
+      "file": "review/alpha/plum-turn.webm",
+      "frames": 46,
+      "bytes": 178513
+    },
+    {
+      "file": "review/alpha/plum-point.webm",
+      "frames": 110,
+      "bytes": 228439
+    },
+    {
+      "file": "review/alpha/plum-explain.webm",
+      "frames": 204,
+      "bytes": 413488
+    },
+    {
+      "file": "review/alpha/plum-listen.webm",
+      "frames": 252,
+      "bytes": 525045
+    },
+    {
+      "file": "review/alpha/plum-think.webm",
+      "frames": 136,
+      "bytes": 260537
+    },
+    {
+      "file": "review/alpha/plum-surprise.webm",
+      "frames": 62,
+      "bytes": 205357
+    }
+  ],
+  "decodeCheck": {
+    "decodedBytes": 1433600,
+    "transparentPx": 314203,
+    "opaquePx": 38252,
+    "pass": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "END": 6.4,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "ambient_breeze:cycle_start",
+      "item": "brisa",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:reveal_start",
+      "shot": 0
+    },
+    {
+      "t": 3.2,
+      "local": 3.2,
+      "name": "ambient_breeze:loop",
+      "item": "brisa",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 3.2,
+      "name": "camera:settled",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 3.2,
+      "name": "reading_hold:start",
+      "shot": 0
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "catalog": {
+    "ids": [
+      "look_at_target",
+      "pick_up_and_show",
+      "detail_to_scene",
+      "follow_path",
+      "shape_morph",
+      "ambient_breeze"
+    ],
+    "labels": [
+      "Olhar que acompanha um alvo",
+      "Pegar e mostrar um objeto",
+      "Um detalhe vira a próxima cena",
+      "Percorrer um caminho desenhado",
+      "Uma forma se transforma em outra",
+      "Brisa contínua no cenário"
+    ],
+    "filters": [
+      "Personagens",
+      "Personagens",
+      "Transições",
+      "Movimento",
+      "Transformações",
+      "Ambiente"
+    ],
+    "okSixEntries": true,
+    "okRegistryFile": true,
+    "okSourcesExist": true,
+    "okExamplesOnDisk": true,
+    "okValidExamples": true,
+    "validation": {},
+    "okReopenFromDisk": true,
+    "okExistingLoader": true,
+    "pass": true
+  },
+  "seek": {
+    "ok_look_at_target": true,
+    "ok_look_at_target.rebind": true,
+    "ok_pick_up_and_show": true,
+    "ok_pick_up_and_show.rebind": true,
+    "ok_detail_to_scene": true,
+    "ok_detail_to_scene.rebind": true,
+    "ok_follow_path": true,
+    "ok_follow_path.rebind": true,
+    "ok_shape_morph": true,
+    "ok_shape_morph.rebind": true,
+    "ok_ambient_breeze": true,
+    "ok_ambient_breeze.rebind": true,
+    "ok_combined": true,
+    "ok_combined.rebind": true,
+    "pass": true
+  },
+  "look_at_target": {
+    "look_at_target": {
+      "rig": "pico",
+      "target": "box",
+      "release": "neutral",
+      "eyesStartFrame": 1,
+      "headStartFrame": 13,
+      "okEyesLeadHeadFollows": true,
+      "maxHeadYawDeg": 30,
+      "okWithinNeckRange": true,
+      "okLooksTowardTarget": true,
+      "bodyActionMaxDiff": 0,
+      "okComposesWithBodyAction": true,
+      "blinkAt": 5.163030952116787,
+      "closedLidsWith": 2,
+      "closedLidsWithout": 2,
+      "okBlinkPreserved": true,
+      "residualAfterRelease": 0,
+      "okReturnsToNeutral": true,
+      "maxHeadStepDegPerFrame": 4.684,
+      "okNaturalHeadSpeed": true,
+      "pass": true
+    },
+    "look_at_target.rebind": {
+      "rig": "plum",
+      "target": {
+        "item": "lupa",
+        "anchor": "lens"
+      },
+      "release": "away",
+      "eyesStartFrame": 1,
+      "headStartFrame": 13,
+      "okEyesLeadHeadFollows": true,
+      "maxHeadYawDeg": 30,
+      "okWithinNeckRange": true,
+      "okLooksTowardTarget": true,
+      "bodyActionMaxDiff": 0,
+      "okComposesWithBodyAction": true,
+      "blinkAt": 1.650864406209439,
+      "closedLidsWith": 2,
+      "closedLidsWithout": 2,
+      "okBlinkPreserved": true,
+      "residualAfterRelease": 0,
+      "okReturnsToNeutral": true,
+      "maxHeadStepDegPerFrame": 5.794,
+      "okNaturalHeadSpeed": true,
+      "pass": true
+    }
+  },
+  "pick_up_and_show": {
+    "pick_up_and_show": {
+      "rig": "pico",
+      "prop": "magnifier",
+      "wing": "L",
+      "gripLocal": [
+        0,
+        0
+      ],
+      "align": "wing",
+      "layer": "grasp",
+      "contactAt": 0.933,
+      "contactIkErrorPx": 0,
+      "okGripContact": true,
+      "propStepIntoContactPx": 0,
+      "propRotStepAtContactDeg": 0,
+      "okWorldPositionKeptAtPickup": true,
+      "gripToTipDuringHoldPx": 0,
+      "okFollowsWingDuringHold": true,
+      "liftedByPx": 46.867,
+      "okLiftedIntoShowPose": true,
+      "order": {
+        "body": 234,
+        "prop": 267,
+        "frontWingStart": 279,
+        "wingEnd": 285
+      },
+      "okLayeredAgainstWing": true,
+      "releaseAt": 3.233,
+      "releaseIkErrorPx": 0,
+      "propStepAtReleasePx": 0.265,
+      "okReleaseContinuous": true,
+      "releaseTargetErrorPx": 0,
+      "okWorldPositionKeptAtRelease": true,
+      "pass": true
+    },
+    "pick_up_and_show.rebind": {
+      "rig": "plum",
+      "prop": "storage_box",
+      "wing": "L",
+      "gripLocal": [
+        0,
+        -4
+      ],
+      "align": "upright",
+      "layer": "carry",
+      "contactAt": 0.933,
+      "contactIkErrorPx": 0,
+      "okGripContact": true,
+      "propStepIntoContactPx": 0,
+      "propRotStepAtContactDeg": 0,
+      "okWorldPositionKeptAtPickup": true,
+      "gripToTipDuringHoldPx": 0,
+      "okFollowsWingDuringHold": true,
+      "liftedByPx": 12.909,
+      "okLiftedIntoShowPose": true,
+      "order": {
+        "body": 372,
+        "prop": 417,
+        "frontWingStart": 405,
+        "wingEnd": 410
+      },
+      "okLayeredAgainstWing": true,
+      "releaseAt": 3.233,
+      "releaseIkErrorPx": 0,
+      "propStepAtReleasePx": 0.319,
+      "okReleaseContinuous": true,
+      "releaseTargetErrorPx": 0,
+      "okWorldPositionKeptAtRelease": true,
+      "pass": true
+    },
+    "combined": {
+      "rig": "pico",
+      "prop": "magnifier",
+      "wing": "L",
+      "gripLocal": [
+        0,
+        0
+      ],
+      "align": "wing",
+      "layer": "grasp",
+      "contactAt": 0.833,
+      "contactIkErrorPx": 0,
+      "okGripContact": true,
+      "propStepIntoContactPx": 0,
+      "propRotStepAtContactDeg": 0,
+      "okWorldPositionKeptAtPickup": true,
+      "gripToTipDuringHoldPx": 0,
+      "okFollowsWingDuringHold": true,
+      "liftedByPx": 46.899,
+      "okLiftedIntoShowPose": true,
+      "order": {
+        "body": 234,
+        "prop": 267,
+        "frontWingStart": 279,
+        "wingEnd": 285
+      },
+      "okLayeredAgainstWing": true,
+      "keptHeldAtEnd": true,
+      "pass": true
+    },
+    "combined.rebind": {
+      "rig": "plum",
+      "prop": "storage_box",
+      "wing": "L",
+      "gripLocal": [
+        0,
+        -4
+      ],
+      "align": "upright",
+      "layer": "carry",
+      "contactAt": 0.833,
+      "contactIkErrorPx": 0,
+      "okGripContact": true,
+      "propStepIntoContactPx": 0,
+      "propRotStepAtContactDeg": 0,
+      "okWorldPositionKeptAtPickup": true,
+      "gripToTipDuringHoldPx": 0,
+      "okFollowsWingDuringHold": true,
+      "liftedByPx": 13.223,
+      "okLiftedIntoShowPose": true,
+      "order": {
+        "body": 372,
+        "prop": 411,
+        "frontWingStart": 354,
+        "wingEnd": 357
+      },
+      "okLayeredAgainstWing": true,
+      "keptHeldAtEnd": true,
+      "pass": true
+    },
+    "keptAcrossShots": {
+      "heldAtFrame0": true,
+      "okStartsHeld": true,
+      "releasedAt": [
+        906,
+        750.43,
+        74.68
+      ],
+      "okPlacedBack": true,
+      "pass": true
+    }
+  },
+  "detail_to_scene": {
+    "detail_to_scene": {
+      "handoffAt": 1.6,
+      "settledAt": 2.8,
+      "source": {
+        "centre": [
+          540,
+          504
+        ],
+        "size": [
+          84,
+          60
+        ],
+        "rotDeg": 0
+      },
+      "destination": {
+        "centre": [
+          1320,
+          468.25
+        ],
+        "size": [
+          480,
+          292.5
+        ]
+      },
+      "positionErrorAtHandoffPx": 0,
+      "scaleAtHandoff": 0.205,
+      "coverFitScale": 0.205,
+      "okContentPositionCropScaleMatch": true,
+      "meanAbsDiffAcrossHandoff": 0.026,
+      "meanAbsDiffNextFrame": 0.05,
+      "okNoJumpAtHandoff": true,
+      "okEndsOnNextShotExactly": true,
+      "okSteadyAfter": true,
+      "END": 5,
+      "pass": true
+    },
+    "detail_to_scene.rebind": {
+      "handoffAt": 1,
+      "settledAt": 2.2,
+      "source": {
+        "centre": [
+          1010,
+          668
+        ],
+        "size": [
+          58.8,
+          77.28
+        ],
+        "rotDeg": -9
+      },
+      "destination": {
+        "centre": [
+          960,
+          540
+        ],
+        "size": [
+          728,
+          956.8
+        ]
+      },
+      "positionErrorAtHandoffPx": 0,
+      "scaleAtHandoff": 0.081,
+      "coverFitScale": 0.081,
+      "okContentPositionCropScaleMatch": true,
+      "meanAbsDiffAcrossHandoff": 0.002,
+      "meanAbsDiffNextFrame": 0.002,
+      "okNoJumpAtHandoff": true,
+      "okEndsOnNextShotExactly": true,
+      "okSteadyAfter": true,
+      "END": 4,
+      "pass": true
+    },
+    "combined": {
+      "handoffAt": 2.6,
+      "settledAt": 3.7,
+      "source": {
+        "centre": [
+          947.289,
+          624.056
+        ],
+        "size": [
+          75,
+          75
+        ],
+        "rotDeg": 36.397
+      },
+      "destination": {
+        "centre": [
+          1290,
+          486
+        ],
+        "size": [
+          460.8,
+          280.8
+        ]
+      },
+      "positionErrorAtHandoffPx": 0,
+      "scaleAtHandoff": 0.267,
+      "coverFitScale": 0.267,
+      "okContentPositionCropScaleMatch": true,
+      "meanAbsDiffAcrossHandoff": 0.008,
+      "meanAbsDiffNextFrame": 0.008,
+      "okNoJumpAtHandoff": true,
+      "okEndsOnNextShotExactly": true,
+      "okSteadyAfter": true,
+      "END": 6,
+      "pass": true
+    },
+    "combined.rebind": {
+      "handoffAt": 2.6,
+      "settledAt": 3.7,
+      "source": {
+        "centre": [
+          879.717,
+          744.895
+        ],
+        "size": [
+          65.28,
+          21.08
+        ],
+        "rotDeg": 0
+      },
+      "destination": {
+        "centre": [
+          1320,
+          486
+        ],
+        "size": [
+          460.8,
+          280.8
+        ]
+      },
+      "positionErrorAtHandoffPx": 0,
+      "scaleAtHandoff": 0.142,
+      "coverFitScale": 0.142,
+      "okContentPositionCropScaleMatch": true,
+      "meanAbsDiffAcrossHandoff": 0.046,
+      "meanAbsDiffNextFrame": 0.046,
+      "okNoJumpAtHandoff": true,
+      "okEndsOnNextShotExactly": true,
+      "okSteadyAfter": true,
+      "END": 6,
+      "pass": true
+    }
+  },
+  "follow_path": {
+    "follow_path:pacote": {
+      "path": "esteira (ordered points)",
+      "lengthPx": 482.44,
+      "easing": "smooth",
+      "orient": false,
+      "anchor": "origin",
+      "startErrorPx": 0,
+      "endErrorPx": 0,
+      "okHitsBothEndpoints": true,
+      "linearSpeedSpreadPct": 0.054,
+      "okConstantSpeedThroughBends": true,
+      "easedMaxStepPx": 5.025,
+      "easedMaxAccelPxPerFrame2": 0.138,
+      "okEasedNoSpeedJump": true,
+      "maxRotStepDegPerFrame": 0,
+      "pass": true
+    },
+    "follow_path:caixa": {
+      "path": "esteira (ordered points)",
+      "lengthPx": 482.44,
+      "easing": "smooth",
+      "orient": false,
+      "anchor": "origin",
+      "startErrorPx": 0,
+      "endErrorPx": 0,
+      "okHitsBothEndpoints": true,
+      "linearSpeedSpreadPct": 0.054,
+      "okConstantSpeedThroughBends": true,
+      "easedMaxStepPx": 5.025,
+      "easedMaxAccelPxPerFrame2": 0.138,
+      "okEasedNoSpeedJump": true,
+      "maxRotStepDegPerFrame": 0,
+      "pass": true
+    },
+    "follow_path.rebind:aviao": {
+      "path": "travessia (SVG path)",
+      "lengthPx": 1711.909,
+      "easing": "easeInOut",
+      "orient": true,
+      "anchor": "origin",
+      "startErrorPx": 0,
+      "endErrorPx": 0,
+      "okHitsBothEndpoints": true,
+      "linearSpeedSpreadPct": 0.318,
+      "okConstantSpeedThroughBends": true,
+      "easedMaxStepPx": 28.216,
+      "easedMaxAccelPxPerFrame2": 0.727,
+      "okEasedNoSpeedJump": true,
+      "maxRotStepDegPerFrame": 9.399,
+      "pass": true
+    },
+    "look_at_target.rebind:lupa": {
+      "path": "voo (SVG path)",
+      "lengthPx": 1632.282,
+      "easing": "smooth",
+      "orient": false,
+      "anchor": "lens",
+      "startErrorPx": 0,
+      "endErrorPx": 0,
+      "okHitsBothEndpoints": true,
+      "linearSpeedSpreadPct": 0.263,
+      "okConstantSpeedThroughBends": true,
+      "easedMaxStepPx": 17.002,
+      "easedMaxAccelPxPerFrame2": 0.466,
+      "okEasedNoSpeedJump": true,
+      "maxRotStepDegPerFrame": 0,
+      "pass": true
+    }
+  },
+  "shape_morph": {
+    "shape_morph": {
+      "from": "paper_sheet",
+      "to": "envelope",
+      "sourceVertices": 4,
+      "destinationVertices": 4,
+      "interpolatedVertices": 52,
+      "okStartsOnExactSource": true,
+      "okArrivesOnExactDestination": true,
+      "okPivotStable": true,
+      "okIntermediateShapes": true,
+      "maxVertexStepPerFrameUnits": 1.908,
+      "pass": true
+    },
+    "shape_morph.rebind": {
+      "from": "coin",
+      "to": "house",
+      "sourceVertices": 64,
+      "destinationVertices": 7,
+      "interpolatedVertices": 110,
+      "okStartsOnExactSource": true,
+      "okArrivesOnExactDestination": true,
+      "okPivotStable": true,
+      "okIntermediateShapes": true,
+      "maxVertexStepPerFrameUnits": 0.635,
+      "pass": true
+    },
+    "validation": {
+      "messages": {
+        "arc": [
+          "shape_morph \"to\": unsupported path command \"A\" (elliptical arc) — convert arcs to cubic Béziers (C). Accepted commands: M L H V C S Q T Z (absolute or relative).",
+          "shape_morph: contour 1 of \"to\" is open — every contour must be closed with Z."
+        ],
+        "open": [
+          "shape_morph: contour 1 of \"to\" is open — every contour must be closed with Z."
+        ],
+        "contourCount": [
+          "shape_morph: contour count differs (from: 1, to: 2). Both silhouettes need the same number of closed contours, matched in drawing order — merge / split contours or morph each one as a separate item."
+        ],
+        "unknown": [
+          "shape_morph \"to\": unsupported path command \"n\". Accepted commands: M L H V C S Q T Z (absolute or relative).",
+          "shape_morph: \"to\" has no contour (empty or unknown shape). Use a SHAPES id or SVG path data."
+        ]
+      },
+      "okClearMessages": true,
+      "okShotValidation": true,
+      "pass": true
+    }
+  },
+  "ambient_breeze": {
+    "ambient_breeze": {
+      "camera": "locked",
+      "cycleSeconds": 4,
+      "layers": [
+        "curtain",
+        "window.plant",
+        "shelf.plant"
+      ],
+      "joinTimes": [
+        0,
+        4
+      ],
+      "positionJoinErrorPx": 0,
+      "speedJoinErrorPxPerFrame": 1.1368683772161603e-13,
+      "okSeamlessPosition": true,
+      "okSeamlessSpeed": true,
+      "flexibleFillsMoving": 15,
+      "rigidFillsMoved": 0,
+      "okFlexibleLayersMove": true,
+      "okRigidSceneryStable": true,
+      "okLabelsStable": true,
+      "maxStepPxPerFrame": 0.43,
+      "okSubtle": true,
+      "pass": true
+    },
+    "ambient_breeze.rebind": {
+      "camera": "parallax",
+      "cycleSeconds": 3.2,
+      "layers": [
+        "shop.awning",
+        "canopy*",
+        "terrace.plant",
+        "item:bandeira"
+      ],
+      "joinTimes": [
+        3.2,
+        6.4
+      ],
+      "positionJoinErrorPx": 1.1368683772161603e-13,
+      "speedJoinErrorPxPerFrame": 1.1368683772161603e-13,
+      "okSeamlessPosition": true,
+      "okSeamlessSpeed": true,
+      "flexibleFillsMoving": 40,
+      "rigidFillsMoved": 0,
+      "okFlexibleLayersMove": true,
+      "okRigidSceneryStable": true,
+      "okLabelsStable": true,
+      "maxStepPxPerFrame": 1.362,
+      "okSubtle": true,
+      "pass": true
+    },
+    "readableLabels": {
+      "okSurfaceLabelUnchanged": true,
+      "pass": true
+    }
+  },
+  "transparency": {
+    "cornerRGBA": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "centreRGBA": [
+      250,
+      229,
+      162,
+      255
+    ],
+    "layerOrder": [
+      "atras",
+      "forma"
+    ],
+    "okCornersTransparent": true,
+    "okArtOpaque": true,
+    "okLayerOrderKept": true,
+    "pass": true
+  },
+  "baseKit": {
+    "okNoMotionScenesUnchanged": true,
+    "actionIds": [
+      "idle",
+      "walk",
+      "turn",
+      "point",
+      "explain",
+      "listen",
+      "think",
+      "surprise"
+    ],
+    "effectIds": [
+      "focus_ring",
+      "motion_trail",
+      "impact_puff",
+      "scene_wipe"
+    ],
+    "propIds": [
+      "workbench",
+      "display_board",
+      "storage_box",
+      "magnifier"
+    ],
+    "envIds": [
+      "studio",
+      "courtyard",
+      "investor_home",
+      "market_room",
+      "neighborhood_grocery",
+      "property_block",
+      "factory_floor",
+      "cargo_port"
+    ],
+    "pass": true
+  },
+  "summary": {
+    "pass": true,
+    "failed": [],
+    "groups": 25
+  }
+}

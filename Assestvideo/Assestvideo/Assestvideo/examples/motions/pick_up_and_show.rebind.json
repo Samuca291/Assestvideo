@@ -1,0 +1,75 @@
+{
+  "_about": "Mesmo gesto, outro rig e outro objeto: Plum carrega uma caixa pequena (pega pela base, objeto na frente da asa, sempre em pé) e a pousa mais à direita.",
+  "scene": "courtyard",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 4.4,
+  "actor": [
+    {
+      "id": "plum",
+      "rig": "plum",
+      "action": "idle",
+      "x": 800,
+      "y": 914,
+      "facing": 8,
+      "z": 12
+    }
+  ],
+  "items": [
+    {
+      "id": "bench",
+      "kind": "prop",
+      "prop": "workbench",
+      "x": 780,
+      "y": 884,
+      "z": 10
+    },
+    {
+      "id": "caixa",
+      "kind": "prop",
+      "prop": "storage_box",
+      "x": 884,
+      "y": 771.4,
+      "scale": 0.34,
+      "z": 11
+    },
+    {
+      "id": "pegar",
+      "kind": "motion",
+      "motion": "pick_up_and_show",
+      "start": 0.5,
+      "inputs": {
+        "actor": "plum",
+        "prop": "caixa",
+        "hold": 1.2,
+        "then": "place",
+        "placeAt": {
+          "x": 908,
+          "y": 770,
+          "rot": 0
+        },
+        "show": {
+          "e": 140,
+          "a": 58
+        }
+      }
+    },
+    {
+      "id": "olhar",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 0.45,
+      "inputs": {
+        "actor": "plum",
+        "target": "caixa",
+        "duration": 2.9,
+        "release": "neutral"
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/pick_up_and_show.rebind.mp4"
+  }
+}

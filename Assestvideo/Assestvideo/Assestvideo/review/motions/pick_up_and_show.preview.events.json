@@ -1,0 +1,123 @@
+{
+  "END": 4.4,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "pico.idle:breath_start",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.45,
+      "local": 0,
+      "name": "look_at_target:eyes_lead",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.5,
+      "local": 0,
+      "name": "pick_up_and_show:reach_start",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.5900000000000001,
+      "local": 0.14,
+      "name": "look_at_target:head_follows",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.875,
+      "local": 0.875,
+      "name": "pico.idle:breath_peak",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.9333333333333333,
+      "local": 0.43333333333333335,
+      "name": "pick_up_and_show:contact",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.0333333333333332,
+      "local": 0.5333333333333333,
+      "name": "pick_up_and_show:lift",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.5333333333333332,
+      "local": 1.0333333333333332,
+      "name": "pick_up_and_show:show",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.625,
+      "local": 2.625,
+      "name": "pico.idle:breath_trough",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 2.7333333333333334,
+      "local": 2.2333333333333334,
+      "name": "pick_up_and_show:hold_end",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.2333333333333334,
+      "local": 2.7333333333333334,
+      "name": "pick_up_and_show:release",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.35,
+      "local": 2.9,
+      "name": "look_at_target:release",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.6333333333333333,
+      "local": 3.1333333333333333,
+      "name": "pick_up_and_show:rest",
+      "item": "pegar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.9400000000000004,
+      "local": 3.49,
+      "name": "look_at_target:neutral",
+      "item": "olhar",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

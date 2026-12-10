@@ -1,0 +1,35 @@
+{
+  "END": 2.8,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.6,
+      "local": 0,
+      "name": "shape_morph:morph_start",
+      "item": "morfar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.2,
+      "local": 0.6,
+      "name": "shape_morph:halfway",
+      "item": "morfar",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 1.7999999999999998,
+      "local": 1.2,
+      "name": "shape_morph:destination_reached",
+      "item": "morfar",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

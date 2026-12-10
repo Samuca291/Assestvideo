@@ -1,0 +1,67 @@
+{
+  "_about": "Mesmo movimento, outro rig e outro alvo: Plum segue a lente de uma lupa num caminho SVG e depois desvia o olhar.",
+  "scene": "courtyard",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 4.6,
+  "actor": [
+    {
+      "id": "plum",
+      "rig": "plum",
+      "action": "idle",
+      "x": 980,
+      "y": 880,
+      "facing": 0
+    }
+  ],
+  "paths": {
+    "voo": {
+      "d": "M 300 620 C 520 260, 900 240, 1100 420 S 1500 640, 1680 380"
+    }
+  },
+  "items": [
+    {
+      "id": "lupa",
+      "kind": "prop",
+      "prop": "magnifier",
+      "x": 300,
+      "y": 620,
+      "scale": 1.2,
+      "slot": "front"
+    },
+    {
+      "id": "lupa_voa",
+      "kind": "motion",
+      "motion": "follow_path",
+      "start": 0.6,
+      "inputs": {
+        "target": "lupa",
+        "path": "voo",
+        "duration": 2.4,
+        "easing": "smooth",
+        "anchor": "lens"
+      }
+    },
+    {
+      "id": "olhar",
+      "kind": "motion",
+      "motion": "look_at_target",
+      "start": 0.3,
+      "inputs": {
+        "actor": "plum",
+        "target": {
+          "item": "lupa",
+          "anchor": "lens"
+        },
+        "duration": 2.7,
+        "release": "away",
+        "awayHold": 0.5
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/look_at_target.rebind.mp4"
+  }
+}

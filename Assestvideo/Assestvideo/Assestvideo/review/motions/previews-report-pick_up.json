@@ -1,0 +1,14 @@
+{
+  "pick_up_and_show": {
+    "file": "review/motions/pick_up_and_show.preview.mp4",
+    "frames": 264,
+    "duration": "00:00:04.40",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 582 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "pick_up_and_show.rebind": {
+    "file": "review/motions/pick_up_and_show.rebind.mp4",
+    "frames": 264,
+    "duration": "00:00:04.40",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1145 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

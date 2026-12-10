@@ -1,0 +1,14 @@
+{
+  "follow_path": {
+    "file": "review/motions/follow_path.preview.mp4",
+    "frames": 252,
+    "duration": "00:00:04.20",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 619 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "follow_path.rebind": {
+    "file": "review/motions/follow_path.rebind.mp4",
+    "frames": 228,
+    "duration": "00:00:03.80",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 383 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

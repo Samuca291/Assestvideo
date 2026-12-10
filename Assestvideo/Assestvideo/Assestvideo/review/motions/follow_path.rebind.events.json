@@ -1,0 +1,27 @@
+{
+  "END": 3.8,
+  "EV": [
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.3,
+      "local": 0,
+      "name": "follow_path:depart",
+      "item": "aviao_vai",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 3.3,
+      "local": 3,
+      "name": "follow_path:arrive",
+      "item": "aviao_vai",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

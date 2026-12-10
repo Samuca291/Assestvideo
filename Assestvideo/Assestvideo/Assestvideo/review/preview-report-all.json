@@ -1,0 +1,22 @@
+[
+  {
+    "file": "review/pico-review.mp4",
+    "duration": "00:00:39.82",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 381 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  {
+    "file": "review/plum-review.mp4",
+    "duration": "00:00:39.42",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 368 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  {
+    "file": "review/duo-dark.mp4",
+    "duration": "00:00:06.20",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 418 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  {
+    "file": "review/duo-light.mp4",
+    "duration": "00:00:06.20",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 460 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+]

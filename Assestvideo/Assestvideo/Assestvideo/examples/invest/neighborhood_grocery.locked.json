@@ -1,0 +1,11 @@
+{
+  "scene": "neighborhood_grocery",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/neighborhood_grocery.locked.png"
+  }
+}

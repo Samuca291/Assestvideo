@@ -1,0 +1,763 @@
+{
+  "category": "Animações reutilizáveis",
+  "filters": [
+    "Personagens",
+    "Transições",
+    "Movimento",
+    "Transformações",
+    "Ambiente"
+  ],
+  "fps": 60,
+  "space": "scene px, 1920×1080, origin top-left, x → right, y ↓ (same as the rigs)",
+  "timeline": "a motion is an item of the shot: { id, kind: \"motion\", motion: \"<id>\", start (s), speed, inputs } in \"items\" — same format as props / characters / effects",
+  "shot": "config = { scene, camera: { mode }, actor, items, paths, surfaces, overlay, end, next } → K.buildShot(cfg, t) / K.drawShot(ctx, cfg, t); END = K.shotEnd(cfg); EV = K.shotEvents(cfg); problems = K.validateShot(cfg)",
+  "render": "node tools/motion-tools.mjs render examples/motions/<config>.json",
+  "combined": [
+    "examples/motions/combined.json",
+    "examples/motions/combined.rebind.json"
+  ],
+  "shapes": {
+    "paper_sheet": {
+      "name": "Folha de papel",
+      "pivot": "centre",
+      "d": "M-70 -92 L70 -92 L70 92 L-70 92 Z",
+      "fill": "#F4F8FF"
+    },
+    "envelope": {
+      "name": "Envelope",
+      "pivot": "centre",
+      "d": "M-104 -64 L104 -64 L104 64 L-104 64 Z",
+      "fill": "#FFD244"
+    },
+    "paper_plane": {
+      "name": "Avião de papel",
+      "pivot": "centre; nose points to +x (use orient)",
+      "d": "M70 0 L-58 -40 L-34 0 L-58 40 Z",
+      "fill": "#F4F8FF"
+    },
+    "package": {
+      "name": "Pacote",
+      "pivot": "base centre",
+      "d": "M-48 -76 L48 -76 L48 0 L-48 0 Z",
+      "fill": "#FF9A3C"
+    },
+    "coin": {
+      "name": "Moeda",
+      "pivot": "centre",
+      "d": "M70 0 C70 38.661 38.661 70 0 70 C-38.661 70 -70 38.661 -70 0 C-70 -38.661 -38.661 -70 0 -70 C38.661 -70 70 -38.661 70 0 Z",
+      "fill": "#FFD244"
+    },
+    "house": {
+      "name": "Casa",
+      "pivot": "centre",
+      "d": "M0 -84 L88 -10 L62 -10 L62 76 L-62 76 L-62 -10 L-88 -10 Z",
+      "fill": "#22D7DA"
+    },
+    "flag": {
+      "name": "Bandeira (ancorada no mastro, x = 0)",
+      "pivot": "pole top",
+      "d": "M0 0 L150 0 L150 86 L0 86 Z",
+      "fill": "#ED4BA4"
+    },
+    "pole": {
+      "name": "Mastro",
+      "pivot": "base",
+      "d": "M-6 0 L6 0 L6 -330 L-6 -330 Z",
+      "fill": "#8CAAF7"
+    }
+  },
+  "grips": {
+    "magnifier": {
+      "x": 0,
+      "y": 0,
+      "align": "wing",
+      "layer": "grasp",
+      "doc": "anchor \"grip\" on the handle; follows the wing direction; wing tip wraps over the handle"
+    },
+    "storage_box": {
+      "x": 0,
+      "y": -4,
+      "align": "upright",
+      "layer": "carry",
+      "doc": "base centre; stays upright; rests ON the wing tip (use scale ≤ 0.45)"
+    }
+  },
+  "easings": [
+    "linear",
+    "easeInOut",
+    "easeIn",
+    "easeOut",
+    "smooth",
+    "smoother"
+  ],
+  "motions": [
+    {
+      "id": "look_at_target",
+      "label": "Olhar que acompanha um alvo",
+      "category": "Animações reutilizáveis",
+      "filter": "Personagens",
+      "mode": "hold",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2.5900000000000003,
+        "defaultFrames": 155,
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_lead"
+          },
+          {
+            "t": 0.14,
+            "name": "head_follows"
+          },
+          {
+            "t": 2,
+            "name": "release"
+          },
+          {
+            "t": 2.5900000000000003,
+            "name": "neutral"
+          }
+        ]
+      },
+      "targets": [
+        "character: pico | plum (composes with any of the 8 actions; blink clock untouched)"
+      ],
+      "parameters": [
+        {
+          "key": "actor",
+          "type": "item",
+          "default": null,
+          "doc": "actor (character item id)"
+        },
+        {
+          "key": "target",
+          "type": "ref",
+          "default": null,
+          "doc": "target: character id | moving item id | { item, anchor } | { x, y } scene px"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 2,
+          "unit": "s",
+          "min": 0.2,
+          "max": 30,
+          "doc": "track / hold (s)"
+        },
+        {
+          "key": "release",
+          "type": "select",
+          "default": "neutral",
+          "options": [
+            "neutral",
+            "away",
+            "hold"
+          ],
+          "doc": "after the hold: return to neutral, turn away, or keep looking"
+        },
+        {
+          "key": "away",
+          "type": "ref",
+          "default": null,
+          "doc": "where \"away\" looks (default: opposite side, head height)"
+        },
+        {
+          "key": "awayHold",
+          "type": "number",
+          "default": 0.6,
+          "unit": "s",
+          "min": 0,
+          "max": 5,
+          "doc": "time spent looking away (s)"
+        },
+        {
+          "key": "headLag",
+          "type": "number",
+          "default": 0.14,
+          "unit": "s",
+          "min": 0,
+          "max": 0.5,
+          "doc": "head delay behind the eyes (s)"
+        },
+        {
+          "key": "head",
+          "type": "number",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "doc": "head share (0 = eyes only)"
+        },
+        {
+          "key": "neck",
+          "type": "number",
+          "default": 30,
+          "unit": "deg",
+          "min": 0,
+          "max": 45,
+          "doc": "max head yaw away from the body (rig range ±45°)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "look_at_target",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#look_at_target",
+      "reference": "https://en.esotericsoftware.com/spine-examples-owl",
+      "preview": "review/motions/look_at_target.preview.mp4",
+      "thumbnail": "public/kit/motions/look_at_target.thumb.png",
+      "examples": [
+        "examples/motions/look_at_target.json",
+        "examples/motions/look_at_target.rebind.json"
+      ]
+    },
+    {
+      "id": "pick_up_and_show",
+      "label": "Pegar e mostrar um objeto",
+      "category": "Animações reutilizáveis",
+      "filter": "Personagens",
+      "mode": "hold",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2.2333333333333334,
+        "defaultFrames": 134,
+        "events": [
+          {
+            "t": 0,
+            "name": "reach_start"
+          },
+          {
+            "t": 0.43333333333333335,
+            "name": "contact"
+          },
+          {
+            "t": 0.5333333333333333,
+            "name": "lift"
+          },
+          {
+            "t": 1.0333333333333332,
+            "name": "show"
+          },
+          {
+            "t": 2.2333333333333334,
+            "name": "hold_end"
+          }
+        ]
+      },
+      "targets": [
+        "character: pico | plum",
+        "prop with a grip: magnifier, storage_box (scale ≤ 0.45) or any prop / shape with inputs.grip"
+      ],
+      "parameters": [
+        {
+          "key": "actor",
+          "type": "item",
+          "default": null,
+          "doc": "actor (character item id)"
+        },
+        {
+          "key": "prop",
+          "type": "item",
+          "default": null,
+          "doc": "prop (item id), bound at its grip on the contact frame"
+        },
+        {
+          "key": "grip",
+          "type": "ref",
+          "default": null,
+          "doc": "grip: prop anchor name | { x, y } prop-local (default: GRIPS[prop])"
+        },
+        {
+          "key": "align",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "wing",
+            "upright"
+          ],
+          "doc": "grip alignment: follow the wing or stay upright (or a number: fixed deg)"
+        },
+        {
+          "key": "alignOffset",
+          "type": "number",
+          "default": 0,
+          "unit": "deg",
+          "min": -180,
+          "max": 180,
+          "doc": "extra rotation of the held prop"
+        },
+        {
+          "key": "layer",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "grasp",
+            "carry"
+          ],
+          "doc": "layering: grasp = wing tip over the prop, carry = prop over the wing"
+        },
+        {
+          "key": "wing",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "L",
+            "R"
+          ],
+          "doc": "wing"
+        },
+        {
+          "key": "enter",
+          "type": "select",
+          "default": "reach",
+          "options": [
+            "reach",
+            "held"
+          ],
+          "doc": "reach for it, or start already holding (prop kept from the previous shot)"
+        },
+        {
+          "key": "hold",
+          "type": "number",
+          "default": 1.2,
+          "unit": "s",
+          "min": 0,
+          "max": 20,
+          "doc": "show beat (s)"
+        },
+        {
+          "key": "then",
+          "type": "select",
+          "default": "keep",
+          "options": [
+            "keep",
+            "place"
+          ],
+          "doc": "afterwards: keep holding, or place and release"
+        },
+        {
+          "key": "placeAt",
+          "type": "ref",
+          "default": null,
+          "doc": "release position { x, y, rot } of the grip (default: where it was picked up)"
+        },
+        {
+          "key": "show",
+          "type": "ref",
+          "default": {
+            "e": 132,
+            "a": 38
+          },
+          "doc": "show pose of the wing { e: elevation from hanging, a: azimuth toward the viewer } (deg) — raise e for short wings"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "pick_up_and_show",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#pick_up_and_show",
+      "reference": "https://pt.esotericsoftware.com/blog/Holding-Items-Spine-Tips-10",
+      "preview": "review/motions/pick_up_and_show.preview.mp4",
+      "thumbnail": "public/kit/motions/pick_up_and_show.thumb.png",
+      "examples": [
+        "examples/motions/pick_up_and_show.json",
+        "examples/motions/pick_up_and_show.rebind.json"
+      ]
+    },
+    {
+      "id": "detail_to_scene",
+      "label": "Um detalhe vira a próxima cena",
+      "category": "Animações reutilizáveis",
+      "filter": "Transições",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 1.1,
+        "defaultFrames": 66,
+        "events": [
+          {
+            "t": 0,
+            "name": "handoff"
+          },
+          {
+            "t": 1.1,
+            "name": "settled"
+          }
+        ]
+      },
+      "targets": [
+        "source detail in this shot → matching content of the shot in \"next\" (with or without characters)"
+      ],
+      "parameters": [
+        {
+          "key": "source",
+          "type": "ref",
+          "default": null,
+          "doc": "source detail: { surface } | { item, anchor | rect } | { rect: { x, y, w, h } } (scene px)"
+        },
+        {
+          "key": "destination",
+          "type": "ref",
+          "default": "frame",
+          "doc": "matching content in the NEXT shot: same forms, or \"frame\""
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 1.1,
+          "unit": "s",
+          "min": 0.2,
+          "max": 4,
+          "doc": "expansion (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "radius",
+          "type": "number",
+          "default": 10,
+          "unit": "px",
+          "min": 0,
+          "max": 80,
+          "doc": "corner radius of the detail"
+        },
+        {
+          "key": "thumbnail",
+          "type": "select",
+          "default": true,
+          "options": [
+            true,
+            false
+          ],
+          "doc": "show the destination content on the source detail before the handoff (guarantees the match)"
+        },
+        {
+          "key": "backdrop",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "hold",
+            "fade"
+          ],
+          "doc": "source shot behind the detail: hold, or fade (transparent destinations)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "detail_to_scene",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#detail_to_scene",
+      "reference": "https://simple-vt-demos.jakearchibald.com/6-expanding-image/",
+      "preview": "review/motions/detail_to_scene.preview.mp4",
+      "thumbnail": "public/kit/motions/detail_to_scene.thumb.png",
+      "examples": [
+        "examples/motions/detail_to_scene.json",
+        "examples/motions/detail_to_scene.rebind.json"
+      ]
+    },
+    {
+      "id": "follow_path",
+      "label": "Percorrer um caminho desenhado",
+      "category": "Animações reutilizáveis",
+      "filter": "Movimento",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2,
+        "defaultFrames": 120,
+        "events": [
+          {
+            "t": 0,
+            "name": "depart"
+          },
+          {
+            "t": 2,
+            "name": "arrive"
+          }
+        ]
+      },
+      "targets": [
+        "prop",
+        "shape",
+        "character (root position; orient ignored)"
+      ],
+      "parameters": [
+        {
+          "key": "target",
+          "type": "item",
+          "default": null,
+          "doc": "layer to move (item id)"
+        },
+        {
+          "key": "path",
+          "type": "path",
+          "default": null,
+          "doc": "path: name in the shot's \"paths\" | [{x,y},…] | { points, smooth: false } | { d: \"M…\" }"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 2,
+          "unit": "s",
+          "min": 0.1,
+          "max": 30,
+          "doc": "duration (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "orient",
+          "type": "select",
+          "default": false,
+          "options": [
+            false,
+            true
+          ],
+          "doc": "turn to face the direction of travel"
+        },
+        {
+          "key": "orientOffset",
+          "type": "number",
+          "default": 0,
+          "unit": "deg",
+          "min": -180,
+          "max": 180,
+          "doc": "rotation added to the travel direction"
+        },
+        {
+          "key": "anchor",
+          "type": "ref",
+          "default": null,
+          "doc": "point of the layer that rides the path: prop anchor name | { x, y } local (default: its origin)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "follow_path",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#follow_path",
+      "reference": "https://animejs.com/documentation/svg/createmotionpath/",
+      "preview": "review/motions/follow_path.preview.mp4",
+      "thumbnail": "public/kit/motions/follow_path.thumb.png",
+      "examples": [
+        "examples/motions/follow_path.json",
+        "examples/motions/follow_path.rebind.json"
+      ]
+    },
+    {
+      "id": "shape_morph",
+      "label": "Uma forma se transforma em outra",
+      "category": "Animações reutilizáveis",
+      "filter": "Transformações",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 1.2,
+        "defaultFrames": 72,
+        "events": [
+          {
+            "t": 0,
+            "name": "morph_start"
+          },
+          {
+            "t": 0.6,
+            "name": "halfway"
+          },
+          {
+            "t": 1.2,
+            "name": "destination_reached"
+          }
+        ]
+      },
+      "targets": [
+        "shape item (kind: \"shape\")"
+      ],
+      "parameters": [
+        {
+          "key": "target",
+          "type": "item",
+          "default": null,
+          "doc": "shape item that morphs (its pivot stays put)"
+        },
+        {
+          "key": "from",
+          "type": "shape",
+          "default": "paper_sheet",
+          "doc": "source silhouette: SHAPES id | { d, fill, details }"
+        },
+        {
+          "key": "to",
+          "type": "shape",
+          "default": "envelope",
+          "doc": "destination silhouette"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 1.2,
+          "unit": "s",
+          "min": 0.1,
+          "max": 10,
+          "doc": "duration (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "correspondence",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "start"
+          ],
+          "doc": "contour correspondence: best alignment, or each path's own start point"
+        },
+        {
+          "key": "bounce",
+          "type": "number",
+          "default": 0.05,
+          "min": 0,
+          "max": 0.15,
+          "doc": "anticipation / overshoot of the scale (0 = none)"
+        }
+      ],
+      "accepts": "Closed vector contours: a SHAPES id or SVG path data using M L H V C S Q T Z (absolute / relative). Both silhouettes need the same number of closed contours (matched in drawing order). Arcs (A) and open contours are rejected with a message (validateMorph / validateShot).",
+      "item": {
+        "kind": "motion",
+        "motion": "shape_morph",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#shape_morph",
+      "reference": "https://examples.motion.dev/js/svg-path-morphing",
+      "preview": "review/motions/shape_morph.preview.mp4",
+      "thumbnail": "public/kit/motions/shape_morph.thumb.png",
+      "examples": [
+        "examples/motions/shape_morph.json",
+        "examples/motions/shape_morph.rebind.json"
+      ]
+    },
+    {
+      "id": "ambient_breeze",
+      "label": "Brisa contínua no cenário",
+      "category": "Animações reutilizáveis",
+      "filter": "Ambiente",
+      "mode": "loop",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 4,
+        "defaultFrames": 240,
+        "events": [
+          {
+            "t": 0,
+            "name": "cycle_start"
+          },
+          {
+            "t": 4,
+            "name": "loop"
+          }
+        ]
+      },
+      "targets": [
+        "environment parts by name (leaves, curtain, awning…)",
+        "shape / prop items (flag, banner…)"
+      ],
+      "parameters": [
+        {
+          "key": "layers",
+          "type": "layers",
+          "default": [],
+          "doc": "flexible layers: [{ part (name, or prefix*) | item, layer?, anchor: top|bottom|left|right (stem / rail / pole side), rigid? (0…1 share next to the anchor that stays still), strength? (×), phase? (0…1), cycles? (whole sways per cycle), lag? (rad, wave travelling to the free end), each? (bend every fill on its own) }]"
+        },
+        {
+          "key": "strength",
+          "type": "number",
+          "default": 12,
+          "unit": "px",
+          "min": 0,
+          "max": 60,
+          "doc": "sway of the free end (px)"
+        },
+        {
+          "key": "cycle",
+          "type": "number",
+          "default": 4,
+          "unit": "s",
+          "min": 1,
+          "max": 20,
+          "doc": "cycle duration (s) — the loop length"
+        },
+        {
+          "key": "phase",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "doc": "phase offset (0…1 of a cycle)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "ambient_breeze",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#ambient_breeze",
+      "reference": "https://esotericsoftware.com/spine-examples-windmill",
+      "preview": "review/motions/ambient_breeze.preview.mp4",
+      "thumbnail": "public/kit/motions/ambient_breeze.thumb.png",
+      "examples": [
+        "examples/motions/ambient_breeze.json",
+        "examples/motions/ambient_breeze.rebind.json"
+      ]
+    }
+  ]
+}

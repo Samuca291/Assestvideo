@@ -1,0 +1,14 @@
+[
+  {
+    "file": "review/scene/studio-review.mp4",
+    "frames": 444,
+    "duration": "00:00:07.40",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 2855 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  {
+    "file": "review/scene/courtyard-review.mp4",
+    "frames": 444,
+    "duration": "00:00:07.40",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 3577 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "cargo_port.reveal": {
+    "file": "review/invest/cargo_port.reveal.mp4",
+    "frames": 360,
+    "duration": "00:00:06.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1593 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "framesDecoded": 360,
+    "scrubVsPlayback": [
+      {
+        "frame": 20,
+        "t": 0.333,
+        "meanAbsLumaDiff": 1.122
+      },
+      {
+        "frame": 162,
+        "t": 2.7,
+        "meanAbsLumaDiff": 1.135
+      },
+      {
+        "frame": 330,
+        "t": 5.5,
+        "meanAbsLumaDiff": 1.507
+      }
+    ],
+    "meanStepWhileMoving": 0.475,
+    "singleFramePops": [],
+    "pass": true
+  },
+  "neighborhood_grocery.locked-prices": {
+    "file": "review/invest/neighborhood_grocery.locked-prices.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 648 kb/s, 60 fps, 60 tbr, 15360 tbn (default)",
+    "framesDecoded": 240,
+    "scrubVsPlayback": [
+      {
+        "frame": 20,
+        "t": 0.333,
+        "meanAbsLumaDiff": 2.032
+      },
+      {
+        "frame": 108,
+        "t": 1.8,
+        "meanAbsLumaDiff": 2.247
+      },
+      {
+        "frame": 210,
+        "t": 3.5,
+        "meanAbsLumaDiff": 2.242
+      }
+    ],
+    "meanStepWhileMoving": 0.018,
+    "singleFramePops": [],
+    "pass": true
+  }
+}

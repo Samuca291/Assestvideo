@@ -1,0 +1,139 @@
+{
+  "END": 5.2,
+  "EV": [
+    {
+      "t": 0,
+      "local": 0,
+      "name": "pico.idle:breath_start",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "kind": "marker",
+      "t": 0,
+      "name": "camera:locked",
+      "shot": 0
+    },
+    {
+      "t": 0.2,
+      "local": 0.2,
+      "name": "plum.explain:speech_start",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.3,
+      "local": 0,
+      "name": "look_at_target:eyes_lead",
+      "item": "gaze_speaker",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.44,
+      "local": 0.14,
+      "name": "look_at_target:head_follows",
+      "item": "gaze_speaker",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 0.875,
+      "local": 0.875,
+      "name": "pico.idle:breath_peak",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 0.9,
+      "local": 0.9,
+      "name": "plum.explain:emphasis",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 1.9000000000000001,
+      "local": 1.6,
+      "name": "look_at_target:release",
+      "item": "gaze_speaker",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.24,
+      "local": 2.24,
+      "name": "plum.explain:speech_end",
+      "item": "plum",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 2.4,
+      "local": 0,
+      "name": "look_at_target:eyes_lead",
+      "item": "gaze_box",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.49,
+      "local": 2.1900000000000004,
+      "name": "look_at_target:neutral",
+      "item": "gaze_speaker",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.5,
+      "local": 0,
+      "name": "follow_path:depart",
+      "item": "box_travel",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.54,
+      "local": 0.14,
+      "name": "look_at_target:head_follows",
+      "item": "gaze_box",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 2.625,
+      "local": 2.625,
+      "name": "pico.idle:breath_trough",
+      "item": "pico",
+      "kind": "character",
+      "shot": 0
+    },
+    {
+      "t": 4.6,
+      "local": 2.1,
+      "name": "follow_path:arrive",
+      "item": "box_travel",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 4.699999999999999,
+      "local": 2.3,
+      "name": "look_at_target:release",
+      "item": "gaze_box",
+      "kind": "motion",
+      "shot": 0
+    },
+    {
+      "t": 5.29,
+      "local": 2.89,
+      "name": "look_at_target:neutral",
+      "item": "gaze_box",
+      "kind": "motion",
+      "shot": 0
+    }
+  ]
+}

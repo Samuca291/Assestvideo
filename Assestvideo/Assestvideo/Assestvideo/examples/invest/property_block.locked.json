@@ -1,0 +1,11 @@
+{
+  "scene": "property_block",
+  "camera": {
+    "mode": "locked"
+  },
+  "output": {
+    "type": "still",
+    "t": 0,
+    "file": "review/invest/property_block.locked.png"
+  }
+}

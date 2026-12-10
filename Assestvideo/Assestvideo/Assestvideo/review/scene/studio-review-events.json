@@ -1,0 +1,174 @@
+{
+  "end": 7.4,
+  "timeline": {
+    "ring": 2.2,
+    "lid": 2.4,
+    "fly": 3.2,
+    "shut": 4.7,
+    "wipe": 6,
+    "end": 7.4
+  },
+  "events": [
+    {
+      "t": 2.2,
+      "local": 0,
+      "name": "pico.point:eyes_to_target",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 2.31,
+      "local": 0.11,
+      "name": "pico.point:gather",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 2.5,
+      "local": 0.3,
+      "name": "pico.point:full_extension",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 2.62,
+      "local": 0.42,
+      "name": "pico.point:tip_settled",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 3.2,
+      "local": 0,
+      "name": "motion_trail:depart",
+      "item": "trail",
+      "kind": "effect"
+    },
+    {
+      "t": 3.6,
+      "local": 0,
+      "name": "plum.surprise:still_beat",
+      "item": "plum",
+      "kind": "character"
+    },
+    {
+      "t": 3.6,
+      "local": 0.4,
+      "name": "motion_trail:arrive",
+      "item": "trail",
+      "kind": "effect"
+    },
+    {
+      "t": 3.6,
+      "local": 0,
+      "name": "impact_puff:contact",
+      "item": "puff1",
+      "kind": "effect"
+    },
+    {
+      "t": 3.71,
+      "local": 0.10999999999999999,
+      "name": "impact_puff:peak",
+      "item": "puff1",
+      "kind": "effect"
+    },
+    {
+      "t": 3.7666666666666666,
+      "local": 0.5666666666666667,
+      "name": "motion_trail:clear",
+      "item": "trail",
+      "kind": "effect"
+    },
+    {
+      "t": 3.7866666666666666,
+      "local": 0.18666666666666668,
+      "name": "plum.surprise:reaction_peak",
+      "item": "plum",
+      "kind": "character"
+    },
+    {
+      "t": 3.8716666666666666,
+      "local": 0.27166666666666667,
+      "name": "plum.surprise:recovery_start",
+      "item": "plum",
+      "kind": "character"
+    },
+    {
+      "t": 3.966666666666667,
+      "local": 0.36666666666666664,
+      "name": "impact_puff:clear",
+      "item": "puff1",
+      "kind": "effect"
+    },
+    {
+      "t": 4.431666666666667,
+      "local": 0.8316666666666668,
+      "name": "plum.surprise:settled",
+      "item": "plum",
+      "kind": "character"
+    },
+    {
+      "t": 4.75,
+      "local": 2.5500000000000003,
+      "name": "pico.point:hold_end",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 4.9,
+      "local": 0,
+      "name": "impact_puff:contact",
+      "item": "puff2",
+      "kind": "effect"
+    },
+    {
+      "t": 5.033,
+      "local": 2.833,
+      "name": "pico.point:released",
+      "item": "pico",
+      "kind": "character"
+    },
+    {
+      "t": 5.050000000000001,
+      "local": 0.15,
+      "name": "impact_puff:peak",
+      "item": "puff2",
+      "kind": "effect"
+    },
+    {
+      "t": 5.4,
+      "local": 0.5,
+      "name": "impact_puff:clear",
+      "item": "puff2",
+      "kind": "effect"
+    },
+    {
+      "t": 6,
+      "local": 0,
+      "name": "scene_wipe:start",
+      "item": "wipe",
+      "kind": "effect"
+    },
+    {
+      "t": 6.316666666666666,
+      "local": 0.31666666666666665,
+      "name": "scene_wipe:covered",
+      "item": "wipe",
+      "kind": "effect"
+    },
+    {
+      "t": 6.383333333333334,
+      "local": 0.38333333333333336,
+      "name": "scene_wipe:uncover",
+      "item": "wipe",
+      "kind": "effect"
+    },
+    {
+      "t": 6.7,
+      "local": 0.7,
+      "name": "scene_wipe:end",
+      "item": "wipe",
+      "kind": "effect"
+    }
+  ]
+}

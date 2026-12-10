@@ -1,0 +1,14 @@
+{
+  "detail_to_scene": {
+    "file": "review/motions/detail_to_scene.preview.mp4",
+    "frames": 300,
+    "duration": "00:00:05.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1145 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  },
+  "detail_to_scene.rebind": {
+    "file": "review/motions/detail_to_scene.rebind.mp4",
+    "frames": 240,
+    "duration": "00:00:04.00",
+    "video": "Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080, 1110 kb/s, 60 fps, 60 tbr, 15360 tbn (default)"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "_about": "Outro par de silhuetas (curvas → polígono): uma moeda vira uma casa.",
+  "scene": "courtyard",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 2.8,
+  "items": [
+    {
+      "id": "forma",
+      "kind": "shape",
+      "shape": "coin",
+      "x": 960,
+      "y": 450,
+      "scale": 2.2,
+      "slot": "front"
+    },
+    {
+      "id": "morfar",
+      "kind": "motion",
+      "motion": "shape_morph",
+      "start": 0.5,
+      "inputs": {
+        "target": "forma",
+        "from": "coin",
+        "to": "house",
+        "duration": 1.4,
+        "easing": "smoother"
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/shape_morph.rebind.mp4"
+  }
+}

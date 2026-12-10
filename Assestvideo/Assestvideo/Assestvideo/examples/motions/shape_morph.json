@@ -1,0 +1,35 @@
+{
+  "_about": "Uma folha de papel se transforma em envelope: o contorno é interpolado e termina exatamente na silhueta de destino.",
+  "scene": "studio",
+  "camera": {
+    "mode": "locked"
+  },
+  "end": 2.8,
+  "items": [
+    {
+      "id": "forma",
+      "kind": "shape",
+      "shape": "paper_sheet",
+      "x": 960,
+      "y": 470,
+      "scale": 2.1,
+      "slot": "front"
+    },
+    {
+      "id": "morfar",
+      "kind": "motion",
+      "motion": "shape_morph",
+      "start": 0.6,
+      "inputs": {
+        "target": "forma",
+        "from": "paper_sheet",
+        "to": "envelope",
+        "duration": 1.2
+      }
+    }
+  ],
+  "output": {
+    "type": "clip",
+    "file": "review/motions/shape_morph.preview.mp4"
+  }
+}

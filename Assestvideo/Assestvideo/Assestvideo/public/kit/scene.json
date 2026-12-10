@@ -1,0 +1,2620 @@
+{
+  "fps": 60,
+  "space": "scene px, 1920×1080, origin top-left, x → right, y ↓ (same as the rigs). Prop-local: character units, origin = floor anchor (grip for the magnifier). Cue times: seconds from effect start.",
+  "stack": "background · slot back · midground · slot action · foreground · slot front · slot overlay; inside a slot sort by z",
+  "layerTransform": "screen = (world − camera·parallax − (960,540))·zoom + (960,540)",
+  "environments": {
+    "studio": {
+      "id": "studio",
+      "name": "Teaching studio",
+      "light": "cool",
+      "source": "src/kit/environments.js#studio",
+      "groundY": 880,
+      "floorBand": [
+        820,
+        1000
+      ],
+      "art": {
+        "x": [
+          -520,
+          2440
+        ],
+        "y": [
+          -200,
+          1280
+        ]
+      },
+      "camera": {
+        "x": [
+          -240,
+          240
+        ],
+        "y": [
+          -60,
+          60
+        ],
+        "zoom": [
+          1,
+          1.3
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "parallax": 0.82,
+          "removable": false,
+          "desc": "back wall, ceiling pipes, shelves, window, console (opaque base)",
+          "file": "public/kit/environments/studio.background.layered.svg"
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor: the action plane the ground line, characters and props live on",
+          "file": "public/kit/environments/studio.midground.layered.svg"
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "doorframe cut-out (jambs + lintel) that passes in front of characters",
+          "file": "public/kit/environments/studio.foreground.layered.svg"
+        }
+      ],
+      "zones": {
+        "presentation": {
+          "x0": 380,
+          "x1": 1180,
+          "y": 880
+        },
+        "boardWall": {
+          "x": 1040,
+          "y": 170,
+          "w": 560,
+          "h": 450
+        }
+      },
+      "slots": {
+        "workbench": {
+          "x": 760,
+          "y": 884
+        },
+        "display_board": {
+          "x": 1320,
+          "y": 862
+        },
+        "storage_box": {
+          "x": 385,
+          "y": 925
+        },
+        "lead": {
+          "x": 620,
+          "y": 880
+        },
+        "support": {
+          "x": 930,
+          "y": 880
+        }
+      }
+    },
+    "courtyard": {
+      "id": "courtyard",
+      "name": "Outdoor courtyard",
+      "light": "warm",
+      "source": "src/kit/environments.js#courtyard",
+      "groundY": 880,
+      "floorBand": [
+        836,
+        944
+      ],
+      "art": {
+        "x": [
+          -520,
+          2480
+        ],
+        "y": [
+          -200,
+          1290
+        ]
+      },
+      "camera": {
+        "x": [
+          -240,
+          240
+        ],
+        "y": [
+          -60,
+          60
+        ],
+        "zoom": [
+          1,
+          1.3
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "parallax": 0.3,
+          "removable": false,
+          "desc": "sunset sky, sun, drifting clouds, two bands of distant skyline (opaque base)",
+          "file": "public/kit/environments/courtyard.background.layered.svg"
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "teaching area: garden wall, tree, lamp, verge and the level path (action plane)",
+          "file": "public/kit/environments/courtyard.midground.layered.svg"
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "hanging branch (top-left) and railing (bottom-right) that pass in front of characters",
+          "file": "public/kit/environments/courtyard.foreground.layered.svg"
+        }
+      ],
+      "zones": {
+        "presentation": {
+          "x0": 360,
+          "x1": 1400,
+          "y": 880
+        },
+        "boardWall": {
+          "x": 1020,
+          "y": 250,
+          "w": 520,
+          "h": 380
+        }
+      },
+      "slots": {
+        "workbench": {
+          "x": 780,
+          "y": 884
+        },
+        "display_board": {
+          "x": 1290,
+          "y": 866
+        },
+        "storage_box": {
+          "x": 330,
+          "y": 922
+        },
+        "lead": {
+          "x": 640,
+          "y": 880
+        },
+        "support": {
+          "x": 950,
+          "y": 880
+        }
+      }
+    },
+    "investor_home": {
+      "id": "investor_home",
+      "label": "Casa do investidor",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "aportes",
+        "orçamento",
+        "reserva de emergência"
+      ],
+      "light": "warm morning",
+      "dominant": "#FBA75C",
+      "cameraUse": "Travada para a mesa e os documentos",
+      "source": "src/kit/invest_environments.js#investor_home",
+      "still": "public/kit/environments/investor_home.still.png",
+      "thumbnail": "public/kit/environments/investor_home.thumb.png",
+      "layeredSvg": "public/kit/environments/investor_home.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.3,
+          "removable": false,
+          "desc": "morning sky, sun and distant rooftops seen through the window (opaque base)",
+          "depth": 0.3,
+          "file": "public/kit/environments/investor_home.background.layered.svg",
+          "png": "public/kit/environments/investor_home.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "room",
+          "stage": "background",
+          "parallax": 0.8,
+          "removable": false,
+          "desc": "back wall with the window cut-out, curtain, tiled kitchenette, calendar, shelf",
+          "depth": 0.8,
+          "file": "public/kit/environments/investor_home.room.layered.svg",
+          "png": "public/kit/environments/investor_home.room.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor, rug and the table with notebook + bookmark, bill envelope, laptop (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/investor_home.midground.layered.svg",
+          "png": "public/kit/environments/investor_home.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "chair back and the lip of the near wooden table with a mug (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/investor_home.foreground.layered.svg",
+          "png": "public/kit/environments/investor_home.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 880,
+      "floorBand": [
+        840,
+        950
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1480,
+        "y": 880,
+        "facing": -22
+      },
+      "overlaySafe": {
+        "x": 1390,
+        "y": 96,
+        "w": 470,
+        "h": 370
+      },
+      "surfaces": {
+        "laptop_screen": {
+          "layer": "midground",
+          "x": 586,
+          "y": 534,
+          "w": 268,
+          "h": 176,
+          "desc": "tela do notebook (limpa)"
+        },
+        "wall_calendar": {
+          "layer": "room",
+          "x": 1242,
+          "y": 270,
+          "w": 100,
+          "h": 96,
+          "desc": "folha do calendário de parede (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -110,
+            110
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": 90
+            },
+            {
+              "t": 2.6,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.6,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 1280,
+          "x1": 1680,
+          "y": 880
+        },
+        "boardWall": {
+          "x": 1390,
+          "y": 96,
+          "w": 470,
+          "h": 370
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1480,
+          "y": 880
+        },
+        "support": {
+          "x": 1230,
+          "y": 880
+        },
+        "workbench": {
+          "x": 1220,
+          "y": 884
+        },
+        "display_board": {
+          "x": 1625,
+          "y": 866
+        },
+        "storage_box": {
+          "x": 1720,
+          "y": 920
+        }
+      }
+    },
+    "market_room": {
+      "id": "market_room",
+      "label": "Sala de mercado e tesouraria",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "renda fixa",
+        "juros",
+        "títulos",
+        "ações"
+      ],
+      "light": "cool blue + warm desk lamp",
+      "dominant": "#141F73",
+      "cameraUse": "Travada para telas e comparações de taxas",
+      "source": "src/kit/invest_environments.js#market_room",
+      "still": "public/kit/environments/market_room.still.png",
+      "thumbnail": "public/kit/environments/market_room.thumb.png",
+      "layeredSvg": "public/kit/environments/market_room.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.25,
+          "removable": false,
+          "desc": "dusk sky and distant city seen through the glass (opaque base)",
+          "depth": 0.25,
+          "file": "public/kit/environments/market_room.background.layered.svg",
+          "png": "public/kit/environments/market_room.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "room",
+          "stage": "background",
+          "parallax": 0.7,
+          "removable": false,
+          "desc": "glass partition with mullions, ceiling baffles, sill, far workstations",
+          "depth": 0.7,
+          "file": "public/kit/environments/market_room.room.layered.svg",
+          "png": "public/kit/environments/market_room.room.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor, diagonal analyst desk with warm lamp, the unobstructed display on its stand (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/market_room.midground.layered.svg",
+          "png": "public/kit/environments/market_room.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "near desk edge with cropped keyboard and a monitor edge (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/market_room.foreground.layered.svg",
+          "png": "public/kit/environments/market_room.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 890,
+      "floorBand": [
+        850,
+        960
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1035,
+        "y": 890,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 90,
+        "y": 150,
+        "w": 700,
+        "h": 300
+      },
+      "surfaces": {
+        "main_display": {
+          "layer": "midground",
+          "x": 1174,
+          "y": 262,
+          "w": 492,
+          "h": 292,
+          "desc": "tela principal (limpa): comparação de títulos / preço da ação"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -120,
+            120
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -100
+            },
+            {
+              "t": 2.6,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.6,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 835,
+          "x1": 1235,
+          "y": 890
+        },
+        "boardWall": {
+          "x": 90,
+          "y": 150,
+          "w": 700,
+          "h": 300
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1035,
+          "y": 890
+        },
+        "support": {
+          "x": 1290,
+          "y": 890
+        },
+        "workbench": {
+          "x": 775,
+          "y": 894
+        },
+        "display_board": {
+          "x": 440,
+          "y": 876
+        },
+        "storage_box": {
+          "x": 1275,
+          "y": 930
+        }
+      }
+    },
+    "neighborhood_grocery": {
+      "id": "neighborhood_grocery",
+      "label": "Supermercado de bairro",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "inflação",
+        "preços",
+        "poder de compra",
+        "retorno real"
+      ],
+      "light": "fresh daylight",
+      "dominant": "#1FA892",
+      "cameraUse": "Revelação curta do corredor, depois travar na prateleira",
+      "source": "src/kit/invest_environments.js#neighborhood_grocery",
+      "still": "public/kit/environments/neighborhood_grocery.still.png",
+      "thumbnail": "public/kit/environments/neighborhood_grocery.thumb.png",
+      "layeredSvg": "public/kit/environments/neighborhood_grocery.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.5,
+          "removable": false,
+          "desc": "back of the store beyond the aisle: storefront window, far checkout, pendant lamps (opaque base)",
+          "depth": 0.5,
+          "file": "public/kit/environments/neighborhood_grocery.background.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "tiled floor in perspective and the shelf with unbranded staples, rails, brackets and 2 price-label holders (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/neighborhood_grocery.midground.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "near produce crate with a visible rim (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/neighborhood_grocery.foreground.layered.svg",
+          "png": "public/kit/environments/neighborhood_grocery.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 892,
+      "floorBand": [
+        852,
+        962
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 500,
+        "y": 892,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 70,
+        "y": 70,
+        "w": 560,
+        "h": 250
+      },
+      "surfaces": {
+        "price_label_a": {
+          "layer": "midground",
+          "x": 824,
+          "y": 478,
+          "w": 176,
+          "h": 58,
+          "desc": "porta-etiqueta de preço A (arroz) — em branco"
+        },
+        "price_label_b": {
+          "layer": "midground",
+          "x": 1204,
+          "y": 478,
+          "w": 176,
+          "h": 58,
+          "desc": "porta-etiqueta de preço B (feijão) — em branco"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": 150
+            },
+            {
+              "t": 2.4,
+              "x": 0
+            }
+          ],
+          "settlesAt": 2.4,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 300,
+          "x1": 700,
+          "y": 892
+        },
+        "boardWall": {
+          "x": 70,
+          "y": 70,
+          "w": 560,
+          "h": 250
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 500,
+          "y": 892
+        },
+        "support": {
+          "x": 750,
+          "y": 892
+        },
+        "workbench": {
+          "x": 760,
+          "y": 896
+        },
+        "display_board": {
+          "x": 350,
+          "y": 878
+        },
+        "storage_box": {
+          "x": 260,
+          "y": 932
+        }
+      }
+    },
+    "property_block": {
+      "id": "property_block",
+      "label": "Quarteirão imobiliário",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "aluguéis",
+        "vacância",
+        "fundos imobiliários"
+      ],
+      "light": "clear day",
+      "dominant": "#7FB8F7",
+      "cameraUse": "Revelação lateral suave ao longo das fachadas",
+      "source": "src/kit/invest_environments.js#property_block",
+      "still": "public/kit/environments/property_block.still.png",
+      "thumbnail": "public/kit/environments/property_block.thumb.png",
+      "layeredSvg": "public/kit/environments/property_block.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.15,
+          "removable": false,
+          "desc": "clear sky, sun, clouds, hazy distant blocks (opaque base)",
+          "depth": 0.15,
+          "file": "public/kit/environments/property_block.background.layered.svg",
+          "png": "public/kit/environments/property_block.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "skyline",
+          "stage": "background",
+          "parallax": 0.5,
+          "removable": false,
+          "desc": "roof terraces, water tanks and a more distant apartment block",
+          "depth": 0.5,
+          "file": "public/kit/environments/property_block.skyline.layered.svg",
+          "png": "public/kit/environments/property_block.skyline.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "façades: open shop with awning, shuttered unit with blank sign, two apartment entrances, flats; sidewalk and street (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/property_block.midground.layered.svg",
+          "png": "public/kit/environments/property_block.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "tree trunk with leaves and the edge of a bus shelter on the near sidewalk (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/property_block.foreground.layered.svg",
+          "png": "public/kit/environments/property_block.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 884,
+      "floorBand": [
+        844,
+        954
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 735,
+        "y": 884,
+        "facing": 0
+      },
+      "overlaySafe": {
+        "x": 240,
+        "y": 50,
+        "w": 1000,
+        "h": 250
+      },
+      "surfaces": {
+        "shop_sign": {
+          "layer": "midground",
+          "x": 226,
+          "y": 512,
+          "w": 400,
+          "h": 48,
+          "desc": "letreiro da loja aberta (em branco)"
+        },
+        "vacant_sign": {
+          "layer": "midground",
+          "x": 850,
+          "y": 508,
+          "w": 420,
+          "h": 52,
+          "desc": "área de letreiro editável da unidade fechada (em branco)"
+        },
+        "shutter_notice": {
+          "layer": "midground",
+          "x": 990,
+          "y": 640,
+          "w": 140,
+          "h": 90,
+          "desc": "placa na porta de enrolar (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -150
+            },
+            {
+              "t": 3.2,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3.2,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 535,
+          "x1": 935,
+          "y": 884
+        },
+        "boardWall": {
+          "x": 240,
+          "y": 50,
+          "w": 1000,
+          "h": 250
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 735,
+          "y": 884
+        },
+        "support": {
+          "x": 985,
+          "y": 884
+        },
+        "workbench": {
+          "x": 995,
+          "y": 888
+        },
+        "display_board": {
+          "x": 740,
+          "y": 870
+        },
+        "storage_box": {
+          "x": 495,
+          "y": 924
+        }
+      }
+    },
+    "factory_floor": {
+      "id": "factory_floor",
+      "label": "Fábrica em operação",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "ações",
+        "custos",
+        "lucros",
+        "dividendos",
+        "reinvestimento"
+      ],
+      "light": "cool metal + warm task lights",
+      "dominant": "#3A2C8C",
+      "cameraUse": "Revelação lateral breve ao longo da produção, depois manter",
+      "source": "src/kit/invest_environments.js#factory_floor",
+      "still": "public/kit/environments/factory_floor.still.png",
+      "thumbnail": "public/kit/environments/factory_floor.thumb.png",
+      "layeredSvg": "public/kit/environments/factory_floor.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.6,
+          "removable": false,
+          "desc": "back wall, steel trusses, high windows, receiving door, open loading door at dispatch (opaque base)",
+          "depth": 0.6,
+          "file": "public/kit/environments/factory_floor.background.layered.svg",
+          "png": "public/kit/environments/factory_floor.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "floor with route markings: receiving pallets → press station → conveyor → packing robot → packaged goods at dispatch (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/factory_floor.midground.layered.svg",
+          "png": "public/kit/environments/factory_floor.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.3,
+          "removable": true,
+          "desc": "visitor walkway deck and a short safety rail on the near edge (passes in front of characters)",
+          "depth": 1.3,
+          "file": "public/kit/environments/factory_floor.foreground.layered.svg",
+          "png": "public/kit/environments/factory_floor.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 934,
+      "floorBand": [
+        894,
+        1004
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 1010,
+        "y": 934,
+        "facing": 0
+      },
+      "overlaySafe": {
+        "x": 880,
+        "y": 340,
+        "w": 300,
+        "h": 190
+      },
+      "surfaces": {
+        "station_panel_1": {
+          "layer": "midground",
+          "x": 498,
+          "y": 474,
+          "w": 84,
+          "h": 60,
+          "desc": "painel da estação 1 (em branco)"
+        },
+        "station_panel_2": {
+          "layer": "midground",
+          "x": 1396,
+          "y": 566,
+          "w": 96,
+          "h": 64,
+          "desc": "painel da estação 2 (em branco)"
+        },
+        "production_board": {
+          "layer": "background",
+          "x": 910,
+          "y": 366,
+          "w": 240,
+          "h": 140,
+          "desc": "quadro de produção na parede (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -150
+            },
+            {
+              "t": 3,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 810,
+          "x1": 1210,
+          "y": 934
+        },
+        "boardWall": {
+          "x": 880,
+          "y": 340,
+          "w": 300,
+          "h": 190
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 1010,
+          "y": 934
+        },
+        "support": {
+          "x": 760,
+          "y": 934
+        },
+        "workbench": {
+          "x": 750,
+          "y": 938
+        },
+        "display_board": {
+          "x": 1030,
+          "y": 920
+        },
+        "storage_box": {
+          "x": 1250,
+          "y": 974
+        }
+      }
+    },
+    "cargo_port": {
+      "id": "cargo_port",
+      "label": "Porto de cargas",
+      "category": "Cenários › Investimentos",
+      "tags": [
+        "câmbio",
+        "exportadoras",
+        "comércio exterior"
+      ],
+      "light": "hazy golden hour",
+      "dominant": "#FF8A45",
+      "cameraUse": "Revelação suave do cais em direção ao navio",
+      "source": "src/kit/invest_environments.js#cargo_port",
+      "still": "public/kit/environments/cargo_port.still.png",
+      "thumbnail": "public/kit/environments/cargo_port.thumb.png",
+      "layeredSvg": "public/kit/environments/cargo_port.layered.svg",
+      "origin": {
+        "note": "all layers share the scene origin: (0,0) = top-left of the 1920×1080 frame",
+        "frame": [
+          1920,
+          1080
+        ],
+        "layerOffset": [
+          -420,
+          -140
+        ],
+        "layerSize": [
+          2760,
+          1360
+        ]
+      },
+      "layers": [
+        {
+          "order": 0,
+          "id": "background",
+          "stage": "background",
+          "parallax": 0.12,
+          "removable": false,
+          "desc": "sky, low sun, cloud bands, far hills (opaque base)",
+          "depth": 0.12,
+          "file": "public/kit/environments/cargo_port.background.layered.svg",
+          "png": "public/kit/environments/cargo_port.background.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 1,
+          "id": "horizon",
+          "stage": "background",
+          "parallax": 0.4,
+          "removable": false,
+          "desc": "hazy horizon water, sun reflection, distant cranes, far ship, breakwater light",
+          "depth": 0.4,
+          "file": "public/kit/environments/cargo_port.horizon.layered.svg",
+          "png": "public/kit/environments/cargo_port.horizon.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 2,
+          "id": "midground",
+          "stage": "midground",
+          "parallax": 1,
+          "removable": false,
+          "desc": "moored ship with containers, waterline, gantry crane, container stacks, working quay (action plane)",
+          "depth": 1,
+          "file": "public/kit/environments/cargo_port.midground.layered.svg",
+          "png": "public/kit/environments/cargo_port.midground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        },
+        {
+          "order": 3,
+          "id": "foreground",
+          "stage": "foreground",
+          "parallax": 1.35,
+          "removable": true,
+          "desc": "quay bollard with mooring rope and a coil of rope (passes in front of characters)",
+          "depth": 1.35,
+          "file": "public/kit/environments/cargo_port.foreground.layered.svg",
+          "png": "public/kit/environments/cargo_port.foreground.png",
+          "offset": [
+            -420,
+            -140
+          ]
+        }
+      ],
+      "groundY": 890,
+      "floorBand": [
+        850,
+        960
+      ],
+      "art": {
+        "x": [
+          -420,
+          2340
+        ],
+        "y": [
+          -140,
+          1220
+        ]
+      },
+      "presenter": {
+        "x": 520,
+        "y": 890,
+        "facing": 24
+      },
+      "overlaySafe": {
+        "x": 80,
+        "y": 60,
+        "w": 780,
+        "h": 330
+      },
+      "surfaces": {
+        "container_panel": {
+          "layer": "midground",
+          "x": 1652,
+          "y": 716,
+          "w": 150,
+          "h": 56,
+          "desc": "lateral de contêiner claro no cais (em branco)"
+        },
+        "quay_sign": {
+          "layer": "midground",
+          "x": 1014,
+          "y": 706,
+          "w": 132,
+          "h": 72,
+          "desc": "placa do cais (em branco)"
+        }
+      },
+      "camera": {
+        "default": "locked",
+        "locked": {
+          "x": 0,
+          "y": 0,
+          "zoom": 1
+        },
+        "limits": {
+          "x": [
+            -150,
+            150
+          ],
+          "y": [
+            -20,
+            20
+          ],
+          "zoom": [
+            1,
+            1.08
+          ]
+        },
+        "parallax": {
+          "keys": [
+            {
+              "t": 0,
+              "x": -140
+            },
+            {
+              "t": 3.4,
+              "x": 0
+            }
+          ],
+          "settlesAt": 3.4,
+          "easing": "easeInOut (cubic) between keys",
+          "note": "screen shift per layer = camera.x × parallax × zoom"
+        }
+      },
+      "zones": {
+        "presentation": {
+          "x0": 320,
+          "x1": 720,
+          "y": 890
+        },
+        "boardWall": {
+          "x": 80,
+          "y": 60,
+          "w": 780,
+          "h": 330
+        }
+      },
+      "slots": {
+        "lead": {
+          "x": 520,
+          "y": 890
+        },
+        "support": {
+          "x": 770,
+          "y": 890
+        },
+        "workbench": {
+          "x": 780,
+          "y": 894
+        },
+        "display_board": {
+          "x": 470,
+          "y": 876
+        },
+        "storage_box": {
+          "x": 280,
+          "y": 930
+        }
+      }
+    }
+  },
+  "catalog": {
+    "Cenários › Investimentos": [
+      "investor_home",
+      "market_room",
+      "neighborhood_grocery",
+      "property_block",
+      "factory_floor",
+      "cargo_port"
+    ],
+    "Animações reutilizáveis": [
+      "look_at_target",
+      "pick_up_and_show",
+      "detail_to_scene",
+      "follow_path",
+      "shape_morph",
+      "ambient_breeze"
+    ]
+  },
+  "motions": {
+    "look_at_target": {
+      "id": "look_at_target",
+      "label": "Olhar que acompanha um alvo",
+      "category": "Animações reutilizáveis",
+      "filter": "Personagens",
+      "mode": "hold",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2.5900000000000003,
+        "defaultFrames": 155,
+        "events": [
+          {
+            "t": 0,
+            "name": "eyes_lead"
+          },
+          {
+            "t": 0.14,
+            "name": "head_follows"
+          },
+          {
+            "t": 2,
+            "name": "release"
+          },
+          {
+            "t": 2.5900000000000003,
+            "name": "neutral"
+          }
+        ]
+      },
+      "targets": [
+        "character: pico | plum (composes with any of the 8 actions; blink clock untouched)"
+      ],
+      "parameters": [
+        {
+          "key": "actor",
+          "type": "item",
+          "default": null,
+          "doc": "actor (character item id)"
+        },
+        {
+          "key": "target",
+          "type": "ref",
+          "default": null,
+          "doc": "target: character id | moving item id | { item, anchor } | { x, y } scene px"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 2,
+          "unit": "s",
+          "min": 0.2,
+          "max": 30,
+          "doc": "track / hold (s)"
+        },
+        {
+          "key": "release",
+          "type": "select",
+          "default": "neutral",
+          "options": [
+            "neutral",
+            "away",
+            "hold"
+          ],
+          "doc": "after the hold: return to neutral, turn away, or keep looking"
+        },
+        {
+          "key": "away",
+          "type": "ref",
+          "default": null,
+          "doc": "where \"away\" looks (default: opposite side, head height)"
+        },
+        {
+          "key": "awayHold",
+          "type": "number",
+          "default": 0.6,
+          "unit": "s",
+          "min": 0,
+          "max": 5,
+          "doc": "time spent looking away (s)"
+        },
+        {
+          "key": "headLag",
+          "type": "number",
+          "default": 0.14,
+          "unit": "s",
+          "min": 0,
+          "max": 0.5,
+          "doc": "head delay behind the eyes (s)"
+        },
+        {
+          "key": "head",
+          "type": "number",
+          "default": 1,
+          "min": 0,
+          "max": 1,
+          "doc": "head share (0 = eyes only)"
+        },
+        {
+          "key": "neck",
+          "type": "number",
+          "default": 30,
+          "unit": "deg",
+          "min": 0,
+          "max": 45,
+          "doc": "max head yaw away from the body (rig range ±45°)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "look_at_target",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#look_at_target",
+      "reference": "https://en.esotericsoftware.com/spine-examples-owl",
+      "preview": "review/motions/look_at_target.preview.mp4",
+      "thumbnail": "public/kit/motions/look_at_target.thumb.png",
+      "examples": [
+        "examples/motions/look_at_target.json",
+        "examples/motions/look_at_target.rebind.json"
+      ]
+    },
+    "pick_up_and_show": {
+      "id": "pick_up_and_show",
+      "label": "Pegar e mostrar um objeto",
+      "category": "Animações reutilizáveis",
+      "filter": "Personagens",
+      "mode": "hold",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2.2333333333333334,
+        "defaultFrames": 134,
+        "events": [
+          {
+            "t": 0,
+            "name": "reach_start"
+          },
+          {
+            "t": 0.43333333333333335,
+            "name": "contact"
+          },
+          {
+            "t": 0.5333333333333333,
+            "name": "lift"
+          },
+          {
+            "t": 1.0333333333333332,
+            "name": "show"
+          },
+          {
+            "t": 2.2333333333333334,
+            "name": "hold_end"
+          }
+        ]
+      },
+      "targets": [
+        "character: pico | plum",
+        "prop with a grip: magnifier, storage_box (scale ≤ 0.45) or any prop / shape with inputs.grip"
+      ],
+      "parameters": [
+        {
+          "key": "actor",
+          "type": "item",
+          "default": null,
+          "doc": "actor (character item id)"
+        },
+        {
+          "key": "prop",
+          "type": "item",
+          "default": null,
+          "doc": "prop (item id), bound at its grip on the contact frame"
+        },
+        {
+          "key": "grip",
+          "type": "ref",
+          "default": null,
+          "doc": "grip: prop anchor name | { x, y } prop-local (default: GRIPS[prop])"
+        },
+        {
+          "key": "align",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "wing",
+            "upright"
+          ],
+          "doc": "grip alignment: follow the wing or stay upright (or a number: fixed deg)"
+        },
+        {
+          "key": "alignOffset",
+          "type": "number",
+          "default": 0,
+          "unit": "deg",
+          "min": -180,
+          "max": 180,
+          "doc": "extra rotation of the held prop"
+        },
+        {
+          "key": "layer",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "grasp",
+            "carry"
+          ],
+          "doc": "layering: grasp = wing tip over the prop, carry = prop over the wing"
+        },
+        {
+          "key": "wing",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "L",
+            "R"
+          ],
+          "doc": "wing"
+        },
+        {
+          "key": "enter",
+          "type": "select",
+          "default": "reach",
+          "options": [
+            "reach",
+            "held"
+          ],
+          "doc": "reach for it, or start already holding (prop kept from the previous shot)"
+        },
+        {
+          "key": "hold",
+          "type": "number",
+          "default": 1.2,
+          "unit": "s",
+          "min": 0,
+          "max": 20,
+          "doc": "show beat (s)"
+        },
+        {
+          "key": "then",
+          "type": "select",
+          "default": "keep",
+          "options": [
+            "keep",
+            "place"
+          ],
+          "doc": "afterwards: keep holding, or place and release"
+        },
+        {
+          "key": "placeAt",
+          "type": "ref",
+          "default": null,
+          "doc": "release position { x, y, rot } of the grip (default: where it was picked up)"
+        },
+        {
+          "key": "show",
+          "type": "ref",
+          "default": {
+            "e": 132,
+            "a": 38
+          },
+          "doc": "show pose of the wing { e: elevation from hanging, a: azimuth toward the viewer } (deg) — raise e for short wings"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "pick_up_and_show",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#pick_up_and_show",
+      "reference": "https://pt.esotericsoftware.com/blog/Holding-Items-Spine-Tips-10",
+      "preview": "review/motions/pick_up_and_show.preview.mp4",
+      "thumbnail": "public/kit/motions/pick_up_and_show.thumb.png",
+      "examples": [
+        "examples/motions/pick_up_and_show.json",
+        "examples/motions/pick_up_and_show.rebind.json"
+      ]
+    },
+    "detail_to_scene": {
+      "id": "detail_to_scene",
+      "label": "Um detalhe vira a próxima cena",
+      "category": "Animações reutilizáveis",
+      "filter": "Transições",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 1.1,
+        "defaultFrames": 66,
+        "events": [
+          {
+            "t": 0,
+            "name": "handoff"
+          },
+          {
+            "t": 1.1,
+            "name": "settled"
+          }
+        ]
+      },
+      "targets": [
+        "source detail in this shot → matching content of the shot in \"next\" (with or without characters)"
+      ],
+      "parameters": [
+        {
+          "key": "source",
+          "type": "ref",
+          "default": null,
+          "doc": "source detail: { surface } | { item, anchor | rect } | { rect: { x, y, w, h } } (scene px)"
+        },
+        {
+          "key": "destination",
+          "type": "ref",
+          "default": "frame",
+          "doc": "matching content in the NEXT shot: same forms, or \"frame\""
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 1.1,
+          "unit": "s",
+          "min": 0.2,
+          "max": 4,
+          "doc": "expansion (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "radius",
+          "type": "number",
+          "default": 10,
+          "unit": "px",
+          "min": 0,
+          "max": 80,
+          "doc": "corner radius of the detail"
+        },
+        {
+          "key": "thumbnail",
+          "type": "select",
+          "default": true,
+          "options": [
+            true,
+            false
+          ],
+          "doc": "show the destination content on the source detail before the handoff (guarantees the match)"
+        },
+        {
+          "key": "backdrop",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "hold",
+            "fade"
+          ],
+          "doc": "source shot behind the detail: hold, or fade (transparent destinations)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "detail_to_scene",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#detail_to_scene",
+      "reference": "https://simple-vt-demos.jakearchibald.com/6-expanding-image/",
+      "preview": "review/motions/detail_to_scene.preview.mp4",
+      "thumbnail": "public/kit/motions/detail_to_scene.thumb.png",
+      "examples": [
+        "examples/motions/detail_to_scene.json",
+        "examples/motions/detail_to_scene.rebind.json"
+      ]
+    },
+    "follow_path": {
+      "id": "follow_path",
+      "label": "Percorrer um caminho desenhado",
+      "category": "Animações reutilizáveis",
+      "filter": "Movimento",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 2,
+        "defaultFrames": 120,
+        "events": [
+          {
+            "t": 0,
+            "name": "depart"
+          },
+          {
+            "t": 2,
+            "name": "arrive"
+          }
+        ]
+      },
+      "targets": [
+        "prop",
+        "shape",
+        "character (root position; orient ignored)"
+      ],
+      "parameters": [
+        {
+          "key": "target",
+          "type": "item",
+          "default": null,
+          "doc": "layer to move (item id)"
+        },
+        {
+          "key": "path",
+          "type": "path",
+          "default": null,
+          "doc": "path: name in the shot's \"paths\" | [{x,y},…] | { points, smooth: false } | { d: \"M…\" }"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 2,
+          "unit": "s",
+          "min": 0.1,
+          "max": 30,
+          "doc": "duration (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "orient",
+          "type": "select",
+          "default": false,
+          "options": [
+            false,
+            true
+          ],
+          "doc": "turn to face the direction of travel"
+        },
+        {
+          "key": "orientOffset",
+          "type": "number",
+          "default": 0,
+          "unit": "deg",
+          "min": -180,
+          "max": 180,
+          "doc": "rotation added to the travel direction"
+        },
+        {
+          "key": "anchor",
+          "type": "ref",
+          "default": null,
+          "doc": "point of the layer that rides the path: prop anchor name | { x, y } local (default: its origin)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "follow_path",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#follow_path",
+      "reference": "https://animejs.com/documentation/svg/createmotionpath/",
+      "preview": "review/motions/follow_path.preview.mp4",
+      "thumbnail": "public/kit/motions/follow_path.thumb.png",
+      "examples": [
+        "examples/motions/follow_path.json",
+        "examples/motions/follow_path.rebind.json"
+      ]
+    },
+    "shape_morph": {
+      "id": "shape_morph",
+      "label": "Uma forma se transforma em outra",
+      "category": "Animações reutilizáveis",
+      "filter": "Transformações",
+      "mode": "one-shot",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 1.2,
+        "defaultFrames": 72,
+        "events": [
+          {
+            "t": 0,
+            "name": "morph_start"
+          },
+          {
+            "t": 0.6,
+            "name": "halfway"
+          },
+          {
+            "t": 1.2,
+            "name": "destination_reached"
+          }
+        ]
+      },
+      "targets": [
+        "shape item (kind: \"shape\")"
+      ],
+      "parameters": [
+        {
+          "key": "target",
+          "type": "item",
+          "default": null,
+          "doc": "shape item that morphs (its pivot stays put)"
+        },
+        {
+          "key": "from",
+          "type": "shape",
+          "default": "paper_sheet",
+          "doc": "source silhouette: SHAPES id | { d, fill, details }"
+        },
+        {
+          "key": "to",
+          "type": "shape",
+          "default": "envelope",
+          "doc": "destination silhouette"
+        },
+        {
+          "key": "duration",
+          "type": "number",
+          "default": 1.2,
+          "unit": "s",
+          "min": 0.1,
+          "max": 10,
+          "doc": "duration (s)"
+        },
+        {
+          "key": "easing",
+          "type": "select",
+          "default": "easeInOut",
+          "options": [
+            "linear",
+            "easeInOut",
+            "easeIn",
+            "easeOut",
+            "smooth",
+            "smoother"
+          ],
+          "doc": "easing"
+        },
+        {
+          "key": "correspondence",
+          "type": "select",
+          "default": "auto",
+          "options": [
+            "auto",
+            "start"
+          ],
+          "doc": "contour correspondence: best alignment, or each path's own start point"
+        },
+        {
+          "key": "bounce",
+          "type": "number",
+          "default": 0.05,
+          "min": 0,
+          "max": 0.15,
+          "doc": "anticipation / overshoot of the scale (0 = none)"
+        }
+      ],
+      "accepts": "Closed vector contours: a SHAPES id or SVG path data using M L H V C S Q T Z (absolute / relative). Both silhouettes need the same number of closed contours (matched in drawing order). Arcs (A) and open contours are rejected with a message (validateMorph / validateShot).",
+      "item": {
+        "kind": "motion",
+        "motion": "shape_morph",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#shape_morph",
+      "reference": "https://examples.motion.dev/js/svg-path-morphing",
+      "preview": "review/motions/shape_morph.preview.mp4",
+      "thumbnail": "public/kit/motions/shape_morph.thumb.png",
+      "examples": [
+        "examples/motions/shape_morph.json",
+        "examples/motions/shape_morph.rebind.json"
+      ]
+    },
+    "ambient_breeze": {
+      "id": "ambient_breeze",
+      "label": "Brisa contínua no cenário",
+      "category": "Animações reutilizáveis",
+      "filter": "Ambiente",
+      "mode": "loop",
+      "timing": {
+        "units": "seconds on the shot clock; 60 FPS; item fields: start (s), speed (×), inputs",
+        "defaultDuration": 4,
+        "defaultFrames": 240,
+        "events": [
+          {
+            "t": 0,
+            "name": "cycle_start"
+          },
+          {
+            "t": 4,
+            "name": "loop"
+          }
+        ]
+      },
+      "targets": [
+        "environment parts by name (leaves, curtain, awning…)",
+        "shape / prop items (flag, banner…)"
+      ],
+      "parameters": [
+        {
+          "key": "layers",
+          "type": "layers",
+          "default": [],
+          "doc": "flexible layers: [{ part (name, or prefix*) | item, layer?, anchor: top|bottom|left|right (stem / rail / pole side), rigid? (0…1 share next to the anchor that stays still), strength? (×), phase? (0…1), cycles? (whole sways per cycle), lag? (rad, wave travelling to the free end), each? (bend every fill on its own) }]"
+        },
+        {
+          "key": "strength",
+          "type": "number",
+          "default": 12,
+          "unit": "px",
+          "min": 0,
+          "max": 60,
+          "doc": "sway of the free end (px)"
+        },
+        {
+          "key": "cycle",
+          "type": "number",
+          "default": 4,
+          "unit": "s",
+          "min": 1,
+          "max": 20,
+          "doc": "cycle duration (s) — the loop length"
+        },
+        {
+          "key": "phase",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 1,
+          "doc": "phase offset (0…1 of a cycle)"
+        }
+      ],
+      "item": {
+        "kind": "motion",
+        "motion": "ambient_breeze",
+        "start": 0,
+        "inputs": "…"
+      },
+      "source": "src/kit/motions.js#ambient_breeze",
+      "reference": "https://esotericsoftware.com/spine-examples-windmill",
+      "preview": "review/motions/ambient_breeze.preview.mp4",
+      "thumbnail": "public/kit/motions/ambient_breeze.thumb.png",
+      "examples": [
+        "examples/motions/ambient_breeze.json",
+        "examples/motions/ambient_breeze.rebind.json"
+      ]
+    }
+  },
+  "cameraModes": {
+    "locked": "default for every scene: camera at the reference pose (0, 0, zoom 1), zero movement",
+    "parallax": "optional per shot: revealCamera(id, t, strength) — one eased path that ends at the reference pose; strength 0 = locked"
+  },
+  "props": {
+    "workbench": {
+      "id": "workbench",
+      "name": "Demonstration table",
+      "source": "src/kit/props.js#workbench",
+      "files": [
+        "public/kit/props/workbench.layered.svg",
+        "public/kit/props/workbench.png"
+      ],
+      "bounds": {
+        "x": [
+          -292,
+          292
+        ],
+        "y": [
+          -126,
+          12
+        ]
+      },
+      "parts": [
+        "legs",
+        "panel",
+        "top",
+        "[slot:surface]"
+      ],
+      "anchors": {
+        "floor": {
+          "x": 0,
+          "y": 0,
+          "doc": "placement origin: centre of the feet on the ground line"
+        },
+        "surface": {
+          "x0": -250,
+          "x1": 250,
+          "y": -114,
+          "doc": "usable tabletop span; an item anchored here rests ON the top face"
+        },
+        "occlusionTop": {
+          "y": -124,
+          "doc": "a character standing behind is visible above this line; the panel covers the lower body"
+        }
+      },
+      "states": {},
+      "presets": {}
+    },
+    "display_board": {
+      "id": "display_board",
+      "name": "Presentation board",
+      "source": "src/kit/props.js#display_board",
+      "files": [
+        "public/kit/props/display_board.layered.svg",
+        "public/kit/props/display_board.png"
+      ],
+      "bounds": {
+        "x": [
+          -236,
+          236
+        ],
+        "y": [
+          -474,
+          10
+        ]
+      },
+      "parts": [
+        "stand",
+        "frame",
+        "surface",
+        "[slot:content]"
+      ],
+      "anchors": {
+        "floor": {
+          "x": 0,
+          "y": 0,
+          "doc": "placement origin between the stand feet"
+        },
+        "content": {
+          "x": -192,
+          "y": -432,
+          "w": 384,
+          "h": 234,
+          "doc": "content rectangle (prop-local). Content items use content coords 0..384 × 0..234 and inherit the board matrix"
+        },
+        "center": {
+          "x": 0,
+          "y": -315,
+          "doc": "centre of the writing surface (handy focus_ring target)"
+        }
+      },
+      "states": {},
+      "presets": {}
+    },
+    "storage_box": {
+      "id": "storage_box",
+      "name": "Openable storage box",
+      "source": "src/kit/props.js#storage_box",
+      "files": [
+        "public/kit/props/storage_box.layered.svg",
+        "public/kit/props/storage_box.png"
+      ],
+      "bounds": {
+        "x": [
+          -136,
+          136
+        ],
+        "y": [
+          -132,
+          10
+        ]
+      },
+      "parts": [
+        "back",
+        "[slot:interior]",
+        "front",
+        "lid"
+      ],
+      "anchors": {
+        "floor": {
+          "x": 0,
+          "y": 0,
+          "doc": "placement origin: centre of the base"
+        },
+        "lidPivot": {
+          "x": -126,
+          "y": -80,
+          "doc": "hinge the lid rotates around (screen plane); angle = -105° × open"
+        },
+        "interior": {
+          "x": 0,
+          "y": -24,
+          "doc": "interior placement point; contained items draw between back and front rim"
+        },
+        "rimTop": {
+          "y": -86,
+          "doc": "top of the front rim: contained art below this line is hidden"
+        }
+      },
+      "states": {
+        "open": {
+          "min": 0,
+          "max": 1,
+          "default": 0,
+          "doc": "0 = closed, 1 = open (values up to 1.08 are accepted for overshoot)"
+        }
+      },
+      "presets": {}
+    },
+    "magnifier": {
+      "id": "magnifier",
+      "name": "Handheld magnifying glass",
+      "source": "src/kit/props.js#magnifier",
+      "files": [
+        "public/kit/props/magnifier.layered.svg",
+        "public/kit/props/magnifier.png"
+      ],
+      "bounds": {
+        "x": [
+          -48,
+          48
+        ],
+        "y": [
+          -148,
+          50
+        ]
+      },
+      "parts": [
+        "handle",
+        "frame",
+        "lens"
+      ],
+      "anchors": {
+        "grip": {
+          "x": 0,
+          "y": 0,
+          "doc": "placement origin on the handle: attach to a wing control (wingTipL/R) or position on the bench"
+        },
+        "lens": {
+          "x": 0,
+          "y": -100,
+          "r": 37.5,
+          "doc": "centre and radius of the translucent lens"
+        },
+        "butt": {
+          "x": 0,
+          "y": 49
+        }
+      },
+      "states": {},
+      "presets": {
+        "rest": {
+          "dx": 0,
+          "dy": -19.57,
+          "rot": 74.68,
+          "doc": "lying on a surface: lens rim and handle end both touch the surface line"
+        },
+        "stow": {
+          "dx": -56.5,
+          "dy": -36.6,
+          "rot": 80,
+          "doc": "inside storage_box (relative to its interior anchor): only the lens arc shows above the rim; fully covered by the closed lid"
+        }
+      }
+    }
+  },
+  "effects": {
+    "focus_ring": {
+      "id": "focus_ring",
+      "name": "Attention highlight",
+      "mode": "loop",
+      "frames": 72,
+      "duration": 1.2,
+      "inputs": [
+        {
+          "key": "target",
+          "type": "point",
+          "label": "target (scene px)",
+          "default": {
+            "x": 960,
+            "y": 520
+          }
+        },
+        {
+          "key": "radius",
+          "type": "number",
+          "label": "radius (px)",
+          "min": 30,
+          "max": 320,
+          "step": 1,
+          "default": 96
+        },
+        {
+          "key": "color",
+          "type": "color",
+          "label": "color",
+          "default": "#FFD244"
+        },
+        {
+          "key": "period",
+          "type": "number",
+          "label": "frames per pulse",
+          "min": 60,
+          "max": 90,
+          "step": 1,
+          "default": 72
+        },
+        {
+          "key": "opacity",
+          "type": "number",
+          "label": "opacity (fade the ring in / out)",
+          "min": 0,
+          "max": 1,
+          "step": 0.01,
+          "default": 1
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "pulse_start"
+        },
+        {
+          "t": 0.3,
+          "name": "pulse_peak"
+        },
+        {
+          "t": 1.2,
+          "name": "loop"
+        }
+      ],
+      "space": "world",
+      "source": "src/kit/effects.js#focus_ring",
+      "clip": "public/kit/effects/focus_ring.webm"
+    },
+    "motion_trail": {
+      "id": "motion_trail",
+      "name": "Directional trail",
+      "mode": "one-shot",
+      "frames": 32,
+      "duration": 0.5333333333333333,
+      "inputs": [
+        {
+          "key": "path",
+          "type": "path",
+          "label": "path (scene px points)",
+          "default": [
+            {
+              "x": 520,
+              "y": 640
+            },
+            {
+              "x": 900,
+              "y": 380
+            },
+            {
+              "x": 1340,
+              "y": 600
+            }
+          ]
+        },
+        {
+          "key": "color",
+          "type": "color",
+          "label": "color",
+          "default": "#22D7DA"
+        },
+        {
+          "key": "width",
+          "type": "number",
+          "label": "head width (px)",
+          "min": 6,
+          "max": 60,
+          "step": 1,
+          "default": 22
+        },
+        {
+          "key": "length",
+          "type": "number",
+          "label": "trail length (share of path)",
+          "min": 0.1,
+          "max": 0.9,
+          "step": 0.01,
+          "default": 0.42
+        },
+        {
+          "key": "frames",
+          "type": "number",
+          "label": "frames",
+          "min": 24,
+          "max": 40,
+          "step": 1,
+          "default": 32
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "depart"
+        },
+        {
+          "t": 0.38333333333333336,
+          "name": "arrive"
+        },
+        {
+          "t": 0.5333333333333333,
+          "name": "clear"
+        }
+      ],
+      "space": "world",
+      "source": "src/kit/effects.js#motion_trail",
+      "clip": "public/kit/effects/motion_trail.webm"
+    },
+    "impact_puff": {
+      "id": "impact_puff",
+      "name": "Contact puff",
+      "mode": "one-shot",
+      "frames": 24,
+      "duration": 0.4,
+      "inputs": [
+        {
+          "key": "point",
+          "type": "point",
+          "label": "contact point (scene px)",
+          "default": {
+            "x": 960,
+            "y": 880
+          }
+        },
+        {
+          "key": "intensity",
+          "type": "number",
+          "label": "intensity (0 light tap … 1 heavy landing)",
+          "min": 0,
+          "max": 1,
+          "step": 0.01,
+          "default": 0.5
+        },
+        {
+          "key": "color",
+          "type": "color",
+          "label": "dust color",
+          "default": "#DCE6FF"
+        },
+        {
+          "key": "seed",
+          "type": "number",
+          "label": "seed",
+          "min": 0,
+          "max": 20,
+          "step": 1,
+          "default": 1
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "contact"
+        },
+        {
+          "t": 0.12,
+          "name": "peak"
+        },
+        {
+          "t": 0.4,
+          "name": "clear"
+        }
+      ],
+      "space": "world",
+      "source": "src/kit/effects.js#impact_puff",
+      "clip": "public/kit/effects/impact_puff.webm"
+    },
+    "scene_wipe": {
+      "id": "scene_wipe",
+      "name": "Geometric scene transition",
+      "mode": "one-shot",
+      "frames": 42,
+      "duration": 0.7,
+      "inputs": [
+        {
+          "key": "direction",
+          "type": "select",
+          "label": "travel direction",
+          "options": [
+            "ltr",
+            "rtl"
+          ],
+          "default": "ltr"
+        },
+        {
+          "key": "shape",
+          "type": "select",
+          "label": "edge shape",
+          "options": [
+            "chevron",
+            "slant",
+            "round",
+            "flat"
+          ],
+          "default": "chevron"
+        },
+        {
+          "key": "depth",
+          "type": "number",
+          "label": "edge depth (px)",
+          "min": 0,
+          "max": 480,
+          "step": 1,
+          "default": 260
+        },
+        {
+          "key": "color",
+          "type": "color",
+          "label": "color",
+          "default": "#243CDB"
+        },
+        {
+          "key": "frames",
+          "type": "number",
+          "label": "frames",
+          "min": 36,
+          "max": 48,
+          "step": 1,
+          "default": 42
+        }
+      ],
+      "events": [
+        {
+          "t": 0,
+          "name": "start"
+        },
+        {
+          "t": 0.31666666666666665,
+          "name": "covered"
+        },
+        {
+          "t": 0.38333333333333336,
+          "name": "uncover"
+        },
+        {
+          "t": 0.7,
+          "name": "end"
+        }
+      ],
+      "space": "screen",
+      "source": "src/kit/effects.js#scene_wipe",
+      "clip": "public/kit/effects/scene_wipe.webm"
+    }
+  }
+}

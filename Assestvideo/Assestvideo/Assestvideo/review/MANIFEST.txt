@@ -1,0 +1,149 @@
+AnimationKit deliverables (generated 2026-12-07T14:37:50Z)
+== src/kit
+     24266  src/kit/actions.js
+      6031  src/kit/characters.js
+      7567  src/kit/core.js
+      9108  src/kit/engine.js
+      7346  src/kit/render.js
+     18833  src/kit/rig.js
+      7641  src/kit/sheets.js
+== tools
+      6559  tools/app-smoke.mjs
+     22483  tools/kit-tools.mjs
+== public/kit
+     21447  public/kit/actions.json
+== public/kit/characters
+     16739  public/kit/characters/pico.3q.layered.svg
+     13637  public/kit/characters/pico.back.layered.svg
+     16805  public/kit/characters/pico.front.layered.svg
+      5168  public/kit/characters/pico.rig.json
+     15185  public/kit/characters/pico.side.layered.svg
+     16451  public/kit/characters/plum.3q.layered.svg
+     12991  public/kit/characters/plum.back.layered.svg
+     16392  public/kit/characters/plum.front.layered.svg
+      5016  public/kit/characters/plum.rig.json
+     14922  public/kit/characters/plum.side.layered.svg
+== public/kit/sheets
+    216120  public/kit/sheets/pico-model-sheet.png
+    220989  public/kit/sheets/pico-model-sheet.svg
+    217748  public/kit/sheets/plum-model-sheet.png
+    216062  public/kit/sheets/plum-model-sheet.svg
+== review
+      1205  review/MANIFEST.txt
+       428  review/alpha-report.json
+       127  review/alpha.log
+      4320  review/app-smoke.json
+    115201  review/composite-dark.png
+    115679  review/composite-light.png
+    329522  review/duo-dark.mp4
+    111281  review/duo-light-frames.png
+     51936  review/duo-light-overlay-check.png
+    362292  review/duo-light.mp4
+     17369  review/pico-alpha-point.png
+    245891  review/pico-contact-sheet.png
+     46372  review/pico-idle-point-idle-strip.png
+   1928405  review/pico-review.mp4
+    133998  review/pico-turn-back-strip-v2.png
+    138357  review/pico-turn-back-strip.png
+     92231  review/pico-turn-crossfade-strip.png
+    188573  review/pico-walk-strip.png
+     16684  review/plum-alpha-point.png
+     74745  review/plum-blink-zoom.png
+    236639  review/plum-contact-sheet.png
+   1846181  review/plum-review.mp4
+     97327  review/plum-surprise-mild-strong-strip.png
+     79929  review/plum-walk-final-strip.png
+       845  review/preview-report-all.json
+       839  review/preview.log
+      6547  review/report.json
+     55164  review/review-events.json
+    217559  review/speech-listen-strip.png
+== review/alpha
+      1773  review/alpha/alpha-webm-report.json
+     80039  review/alpha/decoded-check.png
+    483704  review/alpha/pico-explain.webm
+    407942  review/alpha/pico-idle.webm
+    565823  review/alpha/pico-listen.webm
+    258380  review/alpha/pico-point.webm
+    218078  review/alpha/pico-surprise.webm
+    269730  review/alpha/pico-think.webm
+    163530  review/alpha/pico-turn.webm
+    282274  review/alpha/pico-walk.webm
+    413488  review/alpha/plum-explain.webm
+    420451  review/alpha/plum-idle.webm
+    525045  review/alpha/plum-listen.webm
+    228439  review/alpha/plum-point.webm
+    205357  review/alpha/plum-surprise.webm
+    260537  review/alpha/plum-think.webm
+    178513  review/alpha/plum-turn.webm
+    192605  review/alpha/plum-walk.webm
+== root
+12919  KIT_USAGE.md
+276493  dist/index.html
+343  index.html
+26440  src/App.tsx
+
+== scene kit (generated 2026-12-07T19:07:49Z)
+      6070  src/kit/draw.js
+     18777  src/kit/environments.js
+     11993  src/kit/props.js
+     13192  src/kit/effects.js
+     18951  src/kit/scene.js
+     19197  src/SceneKit.tsx
+     36252  tools/scene-tools.mjs
+     13534  SCENE_KIT.md
+     15700  public/kit/scene.json
+== public/kit/environments
+     33503  public/kit/environments/courtyard.background.layered.svg
+    293852  public/kit/environments/courtyard.background.png
+     11761  public/kit/environments/courtyard.foreground.layered.svg
+     90814  public/kit/environments/courtyard.foreground.png
+     32094  public/kit/environments/courtyard.midground.layered.svg
+    259701  public/kit/environments/courtyard.midground.png
+     33995  public/kit/environments/studio.background.layered.svg
+    203657  public/kit/environments/studio.background.png
+      3092  public/kit/environments/studio.foreground.layered.svg
+     34060  public/kit/environments/studio.foreground.png
+      3764  public/kit/environments/studio.midground.layered.svg
+    121014  public/kit/environments/studio.midground.png
+== public/kit/props
+      5156  public/kit/props/display_board.layered.svg
+     30348  public/kit/props/display_board.png
+      3793  public/kit/props/magnifier.layered.svg
+     11402  public/kit/props/magnifier.png
+      4825  public/kit/props/storage_box.layered.svg
+      5341  public/kit/props/storage_box.open.layered.svg
+     29817  public/kit/props/storage_box.open.png
+      8961  public/kit/props/storage_box.png
+      6025  public/kit/props/workbench.layered.svg
+     12949  public/kit/props/workbench.png
+== public/kit/effects
+    328072  public/kit/effects/focus_ring.webm
+     49790  public/kit/effects/impact_puff.webm
+     63642  public/kit/effects/motion_trail.webm
+    378262  public/kit/effects/scene_wipe.webm
+== review/scene
+    977631  review/scene/courtyard-contact-sheet.png
+      3472  review/scene/courtyard-review-events.json
+   3315184  review/scene/courtyard-review.mp4
+   1180577  review/scene/courtyard-strip-camera.png
+    868883  review/scene/courtyard-strip-flight.png
+    734637  review/scene/courtyard-strip-lid-puff.png
+    422879  review/scene/courtyard-strip-wipe.png
+       842  review/scene/effects-alpha-report.json
+     18691  review/scene/foreground-over-dark.png
+     19274  review/scene/foreground-over-light.png
+    324280  review/scene/held-magnifier.png
+       748  review/scene/motion-report.json
+       485  review/scene/preview-report.json
+     10158  review/scene/scene-report.json
+    679960  review/scene/studio-contact-sheet.png
+      3472  review/scene/studio-review-events.json
+   2647507  review/scene/studio-review.mp4
+    751578  review/scene/studio-strip-camera.png
+    537770  review/scene/studio-strip-flight.png
+    479635  review/scene/studio-strip-lid-puff.png
+    907513  review/scene/studio-strip-ring-fade.png
+    449986  review/scene/studio-strip-wipe.png
+     97985  review/scene/transparent-over-dark.png
+     91492  review/scene/transparent-over-light.png

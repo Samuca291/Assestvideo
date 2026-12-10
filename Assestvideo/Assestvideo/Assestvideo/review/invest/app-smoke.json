@@ -1,0 +1,229 @@
+{
+  "cards": [
+    {
+      "id": "investor_home",
+      "text": "Casa do investidorinvestor_homeaportes · orçamento · reserva de emergência",
+      "thumbnailCanvas": true
+    },
+    {
+      "id": "market_room",
+      "text": "Sala de mercado e tesourariamarket_roomrenda fixa · juros · títulos · ações",
+      "thumbnailCanvas": true
+    },
+    {
+      "id": "neighborhood_grocery",
+      "text": "Supermercado de bairroneighborhood_groceryinflação · preços · poder de compra · retorno re",
+      "thumbnailCanvas": true
+    },
+    {
+      "id": "property_block",
+      "text": "Quarteirão imobiliárioproperty_blockaluguéis · vacância · fundos imobiliários",
+      "thumbnailCanvas": true
+    },
+    {
+      "id": "factory_floor",
+      "text": "Fábrica em operaçãofactory_floorações · custos · lucros · dividendos · reinvestimento",
+      "thumbnailCanvas": true
+    },
+    {
+      "id": "cargo_port",
+      "text": "Porto de cargascargo_portcâmbio · exportadoras · comércio exterior",
+      "thumbnailCanvas": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "investor_home",
+      "locked": {
+        "fillsPerFrame": 485,
+        "sameOnReseek": true,
+        "END": 4.6,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 485,
+        "END": 4.6,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@2.6",
+          "reading_hold:start@2.6"
+        ]
+      },
+      "sampleTextsDrawn": 4,
+      "textsWithoutSample": 0,
+      "pass": true
+    },
+    {
+      "id": "market_room",
+      "locked": {
+        "fillsPerFrame": 785,
+        "sameOnReseek": true,
+        "END": 4.6,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 785,
+        "END": 4.6,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@2.6",
+          "reading_hold:start@2.6"
+        ]
+      },
+      "sampleTextsDrawn": 6,
+      "textsWithoutSample": 0,
+      "pass": true
+    },
+    {
+      "id": "neighborhood_grocery",
+      "locked": {
+        "fillsPerFrame": 1035,
+        "sameOnReseek": true,
+        "END": 4.4,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 1035,
+        "END": 4.4,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@2.4",
+          "reading_hold:start@2.4"
+        ]
+      },
+      "sampleTextsDrawn": 8,
+      "textsWithoutSample": 0,
+      "pass": true
+    },
+    {
+      "id": "property_block",
+      "locked": {
+        "fillsPerFrame": 1153,
+        "sameOnReseek": true,
+        "END": 5.2,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 1153,
+        "END": 5.2,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@3.2",
+          "reading_hold:start@3.2"
+        ]
+      },
+      "sampleTextsDrawn": 10,
+      "textsWithoutSample": 0,
+      "pass": true
+    },
+    {
+      "id": "factory_floor",
+      "locked": {
+        "fillsPerFrame": 686,
+        "sameOnReseek": true,
+        "END": 5,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 686,
+        "END": 5,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@3",
+          "reading_hold:start@3"
+        ]
+      },
+      "sampleTextsDrawn": 5,
+      "textsWithoutSample": 0,
+      "pass": true
+    },
+    {
+      "id": "cargo_port",
+      "locked": {
+        "fillsPerFrame": 628,
+        "sameOnReseek": true,
+        "END": 5.4,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:locked@0"
+        ]
+      },
+      "parallax": {
+        "fillsPerFrame": 628,
+        "END": 5.4,
+        "EV": [
+          "pico.idle:breath_start@0",
+          "pico.idle:breath_peak@0.875",
+          "pico.idle:breath_trough@2.625",
+          "camera:reveal_start@0",
+          "camera:settled@3.4",
+          "reading_hold:start@3.4"
+        ]
+      },
+      "sampleTextsDrawn": 8,
+      "textsWithoutSample": 0,
+      "pass": true
+    }
+  ],
+  "searchInflacao": [
+    "neighborhood_grocery"
+  ],
+  "openScene": {
+    "ok": true,
+    "unknown": false,
+    "EV": [
+      "pico.idle:breath_start",
+      "pico.idle:breath_peak",
+      "pico.idle:breath_trough",
+      "camera:reveal_start",
+      "camera:settled",
+      "reading_hold:start"
+    ],
+    "fills": 628
+  },
+  "baseKitStudioFills": 301,
+  "errors": [],
+  "pass": true
+}

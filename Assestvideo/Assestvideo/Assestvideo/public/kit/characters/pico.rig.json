@@ -1,0 +1,266 @@
+{
+  "id": "pico",
+  "name": "Pico",
+  "role": "lead",
+  "units": "character units (≈px at scale 1)",
+  "localSpace": "root (0,0) on the ground between the feet, y down",
+  "controls": {
+    "root": "placement x/y/scale (scene px) — on the ground between the feet",
+    "yaw": "body facing in degrees (0 front, +90 faces screen-right, -90 faces screen-left, 180 back)",
+    "headYaw": "head yaw offset from the body (deg)",
+    "footYaw": "feet yaw offset from the body (deg)",
+    "torso": "tx, ty (units), lean (deg, + clockwise), squash (vertical scale, volume preserved)",
+    "head": "hx, hy (units), tilt (roll deg), nod (pitch deg, + looks down)",
+    "gaze": "gx, gy in -1..1 (screen-space pupil direction)",
+    "eyelids": "lidL/lidR upper closure 0..1, lowL/lowR lower lid 0..1, lidTilt deg (+ worried), blink weight 0..1",
+    "brows": "browL/browR raise (units), browTilt deg",
+    "eyes": "eye (scale), pupil (scale)",
+    "beak": "open 0..1, wide -1..1 (viseme corner spread)",
+    "wings": "wLe/wLa/wLb and wRe/wRa/wRb: elevation from hanging (deg), azimuth (0 out, +90 forward), bend (deg)",
+    "feet": "fLz/fRz forward offset, fLy/fRy lift, fLp/fRp toe pitch (deg)",
+    "extras": "tail (lift deg), crest (raise 0..1)"
+  },
+  "bindPose": {
+    "yaw": 0,
+    "headYaw": 0,
+    "footYaw": 0,
+    "tx": 0,
+    "ty": 0,
+    "lean": 0,
+    "squash": 1,
+    "hx": 0,
+    "hy": 0,
+    "tilt": 0,
+    "nod": 0,
+    "gx": 0,
+    "gy": 0,
+    "lidL": 0,
+    "lidR": 0,
+    "lowL": 0,
+    "lowR": 0,
+    "lidTilt": 0,
+    "blink": 1,
+    "browL": 0,
+    "browR": 0,
+    "browTilt": 0,
+    "eye": 1,
+    "pupil": 1,
+    "open": 0,
+    "wide": 0,
+    "wLe": 9,
+    "wLa": -8,
+    "wLb": 0,
+    "wRe": 9,
+    "wRa": -8,
+    "wRb": 0,
+    "fLz": 0,
+    "fLy": 0,
+    "fLp": 0,
+    "fRz": 0,
+    "fRy": 0,
+    "fRp": 0,
+    "tail": 0,
+    "crest": 0
+  },
+  "bindPivots": {
+    "root": [
+      0,
+      0
+    ],
+    "hip": [
+      0,
+      -46
+    ],
+    "neck": [
+      0,
+      -190
+    ],
+    "head": [
+      0,
+      -230
+    ],
+    "shoulderL": [
+      44.45215442260927,
+      -152
+    ],
+    "shoulderR": [
+      -44.45215442260927,
+      -152
+    ],
+    "wingTipL": [
+      57.15494298017009,
+      -71.00955607119869
+    ],
+    "wingTipR": [
+      -57.15494298017009,
+      -71.00955607119869
+    ],
+    "footL": [
+      17,
+      -3.5
+    ],
+    "footR": [
+      -17,
+      -3.5
+    ]
+  },
+  "definition": {
+    "id": "pico",
+    "name": "Pico",
+    "role": "lead",
+    "blurb": "Lead explainer. Tall egg body, three-tuft crest, long straight beak, long tapered pointer wings. Asymmetric mark: pink band on the LEFT wing.",
+    "colors": {
+      "body": "#22C8D6",
+      "shade": "#1592B4",
+      "belly": "#C8F7F1",
+      "lid": "#1BB3C7",
+      "highlight": "#FFFFFF",
+      "beakTop": "#FFD244",
+      "beakBot": "#FFAA2C",
+      "mouth": "#2B0E44",
+      "crest": "#ED4BA4",
+      "crestBack": "#C23488",
+      "wing": "#1CB2C9",
+      "wingShade": "#127E9F",
+      "wingTip": "#0F6E93",
+      "mark": "#ED4BA4",
+      "tail": "#1597B6",
+      "leg": "#FF8F2A",
+      "eyeWhite": "#FBFDFF",
+      "pupil": "#0B1240",
+      "blush": "#FF6FB5",
+      "brow": "#0C5F80"
+    },
+    "body": {
+      "cy": -118,
+      "w": 58,
+      "d": 68,
+      "h": 82,
+      "egg": 0.12,
+      "chest": 9,
+      "shadeOffset": [
+        -9,
+        -8
+      ]
+    },
+    "belly": {
+      "y": 16,
+      "rx": 34,
+      "ry": 50
+    },
+    "hip": {
+      "y": -46,
+      "w": 17
+    },
+    "neck": {
+      "y": -190,
+      "rx": 30,
+      "ry": 17
+    },
+    "head": {
+      "r": 61,
+      "cy": -230
+    },
+    "eyes": {
+      "az": 30,
+      "y": -5,
+      "rx": 15.5,
+      "ry": 19.5,
+      "pupil": 9,
+      "lid": 0.06,
+      "browGap": 8,
+      "browLen": 10,
+      "browW": 3.1
+    },
+    "blush": {
+      "az": 54,
+      "y": 17,
+      "rx": 8.5,
+      "ry": 5
+    },
+    "beak": {
+      "y": 11,
+      "w": 13,
+      "hTop": 9.5,
+      "hBot": 6,
+      "len": 36,
+      "drop": 2.5,
+      "ridge": 0.55,
+      "lowLen": 0.84,
+      "maxOpen": 24
+    },
+    "wing": {
+      "y": -152,
+      "az": 100,
+      "len": 82,
+      "w": 14.5,
+      "profile": [
+        0.74,
+        1.15,
+        -1.5
+      ],
+      "rest": {
+        "e": 9,
+        "a": -8
+      }
+    },
+    "leg": {
+      "w": 4.2,
+      "toe": 15,
+      "toeW": 3.5,
+      "ankle": 4
+    },
+    "tail": {
+      "y": -66,
+      "len": 42,
+      "w0": 12,
+      "w1": 21,
+      "lift": 26
+    },
+    "crest": {
+      "type": "tufts",
+      "tufts": [
+        [
+          13,
+          30,
+          10.5,
+          6
+        ],
+        [
+          -2,
+          38,
+          12,
+          26
+        ],
+        [
+          -17,
+          29,
+          10,
+          48
+        ]
+      ]
+    },
+    "marks": [
+      {
+        "kind": "wingBand",
+        "side": "L",
+        "from": 0.55,
+        "to": 0.69
+      }
+    ],
+    "style": {
+      "idleFrames": 210,
+      "walkFrames": 56,
+      "stepLen": 58,
+      "turnFrames": 30,
+      "bob": 4,
+      "waddle": 1.5,
+      "sway": 2,
+      "headBob": 2.6,
+      "wingSwing": 14,
+      "gesture": 1,
+      "reach": 1,
+      "lean": 3
+    }
+  }
+}
